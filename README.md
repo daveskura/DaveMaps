@@ -118,3 +118,20 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
   City of Mississauga, City of Brampton, City of Burlington, Region of Peel, Halton Region, and the towns of Oakville,
   Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.
+
+  Their notices and terms:
+  - Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All
+    rights reserved.
+  - Contains public sector Data made available under the City of Hamilton's Open Data Licence.
+  - Contains public sector Information made available under The Regional Municipality of Peel's
+    [Open Data Licence - Version 1.0](https://data.peelregion.ca/pages/license).
+  - Contains information licensed under the
+    [Open Government Licence - Town of Oakville](https://www.oakville.ca/town-hall/plans-strategies/open-data/open-data-licence).
+  - Contains information licensed under the
+    [Open Government Licence - Milton](https://discover-milton.hub.arcgis.com/pages/disclaimer-and-terms-of-use).
+  - Contains data from the City of Brampton, adapted, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+  - Contains City of Mississauga and City of Burlington open data. Anyone reusing that data is bound by the same terms:
+    [Mississauga](https://mississauga.ca/file/COM/CityOfMississaugaTermsOfUse.pdf),
+    [Burlington](https://opendata.burlington.ca/3D/2020/termsofuse.pdf).
+  - The washroom and drinking water lists are available under the
+    [Open Database Licence](https://opendatacommons.org/licenses/odbl). City terms above still apply to city entries.
