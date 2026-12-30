@@ -56,6 +56,13 @@ android {
     }
 }
 
+// Names the release APK after its version, such as DaveMaps-1.1.apk.
+androidComponents {
+    onVariants(selector().withBuildType("release")) { variant ->
+        variant.outputs.forEach { it.outputFileName.set(it.versionName.map { v -> "DaveMaps-$v.apk" }) }
+    }
+}
+
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
