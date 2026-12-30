@@ -91,6 +91,22 @@ an `address` (with its town, or GPS coordinates) or `lat` and `lon`; `phone` and
 
 They show under FIND, PRIVATE.
 
+## Check that an APK is genuine
+
+Every official release is signed with the same key. You can check that a copy is genuine by comparing its
+certificate fingerprint with this one:
+
+- Package name: `io.github.daveskura.davemaps`
+- Certificate SHA-256:
+
+```
+27:8A:C0:BD:E4:0F:8B:5B:A7:1D:3B:62:53:9F:46:51:C9:C9:7C:B1:03:C1:A4:38:9F:2F:34:E3:B2:25:06:D8
+```
+
+To see the fingerprint of an APK, run `apksigner verify --print-certs DaveMaps.apk` (`apksigner` comes with the
+Android SDK build tools). It prints the same value in lowercase without the colons. This is not the file
+checksum that GitHub shows beside a download.
+
 ## Credit
 
 The code is under the [MIT licence](LICENSE). The data is not; it belongs to its sources:
