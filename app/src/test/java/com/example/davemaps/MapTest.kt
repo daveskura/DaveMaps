@@ -175,8 +175,8 @@ class MapTest {
 
     @Test fun everyEmergencyPlaceCanBeReached() {
         val d = File("src/main/assets/emergency.tsv").useLines { Directory(it) }
-        assertEquals(1184, d.entries.size)
-        assertEquals(24, d.categories.size)
+        assertEquals(1949, d.entries.size)
+        assertEquals(25, d.categories.size)
         assertEquals(d.entries.size, d.categories.sumOf { d.nearest(it, HAMILTON).size })
         val far = d.entries.filter { (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
         println("more than 600 m from a road: ${far.map { "${it.name}, ${it.town}" }}")

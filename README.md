@@ -4,7 +4,7 @@ An old-school car GPS for Android: a road map of southern Ontario, turn-by-turn 
 nothing that needs a network. The whole map is inside the app, and the app has no internet
 permission, so Android itself stops it from going online.
 
-## Install
+## Install on Android
 
 You need an Android phone with GPS, running Android 8 or newer, and about 150 MB of space.
 
@@ -16,6 +16,19 @@ You need an Android phone with GPS, running Android 8 or newer, and about 150 MB
 **Do not rely on this as your only navigation.** The map can be wrong or out of date. Obey signs, and set your
 route before driving. In an emergency call 911 if you can.
 
+## iPhone
+
+DaveMaps does not run on iPhone, but the emergency places can be loaded into
+[Organic Maps](https://organicmaps.app/), a free app from another developer that also works offline.
+
+1. Install Organic Maps from the App Store, open it, and download the maps for your area.
+2. Download [Emergency_Directory.gpx](https://github.com/daveskura/DaveMaps/releases/latest/download/Emergency_Directory.gpx),
+   the emergency places as a GPS file.
+3. In the Files app, touch and hold that file and choose **Import with Organic Maps**. The places appear under
+   Bookmarks and Tracks.
+
+Do this while you have the internet. Then turn on airplane mode, leave Location on, and check that it works.
+
 ## Using it
 
 - **FIND**: an address (`240 KING ST W KITCHENER`), a cross street, a town, or gas, food, lodging,
@@ -23,8 +36,9 @@ route before driving. In an emergency call 911 if you can.
   Or press **SHOW ON MAP** to put a flag on it. An address that is not on the map gets the closest match.
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
-- **FIND, EMERGENCY**: hospitals, shelters, water, food banks and more, nearest first, with phone, hours
-  and who may use them.
+- **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton and Hamilton,
+  nearest first, with phone, hours and who may use them.
+- Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
 - **Green banner**: the next turn. Tap it for the full list of directions.
 - **Drag** the map to look around, **CAR** to come back. **Press and hold** to drop a flag and go there.
 - **DEMO DRIVE** (on the directions page) plays the trip without moving.
@@ -53,9 +67,16 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 
 ## Updating the emergency directory
 
-**FIND, EMERGENCY** comes from the spreadsheet in `tools`. After changing it, with `openpyxl` installed:
+**FIND, EMERGENCY** comes from the spreadsheet in `tools`, which is version 6 of the Peel and GTA West Emergency
+Directory. After changing it, with `openpyxl` installed:
 
-`python tools/3_directory.py tools/Southern_Ontario_Emergency_Directory_v5.xlsx app/src/main/assets/emergency.tsv`
+`python tools/3_directory.py tools/Peel_and_GTA_West_Emergency_Directory_v6.xlsx app/src/main/assets/emergency.tsv`
+
+Entries with no position are left out, and the script lists them. The unit tests check the number of entries, so
+update that too.
+
+`directory/Emergency_Directory.gpx` is the same list for iPhone. Replace it from the same version of the directory, and
+attach it to every release under that exact name, because the iPhone link above opens the copy on the latest release.
 
 Everything in it goes to everyone who gets the app, so keep private addresses out.
 
