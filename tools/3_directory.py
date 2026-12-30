@@ -1,7 +1,7 @@
 """Turns the emergency directory spreadsheet into the list the app shows under FIND, EMERGENCY.
 
     pip install openpyxl
-    python 3_directory.py Southern_Ontario_Emergency_Directory_v5.xlsx ../app/src/main/assets/emergency.tsv
+    python 3_directory.py Peel_and_GTA_West_Emergency_Directory_v6.xlsx ../app/src/main/assets/emergency.tsv
 
 One line per entry, tab between columns, in the spreadsheet's order. Entries without a position are left out.
 """
