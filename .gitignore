@@ -1,0 +1,32 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Family addresses and meeting places. Never commit these.
+/private/
+private_places.json
+
+# Unpacked from map/ by the build
+/app/src/main/assets/southern_ontario.map
+
+# Tooling
+.kotlin
+.idea/
+__pycache__/
+*.osm.pbf
+*.osm.pbf.read
+~$*.xlsx
+*.jks
+*.keystore

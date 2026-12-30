@@ -1,0 +1,7 @@
+{
+  "places": [
+    { "name": "Home", "address": "100 King St W, Hamilton" },
+    { "name": "Mom and Dad", "address": "85 Queen St N, Kitchener", "phone": "519-555-0100", "note": "Side door" },
+    { "name": "Meetup 1", "lat": 43.2700, "lon": -79.8700, "note": "Go here first if the phones are down" }
+  ]
+}
