@@ -10,7 +10,7 @@ import os
 import subprocess
 import sys
 
-APP = "com.example.davemaps"
+APP = "io.github.daveskura.davemaps"
 FILE = os.path.join(os.path.dirname(__file__), "..", "private", "private_places.json")
 ADB = os.path.join(os.environ.get("LOCALAPPDATA", ""), "Android", "Sdk", "platform-tools", "adb.exe")
 
@@ -40,7 +40,7 @@ def main():
     if r.returncode or r.stderr:
         sys.exit("Could not send: " + (r.stderr or r.stdout).decode(errors="replace"))
     adb(found[0], "shell", "am", "force-stop", APP)
-    adb(found[0], "shell", "am", "start", "-n", f"{APP}/.MainActivity")
+    adb(found[0], "shell", "am", "start", "-n", f"{APP}/com.example.davemaps.MainActivity")
     print(f"{len(places)} private places sent to {found[0]}.")
 
 

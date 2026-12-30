@@ -30,3 +30,6 @@ __pycache__/
 ~$*.xlsx
 *.jks
 *.keystore
+
+# Not for publishing
+/tools/*.pdf

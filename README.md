@@ -4,6 +4,18 @@ An old-school car GPS for Android: a road map of southern Ontario, turn-by-turn 
 nothing that needs a network. The whole map is inside the app, and the app has no internet
 permission, so Android itself stops it from going online.
 
+## Install
+
+You need an Android phone with GPS, running Android 8 or newer, and about 150 MB of space.
+
+1. On the phone, download the APK from the [latest release](https://github.com/daveskura/DaveMaps/releases/latest).
+2. Open it, and allow installs from your browser if Android asks. It may warn that the
+   developer is unknown, which is normal for apps from outside the Play Store.
+3. When the app asks for location, choose **Precise** and **While using the app**.
+
+**Do not rely on this as your only navigation.** The map can be wrong or out of date. Obey signs, and set your
+route before driving. In an emergency call 911 if you can.
+
 ## Using it
 
 - **FIND**: an address (`240 KING ST W KITCHENER`), a cross street, a town, or gas, food, lodging,
@@ -58,5 +70,12 @@ They show under FIND, PRIVATE.
 
 ## Credit
 
-Map data © OpenStreetMap contributors, under the
-[Open Database Licence](https://www.openstreetmap.org/copyright).
+The code is under the [MIT licence](LICENSE). The data is not; it belongs to its sources:
+
+- The map (`map` and `tools/great_lakes.json`) is made from OpenStreetMap: © OpenStreetMap contributors, under the
+  [Open Database Licence](https://www.openstreetmap.org/copyright). Anything you make from it must credit them and
+  stay under that licence.
+- The emergency directory was compiled in December 2026 from OpenStreetMap,
+  [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
+  City of Mississauga, City of Brampton, City of Burlington, Region of Peel, Halton Region, and the towns of Oakville,
+  Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.

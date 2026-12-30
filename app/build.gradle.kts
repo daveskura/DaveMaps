@@ -1,9 +1,15 @@
+import java.util.Properties
 import java.util.zip.GZIPInputStream
 
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
 }
+
+// The release key lives outside the project. Without it the release build is simply left unsigned.
+val signingDir = File(System.getProperty("user.home"), "DaveMaps-signing")
+val signingFile = File(signingDir, "keystore.properties")
+val signing = Properties().apply { if (signingFile.exists()) signingFile.inputStream().use { load(it) } }
 
 android {
     namespace = "com.example.davemaps"
@@ -12,7 +18,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.davemaps"
+        applicationId = "io.github.daveskura.davemaps"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
@@ -21,8 +27,18 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        if (signingFile.exists()) create("release") {
+            storeFile = File(signingDir, signing.getProperty("storeFile"))
+            storePassword = signing.getProperty("storePassword")
+            keyAlias = signing.getProperty("keyAlias")
+            keyPassword = signing.getProperty("keyPassword")
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release")
             optimization {
                 enable = false
             }
