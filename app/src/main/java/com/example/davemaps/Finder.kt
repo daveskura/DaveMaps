@@ -1,7 +1,10 @@
 package com.example.davemaps
 
-/** Something the driver can go to. */
-class Found(val name: String, val detail: String, val spot: Spot, val street: Int = -1, val info: Entry? = null, val note: String = "")
+/** Something the driver can go to. [at] is its coordinates in full, as [spot] is only good to about 0.2 m. */
+class Found(
+    val name: String, val detail: String, val spot: Spot, val street: Int = -1, val info: Entry? = null, val note: String = "",
+    val at: String = coordinates(spot),
+)
 
 /** Looks up streets, addresses and towns by name. */
 class Finder(private val map: MapFile) {
@@ -21,9 +24,41 @@ class Finder(private val map: MapFile) {
         val found = match(words, near, null, limit)
         if (house != null) {
             words = words.drop(1)
-            return match(words, near, house, limit) + found
+            // Streets that have the number come before those that do not.
+            return match(words, near, house, limit).sortedBy { !it.name.startsWith("$house ") } + found
         }
         return found
+    }
+
+    /**
+     * For an address that [streets] cannot match in full: leaves out the postal code, unit and
+     * province, then any word that is not on the map, looking around the town that was typed. If the
+     * street is unknown the answer is the town itself. What was guessed is said in the detail.
+     */
+    fun closest(typed: String, near: Spot, limit: Int = 60): List<Found> {
+        var text = typed.lowercase()
+        for (r in CLUTTER) text = text.replace(r, " ")
+        var words = plain(text).split(' ').filter { it.isNotEmpty() }
+        while (words.size > 1 && words.last() in PROVINCE) words = words.dropLast(1)
+        val town = (minOf(words.size, 4) downTo 1).firstNotNullOfOrNull { k ->
+            val name = words.takeLast(k).joinToString(" ")
+            map.places.find { plain(it.name) == name }?.let { it to k }
+        }
+        if (town != null) words = words.dropLast(town.second)
+        val house = words.firstOrNull()?.takeWhile { it.isDigit() }?.toIntOrNull()
+            ?.takeIf { words.size > 1 && words[0].length - "$it".length <= 1 } // 240 or 240A
+        if (house != null) words = words.drop(1)
+
+        val telling = words.filter { it.length >= 2 && it !in COMMON }
+        val tries = if (telling.isEmpty()) emptyList() else listOf(words, telling) +
+            if (telling.size > 1) telling.reversed().flatMap { listOf(words - it, telling - it) } else emptyList()
+        for (t in tries) {
+            val all = match(t, town?.first?.spot ?: near, house, limit)
+                .filter { town == null || Units.metres(town.first.spot, it.spot) < 30_000 }
+                .sortedBy { house != null && !it.name.startsWith("$house ") }
+            if (all.isNotEmpty()) return all.map { Found(it.name, "${it.detail} - closest match", it.spot, it.street) }
+        }
+        return listOfNotNull(town?.first?.let { Found(it.name, if (words.isEmpty()) RANKS[it.rank] else "Street not found, this is the town", it.spot) })
     }
 
     private fun match(words: List<String>, near: Spot, house: Int?, limit: Int): List<Found> {
@@ -36,7 +71,7 @@ class Finder(private val map: MapFile) {
             var whole = 0
             val ok = options.all { o ->
                 val n = o.any { startsWord(names[s], it) }
-                if (n) { inName++; if (o.any { hasWord(names[s], it) }) whole++ }
+                if (n) { inName++; if (o.any { w -> hasWord(names[s], w) || EXACT[w]?.let { hasWord(names[s], it) } == true }) whole++ }
                 n || o.any { startsWord(towns[s], it) }
             }
             if (!ok || inName == 0) continue
@@ -60,8 +95,9 @@ class Finder(private val map: MapFile) {
     /**
      * The one house an address means, or null if it is unknown or could be more than one. Every word
      * of the street and town must have been given, so a family member is never put on the wrong street.
+     * The map lacks many house numbers; with [guess] the spot is worked out from the neighbours.
      */
-    fun address(typed: String): Spot? {
+    fun address(typed: String, guess: Boolean = false): Spot? {
         val words = plain(typed).split(' ').filter { it.isNotEmpty() }
         val number = words.firstOrNull()?.toIntOrNull() ?: return null
         val given = words.drop(1).flatMap { listOfNotNull(it, SHORT[it], EXACT[it]) }.toSet()
@@ -73,7 +109,7 @@ class Finder(private val map: MapFile) {
             // "King Street West" is a better reading of "King St W" than a plain "King Street".
             val score = (names[s].split(' ') + town).toSet().size
             if (score < best) continue
-            val spot = map.houses(s).find { it.first == number }?.second ?: continue
+            val spot = house(s, number)?.takeIf { (_, exact) -> exact || guess }?.first ?: continue
             if (score > best) { best = score; spots = emptyList() }
             spots = spots + spot
         }
@@ -130,13 +166,26 @@ class Finder(private val map: MapFile) {
 
     companion object {
         private val RANKS = listOf("City", "Town", "Village", "Suburb", "Hamlet", "Neighbourhood", "Locality")
+        private val CLUTTER = listOf(
+            Regex("""\b[a-z]\d[a-z][ -]?\d[a-z]\d\b"""), // postal code
+            Regex("""(\b(unit|apt|apartment|suite)\b\.?\s*#?|#)\s*\w+"""),
+            Regex("""^\s*\d+[a-z]?\s*-\s*(?=\d)"""), // the unit in 5-240 King St
+        )
+        private val PROVINCE = setOf("on", "ont", "ontario", "canada")
+
+        /** Words that say nothing about which street is meant. */
+        private val COMMON = setOf(
+            "st", "street", "rd", "road", "ave", "av", "avenue", "dr", "drive", "blvd", "boulevard", "cres", "cr", "crescent",
+            "ct", "crt", "court", "ln", "lane", "pl", "place", "way", "terr", "terrace", "trl", "tr", "trail", "cir", "circle",
+            "pkwy", "parkway", "sq", "square", "north", "south", "east", "west",
+        )
         private val SHORT = mapOf(
             "rd" to "road", "blvd" to "boulevard", "dr" to "drive", "ct" to "court", "crt" to "court", "ln" to "lane",
             "pkwy" to "parkway", "hwy" to "highway", "sq" to "square", "trl" to "trail", "mt" to "mount",
             "saint" to "st", "conc" to "concession", "rr" to "regional",
         )
 
-        // Only for addresses written out in full; while searching, "w" may be the start of anything.
+        // While searching, "w" may be the start of anything, so there these only decide the order.
         private val EXACT = mapOf(
             "st" to "street", "ave" to "avenue", "av" to "avenue", "cres" to "crescent", "cr" to "crescent", "pl" to "place",
             "n" to "north", "s" to "south", "e" to "east", "w" to "west", "terr" to "terrace", "cir" to "circle", "tr" to "trail",

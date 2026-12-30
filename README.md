@@ -20,7 +20,9 @@ route before driving. In an emergency call 911 if you can.
 
 - **FIND**: an address (`240 KING ST W KITCHENER`), a cross street, a town, or gas, food, lodging,
   hospitals and pharmacies nearby. Then press **GO!**
-- **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`.
+  Or press **SHOW ON MAP** to put a flag on it. An address that is not on the map gets the closest match.
+- **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
+  exactly that spot, whatever is or is not there.
 - **FIND, EMERGENCY**: hospitals, shelters, water, food banks and more, nearest first, with phone, hours
   and who may use them.
 - **Green banner**: the next turn. Tap it for the full list of directions.

@@ -200,6 +200,17 @@ class MapTest {
         }
     }
 
+    @Test fun privateHouseNumbersMissingFromTheMapAreWorkedOut() {
+        val street = finder.streets("king st w kitchener", KITCHENER).first().street
+        val known = map.houses(street).map { it.first }
+        val missing = (known.first()..known.last()).first { it !in known && finder.house(street, it) != null }
+        val typed = "$missing King St W, Kitchener, ON"
+        assertNull(typed, finder.address(typed))
+        assertEquals(typed, finder.house(street, missing)!!.first, finder.address(typed, guess = true))
+        assertNull(finder.address("99999 King St W, Kitchener, ON", guess = true)) // nowhere near any known number
+        assertNull(finder.address("101 King St W", guess = true))
+    }
+
     @Test fun privateFilesAreReadAndMistakesExplained() {
         val good = PrivatePlaces.read(File("../tools/private_places.example.json").readText())
         assertEquals(listOf("Home", "Mom and Dad", "Meetup 1"), good.map { it.name })
@@ -218,10 +229,62 @@ class MapTest {
             "43.4516, -80.4925", "43.4516 -80.4925", "43.4516,80.4925", "43.4516 N 80.4925 W", "N 43 27.096 W 80 29.550",
             "43°27'05.8\"N 80°29'33.0\"W", "43 27 05.8 N 80 29 33.0 W", "W 80 29.550 N 43 27.096",
         )) assertTrue(s, Units.metres(king, spotFrom(s) ?: throw AssertionError(s)) < 3)
-        for (s in listOf("", "43.4516", "-80.4925, 43.4516", "45, 9", "100 king st", "240 5", "43.4516, -80.4925, 7", "51.5, -0.1")) {
+        for (s in listOf("", "43.4516", "-80.4925, 43.4516", "45, 9", "100 king st", "240 5", "51.5, -0.1")) {
             assertNull(s, spotFrom(s))
         }
         assertTrue(Units.metres(king, spotFrom(coordinates(king))!!) < 2)
+    }
+
+    @Test fun anyCoordinatesArePutWhereTheySay() {
+        fun check(s: String, lat: Double, lon: Double) =
+            assertTrue(s, Units.metres(Units.spot(lat, lon), anySpotFrom(s) ?: throw AssertionError(s)) < 3)
+        check("43.6, -78.5", 43.6, -78.5) // middle of Lake Ontario
+        check("(43.4516, 80.4925)", 43.4516, -80.4925)
+        check("43.4516 N 80.4925 E", 43.4516, 80.4925)
+        check("51.5, -0.1", 51.5, -0.1)
+        for (s in listOf(
+            "43.589-79.6441", "43.589 - 79.6441", "43.589, - 79.6441", "43.589 N, -79.6441 W", "43.589, 79.6441 W", "43.589/-79.6441",
+            "lat 43.589 lon -79.6441", "Latitude: 43.589, Longitude: -79.6441", "lng=-79.6441 lat=43.589", "43,589 -79,6441",
+            "43.589.-79.6441", "43.589,,-79.6441", "43.589 north 79.6441 west", "geo:43.589,-79.6441", "43.589, -79.6441, 120",
+            "43.589° N, 79.6441° W", "43.589\n-79.6441", "43.589 — 79.6441", "43-35-20.4 N 79-38-38.76 W", "79.6441 W 43.589 N",
+        )) check(s, 43.589, -79.6441)
+        check("33.8568 S 151.2153 E", -33.8568, 151.2153)
+        check(".5, .5", 0.5, 0.5)
+        val random = java.util.Random(1)
+        repeat(5000) {
+            val lat = random.nextInt(1_600_000) / 10_000.0 - 80
+            val lon = random.nextInt(3_600_000) / 10_000.0 - 180
+            // A plus sign or E is how to say east where west would be on this map.
+            if (lat !in 41.6..46.65 || lon !in 74.2..83.3) check("%.4f, %.4f".format(java.util.Locale.US, lat, lon), lat, lon)
+        }
+        check("-33.8568, 151.2153", -33.8568, 151.2153)
+        for (s in listOf("", "43.4516", "100 king st", "95, 10")) assertNull(s, anySpotFrom(s))
+        for (s in listOf("51.5, -0.1", "-33.8568, 151.2153", "90, 180", "-90, -180")) assertNull(s, router.snap(anySpotFrom(s)!!))
+    }
+
+    @Test fun typedDigitsAreNeverRounded() {
+        for ((typed, shown) in listOf(
+            "43.451234,-80.492567" to "43.451234, -80.492567", "43.45123456789012 80.49256789012345" to "43.45123456789012, -80.49256789012345",
+            "43.6, -78.5" to "43.6, -78.5", "-33.856784, 151.215296" to "-33.856784, 151.215296", "0.00012, 10" to "0.00012, 10",
+            "43 27 05.76 N 80 29 33.0 W" to "43.4516, -80.4925",
+        )) {
+            assertEquals(shown, exactly(typed))
+            assertEquals(anySpotFrom(typed), anySpotFrom(shown))
+        }
+        assertNull(exactly("100 king st"))
+        val p = PrivatePlaces.read("""{"places":[{"name":"X","lat":43.451234,"lon":-80.492567}]}""").single()
+        assertEquals("43.451234, -80.492567", p.at)
+    }
+
+    @Test fun addressesThatDoNotMatchInFullStillLandNearby() {
+        fun first(q: String) = finder.streets(q, TORONTO).ifEmpty { finder.closest(q, TORONTO) }.firstOrNull()
+            .also { println("$q -> ${it?.name}, ${it?.detail}") }
+        for (q in listOf(
+            "100 King St W, Hamilton, ON L8P 1A2", "100 King Street West, Hamilton, Ontario, Canada", "5-100 King St W, Hamilton ON",
+            "100 King St W Unit 5, Hamilton", "100A King St W Hamilton",
+        )) first(q)!!.let { assertEquals(q, "100 King Street West", it.name); assertTrue(q, Units.metres(HAMILTON, it.spot) < 12_000) }
+        first("12 Zzqx Ave, Kitchener, ON")!!.let { assertEquals("Kitchener", it.name); assertTrue("not found" in it.detail) }
+        assertNull(first("12 zzqx ave"))
     }
 
     @Test fun nowhereNearARoadGivesNoRoute() {

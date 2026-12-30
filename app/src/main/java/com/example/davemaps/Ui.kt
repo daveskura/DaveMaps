@@ -30,6 +30,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -65,6 +66,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -115,6 +117,13 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
 
     private fun open(p: Page) { pages.add(p) }
     private fun follow() { looking = null; pointedAt = null }
+
+    /** Puts the flag on a place and the map around it. */
+    private fun show(f: Found) {
+        looking = f.spot.x.toDouble() to f.spot.y.toDouble()
+        pointedAt = f
+        pages.clear()
+    }
 
     /** Distances in lists are from the car, or from the middle of the map when looking elsewhere. */
     private val here get() = looking?.let { Spot(it.first.toInt(), it.second.toInt()) } ?: Nav.position
@@ -201,9 +210,16 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
                 Button("−", Modifier.size(54.dp), 26.sp, spoken = "Zoom out") { Nav.zoom++ }
             }
             val aim = pointedAt
-            if (looking != null) Row(Modifier.align(Alignment.BottomEnd).padding(8.dp), Arrangement.spacedBy(8.dp)) {
-                if (aim != null) Button("GO TO FLAG", Modifier.width(120.dp).height(48.dp), 14.sp) { open(Page.Place(aim)) }
-                Button("CAR", Modifier.width(76.dp).height(48.dp), 15.sp, spoken = "Back to the car") { follow() }
+            if (looking != null) Column(Modifier.align(Alignment.BottomEnd).padding(8.dp), Arrangement.spacedBy(8.dp), Alignment.End) {
+                if (aim != null) Text(
+                    listOf(aim.name, aim.detail).filter { it.isNotEmpty() }.joinToString("\n"),
+                    Modifier.background(Case).padding(horizontal = 8.dp, vertical = 4.dp), color = Ink, fontSize = 14.sp,
+                    fontWeight = FontWeight.Bold, textAlign = TextAlign.End, maxLines = 3, overflow = TextOverflow.Ellipsis,
+                )
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (aim != null) Button("GO TO FLAG", Modifier.width(120.dp).height(48.dp), 14.sp) { open(Page.Place(aim)) }
+                    Button("CAR", Modifier.width(76.dp).height(48.dp), 15.sp, spoken = "Back to the car") { follow() }
+                }
             }
         }
     }
@@ -231,8 +247,10 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
                             val v = shown[0] ?: return@detectTransformGestures
                             spotAt(v.centreX * cell - pan.x, v.centreY * cell - pan.y)?.let { (x, y) ->
                                 val l = Nav.map.levels[0]
-                                looking = x.coerceIn(l.x0.toDouble(), l.x0 + l.cols * 8192.0) to
-                                    y.coerceIn(l.y0.toDouble(), l.y0 + l.rows * 8192.0)
+                                // Stay on the map, or between it and a flag that is off it.
+                                val flag = pointedAt?.spot ?: Spot(l.x0, l.y0)
+                                looking = x.coerceIn(minOf(l.x0, flag.x).toDouble(), maxOf(l.x0 + l.cols * 8192.0, flag.x.toDouble())) to
+                                    y.coerceIn(minOf(l.y0, flag.y).toDouble(), maxOf(l.y0 + l.rows * 8192.0, flag.y.toDouble()))
                             }
                             pinch *= zoom
                             if (pinch > 1.45f) { Nav.zoom--; pinch = 1f } else if (pinch < 0.69f) { Nav.zoom++; pinch = 1f }
@@ -430,9 +448,11 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     }
 
     /** Coordinates as somewhere to go, with the nearest road to show whether they were typed right. */
-    private fun atPosition(spot: Spot): Found {
+    private fun atPosition(spot: Spot, at: String): Found {
         val road = Nav.router.snap(spot)?.edge?.let(Nav.map::label).orEmpty()
-        return Found(coordinates(spot), if (road.isEmpty()) "No named road nearby" else "Near $road", spot)
+        val l = Nav.map.levels[0]
+        val covered = spot.x in l.x0..l.x0 + l.cols * 8192 && spot.y in l.y0..l.y0 + l.rows * 8192
+        return Found(at, if (!covered) "Outside the area this map covers" else if (road.isEmpty()) "No named road nearby" else "Near $road", spot, at = at)
     }
 
     @Composable
@@ -440,17 +460,22 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         var typed by remember { mutableStateOf("") }
         var found by remember { mutableStateOf<Found?>(null) }
         val near = remember { here }
-        val spot = spotFrom(typed)
-        LaunchedEffect(spot) {
+        val spot = anySpotFrom(typed)
+        val at = exactly(typed).orEmpty()
+        // The flag goes up at once; what is nearby only fills in its label.
+        fun go() {
+            val s = spot ?: return
+            show(found?.takeIf { it.at == at } ?: Found(at, "", s, at = at))
+            Nav.search({ atPosition(s, at) }) { if (pointedAt?.at == it.at) pointedAt = it }
+        }
+        LaunchedEffect(at) {
             found = null
-            if (spot != null) Nav.search({ atPosition(spot) }) { if (spotFrom(typed) == it.spot) found = it }
+            if (spot != null) Nav.search({ atPosition(spot, at) }) { if (exactly(typed) == it.at) found = it }
         }
         Column {
-            Field(typed) { typed = it }
-            if (spot == null) Note(
-                if (parsePosition(typed) != null) "THAT IS OUTSIDE SOUTHERN ONTARIO"
-                else "Latitude first, then longitude, like\n43.4516, -80.4925\nor  N 43 27.096 W 80 29.550\nor  43 27 05.8 N 80 29 33.0 W"
-            )
+            Field(typed, ::go) { typed = it }
+            if (spot == null) Note((if (typed.isBlank()) "" else "Two numbers are needed, up to 90 and up to 180.\n\n") + "Latitude first, then longitude, like\n43.4516, -80.4925\nor  N 43 27.096 W 80 29.550\nor  43 27 05.8 N 80 29 33.0 W")
+            else ShowKey(::go)
             Results(listOfNotNull(found), near)
         }
     }
@@ -501,26 +526,41 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         var found by remember { mutableStateOf<List<Found>>(emptyList()) }
         var searched by remember { mutableStateOf("") }
         val near = remember { here }
-        LaunchedEffect(typed) {
-            kotlinx.coroutines.delay(200) // wait for a pause in the typing
+        val page = remember { pages.last() }
+        fun look(then: (List<Found>) -> Unit) {
             val asked = typed
             Nav.search({
-                val spot = if (towns) null else spotFrom(asked)
-                if (spot != null) listOf(atPosition(spot)) else if (towns) Nav.finder.towns(asked, near) else Nav.finder.streets(asked, near)
+                val spot = anySpotFrom(asked)
+                when {
+                    spot != null -> listOf(atPosition(spot, exactly(asked)!!))
+                    towns -> Nav.finder.towns(asked, near)
+                    else -> Nav.finder.streets(asked, near).ifEmpty { Nav.finder.closest(asked, near) }
+                }
             }) {
-                if (typed == asked) { found = it; searched = asked }
+                if (typed == asked) { found = it; searched = asked; then(it) }
             }
         }
+        // Searches again, as the list may be behind the typing.
+        fun go() = look { all -> if (pages.lastOrNull() === page) all.firstOrNull()?.let(::show) }
+        LaunchedEffect(typed) {
+            kotlinx.coroutines.delay(200) // wait for a pause in the typing
+            look {}
+        }
         Column {
-            Field(typed) { typed = it }
+            Field(typed, ::go) { typed = it }
+            if (typed.isNotBlank()) ShowKey(::go)
             if (typed.isBlank()) Note(if (towns) "Type the start of a name, like  STRAT" else "Type any part, like  KING ST W HAMILTON\nor with a number:  240 KING ST W KITCHENER")
-            else if (found.isEmpty() && searched == typed) Note("NOTHING FOUND")
+            else if (found.isEmpty() && searched == typed) Note("NOT FOUND ON THIS MAP.\nCheck the spelling, add the town, or type its GPS coordinates.")
             Results(found, near)
         }
     }
 
     @Composable
-    private fun Field(value: String, onChange: (String) -> Unit) {
+    private fun ShowKey(onPress: () -> Unit) =
+        Button("SHOW ON MAP", Modifier.fillMaxWidth().padding(horizontal = 8.dp).padding(bottom = 8.dp).height(56.dp), 20.sp, Banner, onPress = onPress)
+
+    @Composable
+    private fun Field(value: String, onEnter: () -> Unit, onChange: (String) -> Unit) {
         val focus = remember { FocusRequester() }
         LaunchedEffect(Unit) { focus.requestFocus() }
         BasicTextField(
@@ -529,7 +569,8 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
             singleLine = true,
             textStyle = TextStyle(Color.Black, 21.sp, FontWeight.Bold),
             cursorBrush = SolidColor(Color.Black),
-            keyboardOptions = KeyboardOptions(KeyboardCapitalization.Characters, autoCorrectEnabled = false),
+            keyboardOptions = KeyboardOptions(KeyboardCapitalization.Characters, autoCorrectEnabled = false, imeAction = ImeAction.Go),
+            keyboardActions = KeyboardActions(onGo = { onEnter() }),
         )
     }
 
@@ -580,7 +621,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
                         .filter { it.isNotEmpty() }.joinToString("  -  "),
                     color = Dim, fontSize = 15.sp,
                 )
-                if (f.name != coordinates(f.spot)) Text("GPS " + coordinates(f.spot), color = Dim, fontSize = 15.sp)
+                if (f.name != f.at) Text("GPS " + f.at, color = Dim, fontSize = 15.sp)
                 if (!Nav.hasPosition) Note("No GPS position yet, so the route will start from downtown Toronto.")
                 else if (!Nav.live) Note("No GPS signal right now. The route will start from your last known position.")
             }
@@ -598,11 +639,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
             }
             item { Button("GO!", Modifier.fillMaxWidth().height(72.dp), 26.sp, Banner) { Nav.go(f); pages.clear(); follow() } }
             item {
-                Button("SHOW ON MAP", Modifier.fillMaxWidth().height(56.dp)) {
-                    looking = f.spot.x.toDouble() to f.spot.y.toDouble()
-                    pointedAt = f
-                    pages.clear()
-                }
+                Button("SHOW ON MAP", Modifier.fillMaxWidth().height(56.dp)) { show(f) }
             }
             if (f.street >= 0) item {
                 Button("PICK A CROSS STREET", Modifier.fillMaxWidth().height(56.dp)) {
@@ -624,8 +661,9 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     private fun NamePage(f: Found) {
         var name by remember { mutableStateOf(f.name) }
         Column {
-            Field(name) { name = it.take(40) }
-            Button("SAVE", Modifier.fillMaxWidth().padding(8.dp).height(60.dp)) { Nav.save(f, name); back() }
+            fun save() { Nav.save(f, name); back() }
+            Field(name, ::save) { name = it.take(40) }
+            Button("SAVE", Modifier.fillMaxWidth().padding(8.dp).height(60.dp)) { save() }
         }
     }
 

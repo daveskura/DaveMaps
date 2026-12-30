@@ -147,11 +147,12 @@ object Nav {
 
     // ---- saved places -------------------------------------------------------------------------
 
-    private fun format(f: Found) = listOf(f.name, f.detail, f.spot.x, f.spot.y).joinToString("\t")
+    private fun format(f: Found) = listOf(f.name, f.detail, f.spot.x, f.spot.y, f.at).joinToString("\t")
     private fun parse(s: String): Found? {
         val p = s.split('\t')
-        if (p.size != 4) return null
-        return Found(p[0], p[1], Spot(p[2].toIntOrNull() ?: return null, p[3].toIntOrNull() ?: return null))
+        if (p.size !in 4..5) return null // four in lists saved before coordinates were kept in full
+        val spot = Spot(p[2].toIntOrNull() ?: return null, p[3].toIntOrNull() ?: return null)
+        return Found(p[0], p[1], spot, at = p.getOrNull(4) ?: coordinates(spot))
     }
 
     private fun list(key: String) = watched { prefs.getString(key, "")!! }.lines().mapNotNull(::parse)
@@ -165,7 +166,7 @@ object Nav {
 
     fun save(f: Found, name: String) {
         val clean = name.replace(Regex("\\s+"), " ").trim().ifEmpty { f.name }
-        store("saved", listOf(Found(clean, f.detail.ifEmpty { f.name }, f.spot)) + saved.filter { it.spot != f.spot })
+        store("saved", listOf(Found(clean, f.detail.ifEmpty { f.name }, f.spot, at = f.at)) + saved.filter { it.spot != f.spot })
         changed()
     }
 
@@ -190,9 +191,11 @@ object Nav {
             if (read == null && !file.exists()) return@runCatching emptyList()
             val text = read?.invoke() ?: file.readText()
             val all = PrivatePlaces.read(text).map { p ->
-                val spot = p.spot ?: spotFrom(p.address) ?: finder.address(p.address)
-                val note = listOf("Phone: ${p.phone}".takeIf { p.phone.isNotEmpty() }, p.note.ifEmpty { null })
-                Private(p, spot?.let { Found(p.name, p.address, it, note = note.filterNotNull().joinToString("\n")) })
+                val exact = p.spot ?: anySpotFrom(p.address) ?: finder.address(p.address)
+                val spot = exact ?: finder.address(p.address, guess = true)
+                val approx = "Approximate: this house number is not on the map".takeIf { exact == null }
+                val note = listOf(approx, "Phone: ${p.phone}".takeIf { p.phone.isNotEmpty() }, p.note.ifEmpty { null })
+                Private(p, spot?.let { Found(p.name, p.address, it, note = note.filterNotNull().joinToString("\n"), at = p.at ?: exactly(p.address) ?: coordinates(it)) })
             }
             if (read != null) AtomicFile(file).let { a ->
                 val out = a.startWrite()
