@@ -187,7 +187,8 @@ class MapTest {
             "SEASONAL", "RULES APPLY", "ONLY IF OPENED")
         assertEquals(emptyList<String>(), d.entries.map { it.access }.distinct() - known)
         assertEquals(d.entries.size, d.categories.sumOf { d.nearest(it, HAMILTON).size })
-        val far = d.entries.filter { (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
+        // The Toronto Islands have no roads for cars, and their entries say so.
+        val far = d.entries.filter { "reached by ferry" !in it.notes && (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
         println("more than 600 m from a road: ${far.map { "${it.name}, ${it.town}" }}")
         assertTrue("${far.size}", far.size < 10)
         for (e in d.entries) {
