@@ -38,6 +38,7 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
   exactly that spot, whatever is or is not there.
 - **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton,
   Toronto and Waterloo Region, nearest first, with phone, hours and who may use them.
+  Press **SHOW** to list only the places within a distance, or in one city.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
 - **Green banner**: the next turn. Tap it for the full list of directions.
 - **Drag** the map to look around, **CAR** to come back. **Press and hold** to drop a flag and go there.

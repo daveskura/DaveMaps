@@ -200,6 +200,17 @@ class MapTest {
         assertEquals("TREAT FIRST", d.at(Found(spring.name, "", spring.spot))?.access)
     }
 
+    @Test fun emergencyListsCanBeLimited() {
+        val d = File("src/main/assets/emergency.tsv").useLines { Directory(it) }
+        val all = d.nearest("Pharmacies", KITCHENER)
+        val close = d.nearest("Pharmacies", KITCHENER, Only(metres = 5000.0))
+        assertTrue("${close.size}", close.size in 10..all.size / 2)
+        assertEquals(all.take(close.size).map { it.spot }, close.map { it.spot }) // the near end of the whole list
+        assertTrue(Units.metres(KITCHENER, close.last().spot) <= 5000 && Units.metres(KITCHENER, all[close.size].spot) > 5000)
+        for (c in d.categories) assertEquals(c, d.nearest(c, KITCHENER).size, d.towns.sumOf { d.nearest(c, KITCHENER, Only(town = it)).size })
+        assertTrue(d.nearest("Pharmacies", HAMILTON, Only(town = "Cambridge")).all { it.info!!.town == "Cambridge" })
+    }
+
     @Test fun privateAddressesAreFoundExactlyOrNotAtAll() {
         fun away(address: String, from: Spot) = finder.address(address)?.let { Units.metres(it, from) }
         assertTrue(away("100 King St W, Hamilton", HAMILTON)!! < 600) // not the ones in Dundas or Stoney Creek
