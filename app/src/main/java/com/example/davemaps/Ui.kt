@@ -27,6 +27,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
@@ -88,6 +89,9 @@ private sealed class Page(val title: String) {
     class Private : Page("PRIVATE PLACES")
     class Position : Page("GPS COORDINATES")
     class Emergency : Page("EMERGENCY")
+    /** One category of the emergency directory. It keeps its place in the list while another page is open. */
+    class Listing(val category: String) : Page(category.substringBefore(" (").uppercase()) { var list = LazyListState() }
+    class Limit : Page("SHOW PLACES")
     class Type(val towns: Boolean) : Page(if (towns) "TOWN OR CITY" else "STREET OR ADDRESS")
     class Pick(title: String, val find: () -> List<Found>) : Page(title)
     class Place(val f: Found) : Page("GO TO")
@@ -101,6 +105,7 @@ private val Ink = Color(0xFFF2F0E4)
 private val Dim = Color(0xFFA9ADB3)
 private val Banner = Color(0xFF0B6B32)
 private val Amber = Color(0xFFFFC22E)
+private val EVERYWHERE = "Everywhere" to Only()
 
 class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Unit) {
     private val pages = mutableStateListOf<Page>()
@@ -108,6 +113,9 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     // When the driver drags the map it stops following the car until CAR is pressed.
     private var looking by mutableStateOf<Pair<Double, Double>?>(null)
     private var pointedAt by mutableStateOf<Found?>(null)
+
+    // What the emergency lists are limited to, and how that reads. Starts as everywhere each time the app starts.
+    private var only by mutableStateOf(EVERYWHERE)
 
     fun back(): Boolean {
         if (pages.isNotEmpty()) { pages.removeAt(pages.lastIndex); return true }
@@ -403,6 +411,8 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         is Page.Private -> PrivatePage()
         is Page.Position -> PositionPage()
         is Page.Emergency -> EmergencyPage()
+        is Page.Listing -> ListingPage(p)
+        is Page.Limit -> LimitPage()
         is Page.Type -> TypePage(p.towns)
         is Page.Pick -> PickPage(p.find)
         is Page.Place -> PlacePage(p.f)
@@ -493,13 +503,49 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
 
     @Composable
     private fun EmergencyPage() {
-        Nav.version
-        val near = Nav.position
         LazyColumn(Modifier.fillMaxSize().padding(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             item { Note("Call 911 if you can. Hours and access may have changed since this list was made in the winter of 2026-27.") }
+            item { LimitKey() }
             itemsIndexed(Nav.emergency.categories) { _, c ->
-                Button(c, Modifier.fillMaxWidth().height(56.dp), 16.sp) {
-                    open(Page.Pick(c.substringBefore(" (").uppercase()) { Nav.emergency.nearest(c, near) })
+                Button(c, Modifier.fillMaxWidth().height(56.dp), 16.sp) { open(Page.Listing(c)) }
+            }
+        }
+    }
+
+    /** Shows what the lists are limited to, in green when something is being left out. */
+    @Composable
+    private fun LimitKey() =
+        Button("SHOW: ${only.first.uppercase()} ▼", Modifier.fillMaxWidth().height(56.dp), 17.sp, if (only === EVERYWHERE) null else Banner) { open(Page.Limit()) }
+
+    @Composable
+    private fun ListingPage(p: Page.Listing) {
+        val found = remember(only) { Nav.emergency.nearest(p.category, Nav.position, only.second) }
+        Column {
+            Box(Modifier.padding(6.dp)) { LimitKey() }
+            if (found.isEmpty()) {
+                val next = remember { Nav.emergency.nearest(p.category, Nav.position).first() }
+                Note("None listed here. The nearest is ${next.name}, ${Guide.distance(Units.metres(Nav.position, next.spot), Nav.metric.value)} away.")
+                Button("SHOW EVERYWHERE", Modifier.fillMaxWidth().padding(6.dp).height(56.dp)) { only = EVERYWHERE }
+            } else Results(found, p.list)
+        }
+    }
+
+    @Composable
+    private fun LimitPage() {
+        val km = Nav.metric.value
+        val near = listOf(5, 10, 25, 50).map { "Within $it ${if (km) "km" else "miles"}" to Only(metres = it * if (km) 1000.0 else 1609.344) }
+        val towns = Nav.emergency.towns.map { (if (it == "Toronto") "Toronto (central)" else it) to Only(town = it) }
+        fun choose(o: Pair<String, Only>) {
+            only = o
+            pages.filterIsInstance<Page.Listing>().forEach { it.list = LazyListState() }
+            back()
+        }
+        LazyColumn(Modifier.fillMaxSize().padding(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            item { Button("EVERYWHERE", Modifier.fillMaxWidth().height(56.dp), 17.sp) { choose(EVERYWHERE) } }
+            for (group in listOf(near, towns)) itemsIndexed(group.chunked(2)) { _, row ->
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    for (o in row) Button(o.first, Modifier.weight(1f).height(56.dp), 16.sp) { choose(o) }
+                    if (row.size < 2) Spacer(Modifier.weight(1f))
                 }
             }
         }
@@ -589,10 +635,10 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
 
     /** Distances are always from the car, as on the page for each place. */
     @Composable
-    private fun Results(found: List<Found>) {
+    private fun Results(found: List<Found>, list: LazyListState = remember { LazyListState() }) {
         val near = remember(found) { Nav.position }
         val km = Nav.metric.value
-        LazyColumn(Modifier.fillMaxSize()) {
+        LazyColumn(Modifier.fillMaxSize(), list) {
             itemsIndexed(found) { i, f ->
                 Row(
                     Modifier.fillMaxWidth().background(if (i % 2 == 0) Color(0xFF2C3036) else Case)

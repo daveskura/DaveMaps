@@ -18,6 +18,11 @@ class Entry(
     fun found() = Found(name, "$address, $town", spot, info = this)
 }
 
+/** Which places to list: those within [metres] of the car, those in [town], or with neither, all of them. */
+class Only(val metres: Double? = null, val town: String? = null) {
+    fun has(e: Entry, from: Spot) = (metres == null || Units.metres(from, e.spot) <= metres) && (town == null || e.town == town)
+}
+
 /** The emergency directory joined by the build from the area files in directory/. */
 class Directory(lines: Sequence<String>) {
     val entries: List<Entry> = lines.filter { it.isNotBlank() }.map { line ->
@@ -29,8 +34,10 @@ class Directory(lines: Sequence<String>) {
     val categories: List<String> = entries.map { it.category }.distinct()
         .sortedBy { c -> FIRST.indexOf(c).let { if (it < 0) FIRST.size else it } }
 
-    fun nearest(category: String, from: Spot): List<Found> =
-        entries.filter { it.category == category }.sortedBy { Units.metres(from, it.spot) }.map { it.found() }
+    val towns: List<String> = entries.map { it.town }.distinct().sorted()
+
+    fun nearest(category: String, from: Spot, only: Only = Only()): List<Found> =
+        entries.filter { it.category == category && only.has(it, from) }.sortedBy { Units.metres(from, it.spot) }.map { it.found() }
 
     /** The entry for a place chosen earlier, so its warnings are still shown from SAVED or RECENT. */
     fun at(f: Found): Entry? = entries.filter { it.spot == f.spot }.let { l -> l.find { it.name == f.name } ?: l.firstOrNull() }
