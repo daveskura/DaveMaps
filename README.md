@@ -44,6 +44,8 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
 - **Drag** the map to look around, **CAR** to come back. **Press and hold** to drop a flag and go there.
 - **DEMO DRIVE** (on the directions page) plays the trip without moving.
 - **SETUP**: km or miles, night colours, voice, avoiding tolls, highways or ferries.
+- **SETUP, ABOUT DAVEMAPS**: which version you have, a link to the latest one, when each area of the emergency
+  directory was last checked, and credits.
 
 The 407 is avoided unless you allow it in SETUP.
 
