@@ -496,7 +496,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     private fun EmergencyPage() {
         val near = here
         LazyColumn(Modifier.fillMaxSize().padding(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            item { Note("Call 911 if you can. Hours and access may have changed since this list was made in December 2026.") }
+            item { Note("Call 911 if you can. Hours and access may have changed since this list was made in the winter of 2026-27.") }
             itemsIndexed(Nav.emergency.categories) { _, c ->
                 Button(c, Modifier.fillMaxWidth().height(56.dp), 16.sp) {
                     open(Page.Pick(c.substringBefore(" (").uppercase()) { Nav.emergency.nearest(c, near) })

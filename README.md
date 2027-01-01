@@ -36,8 +36,8 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
   Or press **SHOW ON MAP** to put a flag on it. An address that is not on the map gets the closest match.
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
-- **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton and Hamilton,
-  nearest first, with phone, hours and who may use them.
+- **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton
+  and Toronto, nearest first, with phone, hours and who may use them.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
 - **Green banner**: the next turn. Tap it for the full list of directions.
 - **Drag** the map to look around, **CAR** to come back. **Press and hold** to drop a flag and go there.
@@ -67,16 +67,30 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 
 ## Updating the emergency directory
 
-**FIND, EMERGENCY** comes from the spreadsheet in `tools`, which is version 6 of the Peel and GTA West Emergency
-Directory. After changing it, with `openpyxl` installed:
+**FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
+`hamilton.tsv` and `toronto.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
+date in the `# Checked:` line.
 
-`python tools/3_directory.py tools/Peel_and_GTA_West_Emergency_Directory_v6.xlsx app/src/main/assets/emergency.tsv`
+To add an area, add another file with the same column headings and these lines at the top:
 
-Entries with no position are left out, and the script lists them. The unit tests check the number of entries, so
-update that too.
+- `# Area:` its name
+- `# Checked:` the year and month the entries were last checked
+- `# Bounds:` south, west, north and east limits in degrees, to catch misplaced entries
+- `# Credit:` one line for each source whose licence asks for credit. Add it to the credits below too.
 
-`directory/Emergency_Directory.gpx` is the same list for iPhone. Replace it from the same version of the directory, and
-attach it to every release under that exact name, because the iPhone link above opens the copy on the latest release.
+Every `ID` must be different across all the files. Leave the latitude and longitude empty if the position is not known:
+the place stays in the file, but is left out of the app. A new category must also be added to `Directory.kt`.
+
+The build joins the files into the app and stops if it finds a mistake, giving the file and line. To check them without
+building the app, run `gradlew joinDirectory`. People get the changes with the next release of the app.
+
+The build also rewrites `directory/Emergency_Directory.gpx`, which has every area in one file and is the only way iPhone
+users get the directory. Do not edit it by hand. Commit it along with the area files, and attach it to every release under
+that exact name, because the iPhone link above opens the copy on the latest release.
+
+`directory/notes` is for reference and is not in the app: `left_out.tsv` has places that were removed and why, so they are
+not added again by mistake, and `elected_contacts.tsv` has elected and city contacts.
 
 Everything in it goes to everyone who gets the app, so keep private addresses out.
 
@@ -114,9 +128,9 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
 - The map (`map` and `tools/great_lakes.json`) is made from OpenStreetMap: © OpenStreetMap contributors, under the
   [Open Database Licence](https://www.openstreetmap.org/copyright). Anything you make from it must credit them and
   stay under that licence.
-- The emergency directory was compiled in December 2026 from OpenStreetMap,
+- The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap,
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
-  City of Mississauga, City of Brampton, City of Burlington, Region of Peel, Halton Region, and the towns of Oakville,
+  City of Mississauga, City of Brampton, City of Burlington, City of Toronto, Region of Peel, Halton Region, and the towns of Oakville,
   Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.
 
   Their notices and terms:
@@ -129,6 +143,9 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
     [Open Government Licence - Town of Oakville](https://www.oakville.ca/town-hall/plans-strategies/open-data/open-data-licence).
   - Contains information licensed under the
     [Open Government Licence - Milton](https://discover-milton.hub.arcgis.com/pages/disclaimer-and-terms-of-use).
+  - Contains information licensed under the
+    [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/).
+  - Most Toronto food bank details come from [Daily Bread Food Bank](https://www.dailybread.ca/).
   - Contains data from the City of Brampton, adapted, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
   - Contains City of Mississauga and City of Burlington open data. Anyone reusing that data is bound by the same terms:
     [Mississauga](https://mississauga.ca/file/COM/CityOfMississaugaTermsOfUse.pdf),
