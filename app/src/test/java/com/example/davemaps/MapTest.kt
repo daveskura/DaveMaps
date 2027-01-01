@@ -175,8 +175,17 @@ class MapTest {
 
     @Test fun everyEmergencyPlaceCanBeReached() {
         val d = File("src/main/assets/emergency.tsv").useLines { Directory(it) }
-        assertEquals(1949, d.entries.size)
-        assertEquals(25, d.categories.size)
+        // Every place with a position in the area files is in the app. A new category needs adding to FIRST.
+        val areas = File("../directory").listFiles { f -> f.extension == "tsv" }!!.associate { f ->
+            f.name to f.readLines().count { l -> l.split('\t').let { it.size == 13 && it[5].toDoubleOrNull() != null } }
+        }
+        println("places in each area: $areas")
+        assertTrue("$areas", areas.size >= 3 && areas.values.all { it > 0 })
+        assertEquals(areas.values.sum(), d.entries.size)
+        assertEquals(emptyList<String>(), d.categories - Directory.FIRST.toSet())
+        val known = setOf("DO NOT DRINK", "TREAT FIRST", "NOT PUBLIC", "PUBLIC 24/7", "EMERGENCY 24/7", "PUBLIC HOURS", "BUSINESS",
+            "SEASONAL", "RULES APPLY", "ONLY IF OPENED")
+        assertEquals(emptyList<String>(), d.entries.map { it.access }.distinct() - known)
         assertEquals(d.entries.size, d.categories.sumOf { d.nearest(it, HAMILTON).size })
         val far = d.entries.filter { (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
         println("more than 600 m from a road: ${far.map { "${it.name}, ${it.town}" }}")

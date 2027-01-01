@@ -1,3 +1,5 @@
+import java.nio.ByteBuffer
+import java.nio.charset.CharacterCodingException
 import java.util.Properties
 import java.util.zip.GZIPInputStream
 
@@ -92,7 +94,96 @@ val unpackMap = tasks.register("unpackMap") {
         GZIPInputStream(packed.inputStream().buffered()).use { i -> map.outputStream().use { i.copyTo(it) } }
     }
 }
-tasks.named("preBuild") { dependsOn(unpackMap) }
+
+// Joins the area files in directory/ into the list inside the app and the GPS file for iPhone.
+// Any mistake in them stops the build. Places without a position are checked but left out.
+val joinDirectory = tasks.register("joinDirectory") {
+    val folder = rootProject.layout.projectDirectory.dir("directory")
+    val areas = folder.asFileTree.matching { include("*.tsv") }
+    val list = layout.projectDirectory.file("src/main/assets/emergency.tsv").asFile
+    val gpx = folder.file("Emergency_Directory.gpx").asFile
+    inputs.files(areas).withPathSensitivity(PathSensitivity.RELATIVE)
+    outputs.files(list, gpx)
+    doLast {
+        val columns = listOf("ID", "Municipality", "Category", "Name", "Address", "Latitude", "Longitude", "Phone",
+            "Usual hours", "Access", "What to know", "Source", "Confidence")
+        val required = listOf(0, 1, 2, 3, 9, 11, 12)
+        val forApp = listOf(2, 3, 4, 1, 5, 6, 7, 8, 9, 10, 11, 12)
+        val wrong = mutableListOf<String>()
+        val ids = HashMap<String, String>()
+        val places = HashMap<List<String>, String>()
+        val lines = StringBuilder()
+        val points = StringBuilder()
+        fun xml(s: String) = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+        for (file in areas.files.sortedBy { it.name }) {
+            val text = try {
+                Charsets.UTF_8.newDecoder().decode(ByteBuffer.wrap(file.readBytes())).toString()
+            } catch (_: CharacterCodingException) {
+                wrong += "${file.name}: not saved as UTF-8 text"
+                continue
+            }
+            val about = HashMap<String, String>()
+            var box: List<Double>? = null
+            var headed = false
+            var kept = 0
+            val left = mutableListOf<String>()
+            text.removePrefix("\uFEFF").lines().forEachIndexed { i, line ->
+                val where = "${file.name} line ${i + 1}"
+                // Excel puts quotes round some cells when it saves.
+                val c = line.split('\t').map { cell ->
+                    val t = cell.trim()
+                    if (t.length > 1 && t.startsWith('"') && t.endsWith('"')) t.substring(1, t.length - 1).replace("\"\"", "\"").trim() else t
+                }
+                if (c.all { it.isEmpty() }) return@forEachIndexed
+                if (c[0].startsWith("#")) {
+                    about[c[0].removePrefix("#").substringBefore(":").trim()] = c[0].substringAfter(":", "").trim()
+                    return@forEachIndexed
+                }
+                if (!headed) {
+                    headed = true
+                    for (k in listOf("Area", "Checked", "Bounds", "Credit")) if (about[k].isNullOrEmpty()) wrong += "${file.name}: no \"# $k:\" line at the top"
+                    box = about["Bounds"]?.split(' ')?.mapNotNull { it.toDoubleOrNull() }?.takeIf { it.size == 4 && it[0] < it[2] && it[1] < it[3] }
+                    if (box == null) wrong += "${file.name}: Bounds must be south, west, north and east, with spaces between"
+                    if (c != columns) wrong += "$where: the column headings must be ${columns.joinToString()}"
+                    return@forEachIndexed
+                }
+                if (c.size != columns.size) {
+                    wrong += "$where: ${c.size} columns instead of ${columns.size}"
+                    return@forEachIndexed
+                }
+                for (r in required) if (c[r].isEmpty()) wrong += "$where: no ${columns[r]}"
+                ids.put(c[0], where)?.let { wrong += "$where: ID ${c[0]} is already used at $it" }
+                if (c[5].isEmpty() && c[6].isEmpty()) {
+                    left += "${c[0]} ${c[3]}"
+                    return@forEachIndexed
+                }
+                val lat = c[5].toDoubleOrNull()
+                val lon = c[6].toDoubleOrNull()
+                if (lat == null || lon == null) {
+                    wrong += "$where: bad position ${c[5]}, ${c[6]}"
+                    return@forEachIndexed
+                }
+                box?.let { b -> if (lat !in b[0]..b[2] || lon !in b[1]..b[3]) wrong += "$where: ${c[3]} at $lat, $lon is outside the area" }
+                places.put(listOf(c[2], c[3].lowercase(), "$lat", "$lon"), where)?.let { wrong += "$where: ${c[3]} is already listed at $it" }
+                kept++
+                lines.append(forApp.joinToString("\t") { c[it] }).append('\n')
+                val about1 = listOf(4, 7, 8, 9, 10).map { c[it] }.filter { it.isNotEmpty() }.joinToString("; ")
+                points.append("<wpt lat=\"${c[5]}\" lon=\"${c[6]}\"><name>${xml("${c[0]} ${c[3]}")}</name><desc>${xml(about1)}</desc><type>${xml(c[2])}</type></wpt>\n")
+            }
+            if (kept == 0) wrong += "${file.name}: no places"
+            println("${about["Area"]}: $kept places, checked ${about["Checked"]}" + if (left.isEmpty()) "" else "; no position, so left out: ${left.joinToString()}")
+        }
+        if (lines.isEmpty() && wrong.isEmpty()) wrong += "no area files found"
+        if (wrong.isNotEmpty()) throw GradleException("Mistakes in the emergency directory:\n" + wrong.joinToString("\n") { "  $it" })
+        list.writeText(lines.toString())
+        gpx.writeText("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n" +
+            "<gpx version=\"1.1\" creator=\"DaveMaps emergency directory\" xmlns=\"http://www.topografix.com/GPX/1/1\">\n$points</gpx>\n")
+    }
+}
+tasks.named("preBuild") { dependsOn(unpackMap, joinDirectory) }
 
 // The tests read the map and directory directly, so they must run again when either changes.
-tasks.withType<Test>().configureEach { inputs.dir("src/main/assets").withPropertyName("maps") }
+tasks.withType<Test>().configureEach {
+    inputs.dir("src/main/assets").withPropertyName("maps")
+    inputs.files(rootProject.fileTree("directory") { include("*.tsv") }).withPropertyName("areas")
+}

@@ -18,7 +18,7 @@ class Entry(
     fun found() = Found(name, "$address, $town", spot, info = this)
 }
 
-/** The emergency directory made by tools/3_directory.py. */
+/** The emergency directory joined by the build from the area files in directory/. */
 class Directory(lines: Sequence<String>) {
     val entries: List<Entry> = lines.filter { it.isNotBlank() }.map { line ->
         val c = line.split('\t')
@@ -35,12 +35,16 @@ class Directory(lines: Sequence<String>) {
     /** The entry for a place chosen earlier, so its warnings are still shown from SAVED or RECENT. */
     fun at(f: Found): Entry? = entries.filter { it.spot == f.spot }.let { l -> l.find { it.name == f.name } ?: l.firstOrNull() }
 
-    private companion object {
+    companion object {
+        /** Every category, in the order shown. */
         val FIRST = listOf(
             "Hospitals and urgent care", "Paramedic vestibules, open 24/7", "Police stations", "Fire stations",
             "Paramedic stations", "Places that may open as emergency centres", "Homeless shelters",
             "Food banks and meals", "Drinking water", "Lakes, rivers and springs (untreated water)", "Public washrooms",
             "Pharmacies", "Community health and dialysis", "Home oxygen suppliers", "Gas stations", "Propane",
+            "Libraries", "Community and recreation centres", "Amateur radio groups", "Government and Red Cross offices",
+            "Hardware, tools and general supplies", "Camping, stoves and firewood", "Bike shops and repair", "Vets",
+            "MP and MPP offices",
         )
     }
 }

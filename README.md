@@ -67,16 +67,30 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 
 ## Updating the emergency directory
 
-**FIND, EMERGENCY** comes from the spreadsheet in `tools`, which is version 6 of the Peel and GTA West Emergency
-Directory. After changing it, with `openpyxl` installed:
+**FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv` and
+`hamilton.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
+date in the `# Checked:` line.
 
-`python tools/3_directory.py tools/Peel_and_GTA_West_Emergency_Directory_v6.xlsx app/src/main/assets/emergency.tsv`
+To add an area, add another file with the same column headings and these lines at the top:
 
-Entries with no position are left out, and the script lists them. The unit tests check the number of entries, so
-update that too.
+- `# Area:` its name
+- `# Checked:` the year and month the entries were last checked
+- `# Bounds:` south, west, north and east limits in degrees, to catch misplaced entries
+- `# Credit:` one line for each source whose licence asks for credit. Add it to the credits below too.
 
-`directory/Emergency_Directory.gpx` is the same list for iPhone. Replace it from the same version of the directory, and
-attach it to every release under that exact name, because the iPhone link above opens the copy on the latest release.
+Every `ID` must be different across all the files. Leave the latitude and longitude empty if the position is not known:
+the place stays in the file, but is left out of the app. A new category must also be added to `Directory.kt`.
+
+The build joins the files into the app and stops if it finds a mistake, giving the file and line. To check them without
+building the app, run `gradlew joinDirectory`. People get the changes with the next release of the app.
+
+The build also rewrites `directory/Emergency_Directory.gpx`, which has every area in one file and is the only way iPhone
+users get the directory. Do not edit it by hand. Commit it along with the area files, and attach it to every release under
+that exact name, because the iPhone link above opens the copy on the latest release.
+
+`directory/notes` is for reference and is not in the app: `left_out.tsv` has places that were removed and why, so they are
+not added again by mistake, and `elected_contacts.tsv` has elected and city contacts.
 
 Everything in it goes to everyone who gets the app, so keep private addresses out.
 
