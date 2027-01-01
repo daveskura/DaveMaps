@@ -37,7 +37,7 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
 - **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton,
-  Toronto, Waterloo Region, York Region, Ottawa, London, Barrie and Orangeville, nearest first, with phone, hours and who may use them.
+  Toronto, Waterloo Region, York Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville and Kingston, nearest first, with phone, hours and who may use them.
   Press **SHOW** to list only the places within a distance, or in one city.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
 - **Green banner**: the next turn. Tap it for the full list of directions.
@@ -69,7 +69,7 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 ## Updating the emergency directory
 
 **FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
-`hamilton.tsv`, `barrie.tsv`, `london.tsv`, `orangeville.tsv`, `ottawa.tsv`, `toronto.tsv`, `waterloo.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `kingston.tsv`, `london.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `toronto.tsv`, `waterloo.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
 text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
 date in the `# Checked:` line.
 
@@ -132,7 +132,7 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
 - The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap,
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
   City of Mississauga, City of Brampton, City of Burlington, City of Toronto, City of Kitchener, City of
-  Waterloo, City of Cambridge, Region of Waterloo, York Region, City of Ottawa, City of London, City of Barrie, Town of Orangeville, Region of Peel, Halton Region, and the towns of Oakville,
+  Waterloo, City of Cambridge, Region of Waterloo, York Region, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
   Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.
 
   Their notices and terms:
@@ -156,6 +156,8 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
   - Contains information licensed under the
     [Open Government Licence – Barrie](https://www.barrie.ca/Online%20Services/PublishingImages/OpenData_Images/COB_DataLicense.pdf).
   - Contains information licensed under the Open Government Licence – Orangeville.
+  - Contains information licensed under the
+    [Open Data Licence – City of Kingston](https://www.cityofkingston.ca/documents/10180/144997/CityofKingston_OpenDataLicense.pdf).
   - City of London open data, used and passed on under its
     [Terms of Use](https://london.maps.arcgis.com/sharing/rest/content/items/e31458fd0c7e41dd9f93144a9550781d/data).
   - Contains public sector information made available under The Regional Municipality of York's
