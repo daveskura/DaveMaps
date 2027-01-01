@@ -125,7 +125,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         pages.clear()
     }
 
-    /** Distances in lists are from the car, or from the middle of the map when looking elsewhere. */
+    /** Where a typed address or town is looked for first: the middle of the map when looking elsewhere, or the car. */
     private val here get() = looking?.let { Spot(it.first.toInt(), it.second.toInt()) } ?: Nav.position
 
     @Composable
@@ -414,7 +414,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     @Composable
     private fun MenuPage() {
         Nav.version
-        val near = here
+        val near = Nav.position
         fun poi(kind: Int) = { Nav.map.nearestPois(kind, near, 40).map { Found(it.first, "", it.second) } }
         val items: List<Pair<String, () -> Unit>> = listOf(
             "ADDRESS" to { open(Page.Type(false)) },
@@ -459,7 +459,6 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     private fun PositionPage() {
         var typed by remember { mutableStateOf("") }
         var found by remember { mutableStateOf<Found?>(null) }
-        val near = remember { here }
         val spot = anySpotFrom(typed)
         val at = exactly(typed).orEmpty()
         // The flag goes up at once; what is nearby only fills in its label.
@@ -476,7 +475,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
             Field(typed, ::go) { typed = it }
             if (spot == null) Note((if (typed.isBlank()) "" else "Two numbers are needed, up to 90 and up to 180.\n\n") + "Latitude first, then longitude, like\n43.4516, -80.4925\nor  N 43 27.096 W 80 29.550\nor  43 27 05.8 N 80 29 33.0 W")
             else ShowKey(::go)
-            Results(listOfNotNull(found), near)
+            Results(listOfNotNull(found))
         }
     }
 
@@ -488,13 +487,14 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
             if (Nav.privateTrouble.isNotEmpty()) Note("The file could not be loaded.\n${Nav.privateTrouble}")
             if (all.isEmpty()) Note("Nothing loaded on this phone.\nUse SETUP, PRIVATE PLACES, LOAD.")
             if (lost.isNotEmpty()) Note("Address not found, so add lat and lon to the file:\n" + lost.joinToString("\n") { it.place.name })
-            Results(all.mapNotNull { it.found }, remember { here })
+            Results(all.mapNotNull { it.found })
         }
     }
 
     @Composable
     private fun EmergencyPage() {
-        val near = here
+        Nav.version
+        val near = Nav.position
         LazyColumn(Modifier.fillMaxSize().padding(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             item { Note("Call 911 if you can. Hours and access may have changed since this list was made in the winter of 2026-27.") }
             itemsIndexed(Nav.emergency.categories) { _, c ->
@@ -551,7 +551,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
             if (typed.isNotBlank()) ShowKey(::go)
             if (typed.isBlank()) Note(if (towns) "Type the start of a name, like  STRAT" else "Type any part, like  KING ST W HAMILTON\nor with a number:  240 KING ST W KITCHENER")
             else if (found.isEmpty() && searched == typed) Note("NOT FOUND ON THIS MAP.\nCheck the spelling, add the town, or type its GPS coordinates.")
-            Results(found, near)
+            Results(found)
         }
     }
 
@@ -582,14 +582,15 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     private fun PickPage(find: () -> List<Found>) {
         Nav.version // a place may just have been forgotten
         var found by remember { mutableStateOf<List<Found>?>(null) }
-        val near = remember { here }
         LaunchedEffect(Unit) { Nav.search(find) { found = it } }
         if (found?.isEmpty() == true) Note("NOTHING HERE YET.\nFind a place, then choose SAVE or SET AS HOME.")
-        Results(found.orEmpty(), near)
+        Results(found.orEmpty())
     }
 
+    /** Distances are always from the car, as on the page for each place. */
     @Composable
-    private fun Results(found: List<Found>, near: Spot) {
+    private fun Results(found: List<Found>) {
+        val near = remember(found) { Nav.position }
         val km = Nav.metric.value
         LazyColumn(Modifier.fillMaxSize()) {
             itemsIndexed(found) { i, f ->
