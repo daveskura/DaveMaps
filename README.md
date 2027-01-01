@@ -37,7 +37,7 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
 - **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton,
-  Toronto and Waterloo Region, nearest first, with phone, hours and who may use them.
+  Toronto, Waterloo Region and York Region, nearest first, with phone, hours and who may use them.
   Press **SHOW** to list only the places within a distance, or in one city.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
 - **Green banner**: the next turn. Tap it for the full list of directions.
@@ -69,7 +69,7 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 ## Updating the emergency directory
 
 **FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
-`hamilton.tsv`, `toronto.tsv` and `waterloo.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+`hamilton.tsv`, `toronto.tsv`, `waterloo.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
 text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
 date in the `# Checked:` line.
 
@@ -132,7 +132,7 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
 - The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap,
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
   City of Mississauga, City of Brampton, City of Burlington, City of Toronto, City of Kitchener, City of
-  Waterloo, City of Cambridge, Region of Waterloo, Region of Peel, Halton Region, and the towns of Oakville,
+  Waterloo, City of Cambridge, Region of Waterloo, York Region, Region of Peel, Halton Region, and the towns of Oakville,
   Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.
 
   Their notices and terms:
@@ -152,6 +152,8 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
     [The Corporation of the City of Kitchener](https://www.kitchener.ca/en/council-and-city-administration/open-data-licence.aspx).
   - Contains information licensed under the
     [Open Government Licence – City of Cambridge](https://maps.cambridge.ca/images/opendata/Open%20Data%20Licence.pdf).
+  - Contains public sector information made available under The Regional Municipality of York's
+    [Open Data Licence](https://insights-york.opendata.arcgis.com/documents/york-region-open-data-licence/explore).
   - Most Toronto food bank details come from [Daily Bread Food Bank](https://www.dailybread.ca/).
   - Contains data from the City of Brampton, adapted, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
   - Contains City of Mississauga and City of Burlington open data. Anyone reusing that data is bound by the same terms:
