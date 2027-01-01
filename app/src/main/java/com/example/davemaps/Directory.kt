@@ -23,6 +23,33 @@ class Only(val metres: Double? = null, val town: String? = null) {
     fun has(e: Entry, from: Spot) = (metres == null || Units.metres(from, e.spot) <= metres) && (town == null || e.town == town)
 }
 
+/** What the About page says about the emergency directory, collected by the build from the top of each area file. */
+class About(lines: Sequence<String>) {
+    /** One area file: its name, the year and month it was last checked, and how many places it has. */
+    class Area(val name: String, val checked: String, val places: Int)
+
+    val areas = mutableListOf<Area>()
+    val credits = mutableListOf<String>()
+
+    init {
+        for (c in lines.filter { it.isNotBlank() }.map { it.split('\t') }) when (c[0]) {
+            "Area" -> areas += Area(c[1], c[2], c[3].toInt())
+            else -> credits += c[1]
+        }
+    }
+
+    /** The areas by when they were checked, newest first, such as "January 2027: Barrie, London". */
+    val checked: List<String>
+        get() = areas.groupBy { it.checked }.toSortedMap(reverseOrder()).map { (at, l) ->
+            MONTHS[at.takeLast(2).toInt() - 1] + " " + at.take(4) + ": " + l.map { it.name }.sorted().joinToString()
+        }
+
+    private companion object {
+        val MONTHS = listOf("January", "February", "March", "April", "May", "June", "July", "August", "September",
+            "October", "November", "December")
+    }
+}
+
 /** The emergency directory joined by the build from the area files in directory/. */
 class Directory(lines: Sequence<String>) {
     val entries: List<Entry> = lines.filter { it.isNotBlank() }.map { line ->

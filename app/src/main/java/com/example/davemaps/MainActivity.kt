@@ -7,6 +7,7 @@ import android.net.Uri
 import android.os.Bundle
 import android.provider.Settings
 import android.view.WindowManager
+import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.addCallback
@@ -26,7 +27,7 @@ class MainActivity : ComponentActivity() {
             bytes.decodeToString()
         }
     }
-    private val ui = Ui(::fixTrouble) { pickPrivate.launch(arrayOf("*/*")) }
+    private val ui = Ui(::fixTrouble, { pickPrivate.launch(arrayOf("*/*")) }, ::browse)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -61,6 +62,15 @@ class MainActivity : ComponentActivity() {
                 askedBefore = true
                 askLocation.launch(arrayOf(fine, Manifest.permission.ACCESS_COARSE_LOCATION))
             }
+        }
+    }
+
+    /** Hands a web address to the phone's browser. This app has no internet access of its own. */
+    private fun browse(address: String) {
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(address)))
+        } catch (_: ActivityNotFoundException) {
+            Toast.makeText(this, "No web browser found on this phone", Toast.LENGTH_LONG).show()
         }
     }
 

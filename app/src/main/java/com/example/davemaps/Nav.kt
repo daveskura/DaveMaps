@@ -54,6 +54,10 @@ object Nav {
         private set
     lateinit var emergency: Directory
         private set
+    lateinit var about: About
+        private set
+    var appVersion = ""
+        private set
     private val worker = Executors.newSingleThreadExecutor()
     private val main = Handler(Looper.getMainLooper())
     private var opened = false
@@ -118,6 +122,8 @@ object Nav {
         finder = Finder(map)
         painter = Painter(map)
         emergency = context.assets.open("emergency.tsv").bufferedReader().useLines { Directory(it) }
+        about = context.assets.open("about.tsv").bufferedReader().useLines { About(it) }
+        appVersion = context.packageManager.getPackageInfo(context.packageName, 0).versionName.orEmpty()
         prefs.getString("last", null)?.let(::parse)?.let { position = it.spot; hasPosition = true }
         // The first search has to index the roads; do it before anybody is waiting.
         worker.execute { router.snap(position); finder.streets("zz", position) }

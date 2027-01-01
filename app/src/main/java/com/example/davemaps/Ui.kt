@@ -98,6 +98,7 @@ private sealed class Page(val title: String) {
     class Name(val f: Found) : Page("NAME THIS PLACE")
     class Directions : Page("DIRECTIONS")
     class Setup : Page("SETUP")
+    class About : Page("ABOUT")
 }
 
 private val Case = Color(0xFF23262B)
@@ -105,9 +106,10 @@ private val Ink = Color(0xFFF2F0E4)
 private val Dim = Color(0xFFA9ADB3)
 private val Banner = Color(0xFF0B6B32)
 private val Amber = Color(0xFFFFC22E)
+private const val LATEST = "https://github.com/daveskura/DaveMaps/releases/latest"
 private val EVERYWHERE = "Everywhere" to Only()
 
-class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Unit) {
+class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Unit, private val browse: (String) -> Unit) {
     private val pages = mutableStateListOf<Page>()
 
     // When the driver drags the map it stops following the car until CAR is pressed.
@@ -419,6 +421,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         is Page.Name -> NamePage(p.f)
         is Page.Directions -> DirectionsPage()
         is Page.Setup -> SetupPage()
+        is Page.About -> AboutPage()
     }
 
     @Composable
@@ -625,6 +628,13 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         Text(s, Modifier.fillMaxWidth().padding(18.dp), color = Dim, fontSize = 16.sp, textAlign = TextAlign.Center)
 
     @Composable
+    private fun Part(s: String) =
+        Text(s, Modifier.padding(top = 10.dp), color = Amber, fontSize = 19.sp, fontWeight = FontWeight.Bold)
+
+    @Composable
+    private fun Small(s: String) = Text(s, color = Ink, fontSize = 15.sp)
+
+    @Composable
     private fun PickPage(find: () -> List<Found>) {
         Nav.version // a place may just have been forgotten
         var found by remember { mutableStateOf<List<Found>?>(null) }
@@ -768,6 +778,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
                     Button("LOAD", Modifier.width(90.dp).height(52.dp), 15.sp) { choosePrivate() }
                 }
             }
+            item { Button("ABOUT DAVEMAPS", Modifier.fillMaxWidth().height(56.dp)) { open(Page.About()) } }
             item {
                 Nav.version
                 Note(
@@ -776,6 +787,26 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
                         "The map may be wrong or out of date. Obey signs, and set your route before driving."
                 )
             }
+        }
+    }
+
+    @Composable
+    private fun AboutPage() {
+        val about = Nav.about
+        LazyColumn(Modifier.fillMaxSize().padding(horizontal = 14.dp, vertical = 10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            item { Text("DaveMaps ${Nav.appVersion}", color = Ink, fontSize = 27.sp, fontWeight = FontWeight.Black) }
+            item { Button("SEE THE LATEST VERSION", Modifier.fillMaxWidth().height(60.dp), 18.sp, Banner) { browse(LATEST) } }
+            item { Small("Opens your web browser, which needs the internet. DaveMaps itself never goes online, so it cannot tell you about updates.\n$LATEST") }
+            item { Part("Emergency directory") }
+            item { Small("%,d places. Last checked:".format(Locale.CANADA, Nav.emergency.entries.size)) }
+            itemsIndexed(about.checked) { _, s -> Small(s) }
+            item { Small("Hours and places change, so call first where you can.") }
+            item { Part("Map") }
+            item { Small("Map of ${Nav.map.date}. It may be wrong or out of date.") }
+            item { Part("Credits") }
+            item { Small("Map © OpenStreetMap contributors, Open Database Licence, openstreetmap.org/copyright. The emergency directory also uses the sources below. None of them endorses this app.") }
+            itemsIndexed(about.credits) { _, s -> Small(s) }
+            item { Small("App © 2026 Dave Skura, MIT licence. Full credits: github.com/daveskura/DaveMaps") }
         }
     }
 

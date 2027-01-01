@@ -23,6 +23,7 @@ private_places.json
 
 # Made from the area files in directory/ by the build
 /app/src/main/assets/emergency.tsv
+/app/src/main/assets/about.tsv
 
 # Tooling
 .kotlin

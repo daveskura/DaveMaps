@@ -95,15 +95,17 @@ val unpackMap = tasks.register("unpackMap") {
     }
 }
 
-// Joins the area files in directory/ into the list inside the app and the GPS file for iPhone.
+// Joins the area files in directory/ into the list inside the app and the GPS file for iPhone. Also collects their
+// checked dates and credits for the About page.
 // Any mistake in them stops the build. Places without a position are checked but left out.
 val joinDirectory = tasks.register("joinDirectory") {
     val folder = rootProject.layout.projectDirectory.dir("directory")
     val areas = folder.asFileTree.matching { include("*.tsv") }
     val list = layout.projectDirectory.file("src/main/assets/emergency.tsv").asFile
+    val about = layout.projectDirectory.file("src/main/assets/about.tsv").asFile
     val gpx = folder.file("Emergency_Directory.gpx").asFile
     inputs.files(areas).withPathSensitivity(PathSensitivity.RELATIVE)
-    outputs.files(list, gpx)
+    outputs.files(list, about, gpx)
     doLast {
         val columns = listOf("ID", "Municipality", "Category", "Name", "Address", "Latitude", "Longitude", "Phone",
             "Usual hours", "Access", "What to know", "Source", "Confidence")
@@ -114,6 +116,8 @@ val joinDirectory = tasks.register("joinDirectory") {
         val places = HashMap<List<String>, String>()
         val lines = StringBuilder()
         val points = StringBuilder()
+        val checks = StringBuilder()
+        val credits = LinkedHashSet<String>()
         fun xml(s: String) = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
         for (file in areas.files.sortedBy { it.name }) {
             val text = try {
@@ -122,7 +126,7 @@ val joinDirectory = tasks.register("joinDirectory") {
                 wrong += "${file.name}: not saved as UTF-8 text"
                 continue
             }
-            val about = HashMap<String, String>()
+            val top = HashMap<String, String>()
             var box: List<Double>? = null
             var headed = false
             var kept = 0
@@ -136,13 +140,16 @@ val joinDirectory = tasks.register("joinDirectory") {
                 }
                 if (c.all { it.isEmpty() }) return@forEachIndexed
                 if (c[0].startsWith("#")) {
-                    about[c[0].removePrefix("#").substringBefore(":").trim()] = c[0].substringAfter(":", "").trim()
+                    val key = c[0].removePrefix("#").substringBefore(":").trim()
+                    top[key] = c[0].substringAfter(":", "").trim()
+                    if (key == "Credit") credits += top.getValue(key)
                     return@forEachIndexed
                 }
                 if (!headed) {
                     headed = true
-                    for (k in listOf("Area", "Checked", "Bounds", "Credit")) if (about[k].isNullOrEmpty()) wrong += "${file.name}: no \"# $k:\" line at the top"
-                    box = about["Bounds"]?.split(' ')?.mapNotNull { it.toDoubleOrNull() }?.takeIf { it.size == 4 && it[0] < it[2] && it[1] < it[3] }
+                    for (k in listOf("Area", "Checked", "Bounds", "Credit")) if (top[k].isNullOrEmpty()) wrong += "${file.name}: no \"# $k:\" line at the top"
+                    if (top["Checked"]?.matches(Regex("""20\d\d-(0[1-9]|1[0-2])""")) == false) wrong += "${file.name}: Checked must be a year and month, like 2027-01"
+                    box = top["Bounds"]?.split(' ')?.mapNotNull { it.toDoubleOrNull() }?.takeIf { it.size == 4 && it[0] < it[2] && it[1] < it[3] }
                     if (box == null) wrong += "${file.name}: Bounds must be south, west, north and east, with spaces between"
                     if (c != columns) wrong += "$where: the column headings must be ${columns.joinToString()}"
                     return@forEachIndexed
@@ -167,15 +174,17 @@ val joinDirectory = tasks.register("joinDirectory") {
                 places.put(listOf(c[2], c[3].lowercase(), "$lat", "$lon"), where)?.let { wrong += "$where: ${c[3]} is already listed at $it" }
                 kept++
                 lines.append(forApp.joinToString("\t") { c[it] }).append('\n')
-                val about1 = listOf(4, 7, 8, 9, 10).map { c[it] }.filter { it.isNotEmpty() }.joinToString("; ")
-                points.append("<wpt lat=\"${c[5]}\" lon=\"${c[6]}\"><name>${xml("${c[0]} ${c[3]}")}</name><desc>${xml(about1)}</desc><type>${xml(c[2])}</type></wpt>\n")
+                val details = listOf(4, 7, 8, 9, 10).map { c[it] }.filter { it.isNotEmpty() }.joinToString("; ")
+                points.append("<wpt lat=\"${c[5]}\" lon=\"${c[6]}\"><name>${xml("${c[0]} ${c[3]}")}</name><desc>${xml(details)}</desc><type>${xml(c[2])}</type></wpt>\n")
             }
             if (kept == 0) wrong += "${file.name}: no places"
-            println("${about["Area"]}: $kept places, checked ${about["Checked"]}" + if (left.isEmpty()) "" else "; no position, so left out: ${left.joinToString()}")
+            checks.append("Area\t${top["Area"]}\t${top["Checked"]}\t$kept\n")
+            println("${top["Area"]}: $kept places, checked ${top["Checked"]}" + if (left.isEmpty()) "" else "; no position, so left out: ${left.joinToString()}")
         }
         if (lines.isEmpty() && wrong.isEmpty()) wrong += "no area files found"
         if (wrong.isNotEmpty()) throw GradleException("Mistakes in the emergency directory:\n" + wrong.joinToString("\n") { "  $it" })
         list.writeText(lines.toString())
+        about.writeText(checks.toString() + credits.joinToString("") { "Credit\t$it\n" })
         gpx.writeText("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n" +
             "<gpx version=\"1.1\" creator=\"DaveMaps emergency directory\" xmlns=\"http://www.topografix.com/GPX/1/1\">\n$points</gpx>\n")
     }

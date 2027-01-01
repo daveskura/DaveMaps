@@ -173,6 +173,20 @@ class MapTest {
         assertTrue("Stoney Creek", all.any { "Stoney Creek" in it.detail && Units.metres(HAMILTON, it.spot) > 5000 })
     }
 
+    @Test fun aboutPageCoversEveryArea() {
+        val about = File("src/main/assets/about.tsv").useLines { About(it) }
+        val files = File("../directory").listFiles { f -> f.extension == "tsv" }!!
+        assertEquals(files.size, about.areas.size)
+        assertEquals(File("src/main/assets/emergency.tsv").useLines { Directory(it) }.entries.size, about.areas.sumOf { it.places })
+        println(about.checked.joinToString("\n"))
+        for (a in about.areas) assertEquals(a.name, 1, about.checked.count { a.name in it.substringAfter(": ").split(", ") })
+        val credits = files.flatMap { f -> f.readLines().filter { it.startsWith("# Credit:") }.map { it.substringAfter(":").trim() } }.toSet()
+        assertEquals(credits, about.credits.toSet())
+        assertEquals("no repeats", credits.size, about.credits.size)
+        val two = About(sequenceOf("Area\tB\t2026-12\t3", "Area\tC\t2027-01\t1", "Area\tA\t2026-12\t2", "Credit\tSomeone"))
+        assertEquals(listOf("January 2027: C", "December 2026: A, B"), two.checked)
+    }
+
     @Test fun everyEmergencyPlaceCanBeReached() {
         val d = File("src/main/assets/emergency.tsv").useLines { Directory(it) }
         // Every place with a position in the area files is in the app. A new category needs adding to FIRST.
