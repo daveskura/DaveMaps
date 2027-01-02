@@ -1,0 +1,33 @@
+﻿# Area: Cobourg
+# Checked: 2027-01
+# Bounds: 43.95 -78.21 43.99 -78.13
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+CB-H1	Cobourg	Hospitals and urgent care	Northumberland Hills Hospital	1000 DePalma Dr	43.97786	-78.19811	905-372-6811	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+CB-PO1	Cobourg	Police stations	Cobourg Police headquarters	107 King St W	43.95911	-78.17006	905-372-6821	Front counter Mon-Fri 8:30am-4:30pm; phone 24/7	PUBLIC HOURS		Cobourg Police Service website (Jan 2027); position from OpenStreetMap	Official or program listing
+CB-PO2	Cobourg	Police stations	OPP, Northumberland detachment	Near 140 Veronica St	43.98295	-78.17676	1-888-310-1122	Call for front desk hours	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+CB-FS1	Cobourg	Fire stations	Cobourg Fire Department	111 Elgin St E	43.97785	-78.16861	905-372-9789	Not a drop-in	NOT PUBLIC		Town of Cobourg website (Jan 2027); position from OpenStreetMap	Official or program listing
+CB-PM1	Cobourg	Paramedic stations	Northumberland Paramedics base, Cobourg	Near 609 William St	43.9655	-78.18314		No public access	NOT PUBLIC		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+CB-E1	Cobourg	Places that may open as emergency centres	Northumberland County winter warming room	600 William St	43.96572	-78.1834	905-376-9562	Daily 8pm-8am until about Apr 15	RULES APPLY	Overnight space for people without housing. The phone number is Transition House.	Northumberland County website (Jan 2027) and news report; position from OpenStreetMap	Official or program listing
+CB-SH1	Cobourg	Homeless shelters	Transition House shelter	310 Division St	43.96205	-78.16604	905-376-9562	Call for a bed; intake 9am-11pm	RULES APPLY	Ages 18 and up. Homeless shelter, not a disaster shelter.	Northumberland County website (Jan 2027); position from OpenStreetMap	Official or program listing
+CB-F1	Cobourg	Food banks and meals	Northumberland Fare Share Food Bank, Cobourg	700 D'Arcy St, Unit 19	43.97322	-78.15911	905-372-5308	Wed 9:30am-12:30pm and 5:30-8pm; Fri, Sat 9:30am-12:30pm	RULES APPLY	Based on income.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+CB-F2	Cobourg	Food banks and meals	Salvation Army food bank, Cobourg	884 Division St, Unit 212	43.975861	-78.172562	905-373-9440	Mon, Wed, Fri 9am-1pm	RULES APPLY		Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+CB-L1	Cobourg	Libraries	Cobourg Public Library	200 Ontario St	43.95871	-78.1752		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+CB-C1	Cobourg	Community and recreation centres	Cobourg Community Centre	750 D'Arcy St	43.97479	-78.16028	905-372-7371	Hours vary; call	PUBLIC HOURS		Town of Cobourg website (Jan 2027); position from OpenStreetMap	Official or program listing
+CB-G1	Cobourg	Government and Red Cross offices	Cobourg Town Hall (Victoria Hall)	55 King St W	43.95931	-78.16776	905-372-4301	Weekday office hours; call	PUBLIC HOURS		Town of Cobourg website (Jan 2027); position from OpenStreetMap	Official or program listing
+CB-T1	Cobourg	Public washrooms	Public washroom	Near 26 Coverdale Ave	43.960626	-78.142331		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+CB-W1	Cobourg	Drinking water	Drinking fountain	Near 125 Third St	43.95615	-78.16743		Season and hours not confirmed	SEASONAL	Likely off in winter if outdoors.	OpenStreetMap (2026)	Weaker source or unconfirmed detail
+CB-T2	Cobourg	Public washrooms	Public washroom	Near 125 Third St	43.956165	-78.167451		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+CB-T3	Cobourg	Public washrooms	Public washroom	Near 548 Sinclair St	43.962809	-78.184263		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+CB-T4	Cobourg	Public washrooms	Public washroom	Near 23 Charles St	43.957759	-78.163228		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+CB-T5	Cobourg	Public washrooms	Public washroom	Near 53 Albert St	43.958585	-78.166387		Season and hours not confirmed	SEASONAL		OpenStreetMap (2022)	Weaker source or unconfirmed detail
+CB-P1	Cobourg	Pharmacies	I.D.A.	500 Division St	43.967171	-78.167488	905-372-7281	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CB-P2	Cobourg	Pharmacies	Metro Pharmacy	111 Elgin St W	43.976482	-78.176842	905-377-0613	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CB-P3	Cobourg	Pharmacies	Shoppers Drug Mart	270 Spring St	43.960201	-78.170433	905-372-3333	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CB-P4	Cobourg	Pharmacies	The Medicine Shoppe Pharmacy	1060 Burnham St	43.977039	-78.194077	905-377-0128	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CB-P5	Cobourg	Pharmacies	Pharmasave Cobourg Medical Pharmacy	995 Elgin St W, Unit 2	43.971363	-78.195648	905-372-5466	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CB-P6	Cobourg	Pharmacies	Cobourg Care Pharmacy	609 William St, Unit 5A	43.965084	-78.183853	289-252-2335	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CB-P7	Cobourg	Pharmacies	Pharmacy 101	464 Division St	43.965786	-78.167885	905-372-8808	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CB-P8	Cobourg	Pharmacies	A+ Compounding Pharmacy	541 William St	43.964115	-78.182419	905-373-1900	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CB-P9	Cobourg	Pharmacies	Cobourg Drug Mart	9 Elgin St E, Unit 6A	43.977196	-78.171867	905-377-8600	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail

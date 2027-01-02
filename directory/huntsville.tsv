@@ -1,0 +1,27 @@
+﻿# Area: Huntsville
+# Checked: 2027-01
+# Bounds: 45.21 -79.29 45.41 -79.18
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+HV-H1	Huntsville	Hospitals and urgent care	Huntsville District Memorial Hospital	100 Frank Miller Dr	45.33898	-79.20591	705-789-2311	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+HV-PO1	Huntsville	Police stations	OPP, Huntsville detachment	298 Ravenscliffe Rd	45.33395	-79.2386	1-888-310-1122	Call for front desk hours	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+HV-FS1	Huntsville	Fire stations	Huntsville Fire Hall	1 Payne Dr	45.32769	-79.22378	705-789-5201	Not a drop-in	NOT PUBLIC		Town of Huntsville website (Jan 2027); position from OpenStreetMap	Official or program listing
+HV-PM1	Huntsville	Paramedic stations	Muskoka Paramedic Services, Huntsville	15 Ott Dr	45.33999	-79.21966		No public access	NOT PUBLIC		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+HV-F1	Huntsville	Food banks and meals	The Table food bank	9 Hanes St	45.32852	-79.21067	705-783-5827	Tue, Fri noon-3pm; Sat 10am-1pm	RULES APPLY	Also a soup kitchen Thu 5-6:30pm; call to ask where.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+HV-F2	Huntsville	Food banks and meals	Salvation Army food bank, Huntsville	4 Mary St E	45.32496	-79.21921	705-789-3398	Mon, Wed 10am-2pm; Fri 10am-noon	RULES APPLY	By appointment only.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+HV-L1	Huntsville	Libraries	Huntsville Public Library	Near 1 Minerva St E	45.32526	-79.21921		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+HV-C1	Huntsville	Community and recreation centres	Canada Summit Centre	20 Park Dr	45.32346	-79.21214	705-789-6421	Hours vary; call	PUBLIC HOURS	Listed as a warm place to go in January 2026, 6:30am-11:30pm. For this winter call the Town at 705-789-1751.	Town of Huntsville website and news report (Jan 2026); position from OpenStreetMap	Official or program listing
+HV-G1	Huntsville	Government and Red Cross offices	Huntsville Town Hall	37 Main St E	45.3263	-79.21768	705-789-1751	Mon-Fri 8:30am-4:30pm	PUBLIC HOURS	Ask here about warming centres.	Town of Huntsville website (Jan 2027); position from OpenStreetMap	Official or program listing
+HV-T1	Huntsville	Public washrooms	Public washroom	Near 549 Muskoka 10 Rd	45.223087	-79.282354		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+HV-T2	Huntsville	Public washrooms	Public washroom	Near 182 Rowanwood Lane	45.247608	-79.273338		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+HV-T3	Huntsville	Public washrooms	Public washroom	Near 235 Hood Rd	45.264052	-79.225464		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+HV-T4	Huntsville	Public washrooms	Public washroom	Near 408 Centre St N	45.343855	-79.224964		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+HV-T5	Huntsville	Public washrooms	Public washroom	Near 235 Hood Rd	45.263969	-79.224103		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+HV-T6	Huntsville	Public washrooms	Public washroom	Near 8 Pioneer Ave	45.266378	-79.225916		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+HV-P1	Huntsville	Pharmacies	Loblaw Pharmacy	131 Howland Dr	45.344639	-79.226921	705-787-0922	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+HV-P2	Huntsville	Pharmacies	RemedysRx	348 Muskoka Rd N	45.338398	-79.203255	705-789-1785	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+HV-P3	Huntsville	Pharmacies	Shoppers Drug Mart	51 King William St	45.332146	-79.207283	705-789-4471	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+HV-P4	Huntsville	Pharmacies	Pharmasave Huntsville	29 Main St E	45.326283	-79.218483	705-789-7300	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+HV-P5	Huntsville	Pharmacies	Huntsville Place Mall Pharmacy	70 King William St	45.334908	-79.207497	705-788-2896	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+HV-P6	Huntsville	Pharmacies	I.D.A.	10 Main St E	45.326508	-79.219391		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail

@@ -1,0 +1,28 @@
+﻿# Area: Midland
+# Checked: 2027-01
+# Bounds: 44.72 -79.92 44.77 -79.86
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+MD-H1	Midland	Hospitals and urgent care	Georgian Bay General Hospital, Midland	1112 St. Andrew's Dr	44.74179	-79.91417	705-526-1300	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+MD-PO1	Midland	Police stations	OPP, Southern Georgian Bay detachment	16864 Highway 12	44.72631	-79.87887	1-888-310-1122	Call for front desk hours	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+MD-FS1	Midland	Fire stations	Midland Fire Department	550 Bayshore Dr	44.75095	-79.88976	705-526-4279	Not a drop-in	NOT PUBLIC		Town of Midland website (2026); position from OpenStreetMap	Official or program listing
+MD-E1	Midland	Places that may open as emergency centres	The Guesthouse shelter and warming centre	522 Elizabeth St	44.7482	-79.88524	705-527-4111	Warming centre daily 7:30pm-7:30am in winter	RULES APPLY	Room for 10 in the warming centre. Shelter on the 2nd floor for ages 18 and up; call ext 1 any time. Homeless shelter, not a disaster shelter.	County of Simcoe winter warming page (Jan 2027); position from OpenStreetMap	Official or program listing
+MD-F1	Midland	Food banks and meals	Salvation Army food bank, Midland	555 Dominion Ave	44.750103	-79.888028	705-526-5683	Mon, Wed, Fri 9:30-11am; Tue evening	RULES APPLY	By appointment only.	Ontario Health atHome listing (2026); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+MD-F2	Midland	Food banks and meals	Gift of Grace Soup Kitchen	308 King St	44.749009	-79.884518	705-526-7421	Tue 10:30-11:30am	RULES APPLY	Free hot meal. Basement of St. Paul's United Church.	Ontario Health atHome listing (2026); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+MD-D1	Midland	Community health and dialysis	CHIGAMIK Community Health Centre	287 Bayshore Dr	44.755985	-79.882973	705-527-4154	Mon, Fri 8:30am-4pm; Tue-Thu 8:30am-7:30pm	RULES APPLY	Call first if you are not a patient.	Ontario Health atHome listing (2026); position from Overture Maps places	Official or program listing
+MD-L1	Midland	Libraries	Midland Public Library	320 King St	44.74842	-79.88472	705-526-4216	Mon, Fri 10am-6pm; Tue-Thu 10am-8pm; Sat 10am-4pm	PUBLIC HOURS		Midland Public Library website (2026); position from OpenStreetMap	Official or program listing
+MD-C1	Midland	Community and recreation centres	North Simcoe Sports and Recreation Centre	527 Len Self Blvd	44.74354	-79.88271	705-526-9395	Daily 6am-1am	PUBLIC HOURS	Customer service noon-7:30pm.	Community directory listing (2026); position from OpenStreetMap	Official or program listing
+MD-G1	Midland	Government and Red Cross offices	Midland Town Hall	575 Dominion Ave	44.74923	-79.88911	705-526-4275	Weekday office hours; call	PUBLIC HOURS		Town of Midland website (2026); position from OpenStreetMap	Official or program listing
+MD-G2	Midland	Government and Red Cross offices	County of Simcoe social services, Midland	9226 Highway 93, Unit 109	44.7383	-79.9105	705-722-3132	Mon-Fri 8:30am-4:30pm	PUBLIC HOURS	Ontario Works and housing help.	County of Simcoe winter warming page (Jan 2027); approximate position from nearby mapped addresses	Map data or approximate GPS
+MD-T1	Midland	Public washrooms	Public washroom	Near 751 Yonge St	44.741791	-79.891112		Daily 08:00-21:00	PUBLIC HOURS		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+MD-T2	Midland	Public washrooms	Public washroom	Near 643 Yonge St	44.742787	-79.887066		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+MD-T3	Midland	Public washrooms	Public washroom	Near 483 William St	44.749473	-79.867427		Season and hours not confirmed	SEASONAL		OpenStreetMap (2021)	Weaker source or unconfirmed detail
+MD-T4	Midland	Public washrooms	Public washroom	Near 12 Danielle Cres	44.753184	-79.887626		Season and hours not confirmed	SEASONAL		OpenStreetMap (2015)	Weaker source or unconfirmed detail
+MD-P1	Midland	Pharmacies	Loblaw pharmacy	9292 County Rd 93	44.738873	-79.914284	705-527-9086	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+MD-P2	Midland	Pharmacies	RemedysRx	619 Prospect Blvd	44.728085	-79.869354	705-526-0700	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+MD-P3	Midland	Pharmacies	Shoppers Drug Mart	9186 Highway 93	44.736015	-79.908943	705-526-7855	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+MD-P4	Midland	Pharmacies	Shoppers Simply Pharmacy	240 Penetanguishene Rd	44.740108	-79.90966	705-526-4269	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+MD-P5	Midland	Pharmacies	Arcade and Jory Guardian Pharmacy	286 King St	44.749371	-79.88533	705-526-8011	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+MD-P6	Midland	Pharmacies	Midland Guardian Pharmacy	9225 County Rd 93, Unit 19	44.738403	-79.909103	705-245-3300	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+MD-P7	Midland	Pharmacies	I.D.A.	952 Jones St	44.728603	-79.873734		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
