@@ -4,6 +4,18 @@ An old-school car GPS for Android: a road map of southern Ontario, turn-by-turn 
 nothing that needs a network. The whole map is inside the app, and the app has no internet
 permission, so Android itself stops it from going online.
 
+## What it covers
+
+The goal is offline maps and emergency locations for all of Ontario. It is not there yet. Today it has:
+
+- **Roads and directions**: southern Ontario, from Windsor to Ottawa and Cornwall, and north to about Sudbury and
+  North Bay. Places farther north, such as Sault Ste. Marie, Timmins and Thunder Bay, are not on the map yet.
+- **Emergency locations**: Toronto, Peel, Halton, Hamilton, York Region, Durham Region, Waterloo Region, Ottawa,
+  London, Barrie, Orangeville, Peterborough, Belleville and Kingston. Elsewhere, **FIND, EMERGENCY** lists the
+  nearest places in those areas, which may be far away.
+
+More areas are added with each version.
+
 ## Install on Android
 
 You need an Android phone with GPS, running Android 8 or newer, and about 150 MB of space.
@@ -37,7 +49,8 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
 - **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton,
-  Toronto, Waterloo Region, York Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville and Kingston, nearest first, with phone, hours and who may use them.
+  Toronto, Waterloo Region, York Region, Durham Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville
+  and Kingston, nearest first, with phone, hours and who may use them.
   Press **SHOW** to list only the places within a distance, or in one city.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
 - **Green banner**: the next turn. Tap it for the full list of directions.
@@ -71,7 +84,7 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 ## Updating the emergency directory
 
 **FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
-`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `kingston.tsv`, `london.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `toronto.tsv`, `waterloo.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `durham.tsv`, `kingston.tsv`, `london.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `toronto.tsv`, `waterloo.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
 text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
 date in the `# Checked:` line.
 
@@ -134,7 +147,7 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
 - The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap,
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
   City of Mississauga, City of Brampton, City of Burlington, City of Toronto, City of Kitchener, City of
-  Waterloo, City of Cambridge, Region of Waterloo, York Region, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
+  Waterloo, City of Cambridge, Region of Waterloo, York Region, Durham Region, City of Pickering, City of Oshawa, Town of Ajax, Town of Whitby, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
   Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.
 
   Their notices and terms:
@@ -164,6 +177,16 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
     [Terms of Use](https://london.maps.arcgis.com/sharing/rest/content/items/e31458fd0c7e41dd9f93144a9550781d/data).
   - Contains public sector information made available under The Regional Municipality of York's
     [Open Data Licence](https://insights-york.opendata.arcgis.com/documents/york-region-open-data-licence/explore).
+  - Contains public sector information made available under The Regional Municipality of Durham's
+    [Open Data Licence](https://www.durham.ca/en/regional-government/resources/Documents/OpenDataLicenceAgreement.pdf).
+  - Contains public sector Information made available under The Corporation of the Town of Ajax's
+    [Open Data Licence](https://townofajax.maps.arcgis.com/sharing/rest/content/items/22e2d8e248724d7cb0310dc2db675abd/data).
+  - Contains public sector Information made available under The City of Pickering's
+    [Open Data Licence](https://www.pickering.ca/en/city-hall/resources/OpenDataLicencePickeringV1.pdf).
+  - Contains information licensed under the Open Government Licence –
+    [The Corporation of the Town of Whitby](https://whitby.maps.arcgis.com/sharing/rest/content/items/223810efc31c40b3aff99dd74f809a97/data).
+  - Contains information licensed under the Open Government Licence –
+    [The Corporation of the City of Oshawa](https://map.oshawa.ca/OpenData/Open%20Government%20Licence%20version%202.0%20-%20Oshawa.pdf).
   - Most Toronto food bank details come from [Daily Bread Food Bank](https://www.dailybread.ca/).
   - Contains data from the City of Brampton, adapted, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
   - Contains City of Mississauga and City of Burlington open data. Anyone reusing that data is bound by the same terms:
