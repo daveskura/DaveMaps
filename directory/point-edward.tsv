@@ -1,0 +1,13 @@
+﻿# Area: Point Edward
+# Checked: 2027-01
+# Bounds: 42.98 -82.43 43.01 -82.39
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+PE-FS1	Point Edward	Fire stations	Point Edward Fire and Rescue	220 Michigan Ave	42.99816	-82.41369	519-337-9911	Not a drop-in	NOT PUBLIC		Ontario Association of Fire Chiefs directory (2024); position from OpenStreetMap	Official or program listing
+PE-L1	Point Edward	Libraries	Lambton County Library, Point Edward	220 Michigan Ave	42.99815	-82.41353	519-336-3291	Mon, Wed, Sat 10am-3pm; Tue, Thu, Fri 2-7pm	PUBLIC HOURS		Lambton County Library website (Jan 2027); position from OpenStreetMap	Official or program listing
+PE-C1	Point Edward	Community and recreation centres	Point Edward Arena	210 Monk St	42.99587	-82.41428		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+PE-G1	Point Edward	Government and Red Cross offices	Point Edward municipal office	135 Kendall St	42.99438	-82.40137	519-337-3021	Mon-Fri 8:30am-5pm	PUBLIC HOURS		Village of Point Edward website (Jan 2027); position from OpenStreetMap	Official or program listing
+PE-T1	Point Edward	Public washrooms	Public washroom	Near 15 Livingston St	42.998767	-82.418587		Season and hours not confirmed	SEASONAL		OpenStreetMap (2025)	Weaker source or unconfirmed detail
+PE-T2	Point Edward	Public washrooms	Public washroom	Near 13 Livingston St	42.998556	-82.420801		Season and hours not confirmed	SEASONAL		OpenStreetMap (2025)	Weaker source or unconfirmed detail
+PE-P1	Point Edward	Pharmacies	I.D.A.	704 Mara St, Unit 112	42.99033	-82.401978	519-332-0332	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS

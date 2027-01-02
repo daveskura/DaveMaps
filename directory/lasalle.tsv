@@ -1,0 +1,23 @@
+﻿# Area: LaSalle
+# Checked: 2027-01
+# Bounds: 42.21 -83.12 42.26 -83.01
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+LS-PO1	LaSalle	Police stations	LaSalle Police headquarters	1880 Normandy St	42.24527	-83.05804	519-969-5210	Phone 24/7; call for front desk hours	PUBLIC HOURS		Town of LaSalle website (Jan 2027); position from OpenStreetMap	Official or program listing
+LS-FS1	LaSalle	Fire stations	LaSalle Fire Station 1, headquarters	1900 Normandy St	42.2452	-83.0573	519-966-0744	Not a drop-in	NOT PUBLIC		Town of LaSalle website (Jan 2027); position from OpenStreetMap	Official or program listing
+LS-FS2	LaSalle	Fire stations	LaSalle Fire Station 2	2190 Front Rd	42.227561	-83.101907	519-966-0744	Not a drop-in	NOT PUBLIC		Town of LaSalle website (Jan 2027); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+LS-PM1	LaSalle	Paramedic stations	Essex-Windsor EMS, LaSalle station	Near 1935 Normandy St	42.24554	-83.05728		No public access	NOT PUBLIC		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+LS-F1	LaSalle	Food banks and meals	St. Andrew's Anglican Church food bank	205 Laurier Dr	42.232086	-83.085594	519-734-7682	Tue, Thu 9am-12:30pm	RULES APPLY	For people living in LaSalle.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+LS-L1	LaSalle	Libraries	Essex County Library, LaSalle	5950 Malden Rd	42.24544	-83.0604	226-946-1529 ext 455	Mon-Thu 9am-8pm; Fri-Sat 9am-5pm	PUBLIC HOURS	Hours may change; call first.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+LS-C1	LaSalle	Community and recreation centres	Vollmer Culture and Recreation Complex	2121 Laurier Pkwy	42.22292	-83.05273	519-969-7771	Hours vary; call	PUBLIC HOURS		Town of LaSalle website (Jan 2027); position from OpenStreetMap	Official or program listing
+LS-G1	LaSalle	Government and Red Cross offices	LaSalle Town Hall	5950 Malden Rd	42.24587	-83.06016	519-969-7770	Mon-Fri 8:30am-4:30pm	PUBLIC HOURS		Town of LaSalle website (Jan 2027); position from OpenStreetMap	Official or program listing
+LS-T1	LaSalle	Public washrooms	Public washroom	Near 382 Reaume Rd	42.24313	-83.091343		Season and hours not confirmed	SEASONAL		OpenStreetMap (2023)	Weaker source or unconfirmed detail
+LS-T2	LaSalle	Public washrooms	Public washroom	Near 271 Front Rd	42.237845	-83.105431		Season and hours not confirmed	SEASONAL		OpenStreetMap (2018)	Weaker source or unconfirmed detail
+LS-P1	LaSalle	Pharmacies	Loblaw pharmacy	5890 Malden Rd	42.247093	-83.058456	519-966-5649	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+LS-P2	LaSalle	Pharmacies	Rexall	5881 Malden Rd	42.247314	-83.061523	519-250-3988	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+LS-P3	LaSalle	Pharmacies	Shoppers Drug Mart	6020 Malden Rd	42.243511	-83.060135	519-969-9971	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+LS-P4	LaSalle	Pharmacies	Shoppers Drug Mart	2301 Sandwich W Pkwy	42.236816	-83.018364	519-972-2896	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+LS-P5	LaSalle	Pharmacies	Shoppers Simply Pharmacy	2125 Front Rd	42.227982	-83.101479	519-734-1747	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+LS-P6	LaSalle	Pharmacies	Pharmasave Windsor Crossing	2055 Sandwich W Pkwy, Unit 1500	42.238918	-83.01535	519-915-3330	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+LS-P7	LaSalle	Pharmacies	Rob's Pharmacy	1765 Sprucewood Ave	42.246609	-83.062302	519-915-7911	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
