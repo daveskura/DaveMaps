@@ -113,7 +113,7 @@ object Nav {
         context = c.applicationContext
         prefs = context.getSharedPreferences("davemaps", Context.MODE_PRIVATE)
         locations = context.getSystemService(LocationManager::class.java)
-        context.assets.openFd("southern_ontario.map").use { fd ->
+        context.assets.openFd("ontario.map").use { fd ->
             FileInputStream(fd.fileDescriptor).use {
                 map = MapFile(it.channel.map(FileChannel.MapMode.READ_ONLY, fd.startOffset, fd.declaredLength))
             }

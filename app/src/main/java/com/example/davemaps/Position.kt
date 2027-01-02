@@ -12,7 +12,7 @@ import kotlin.math.abs
 fun spotFrom(typed: String): Spot? {
     val (lat, lon) = parsePosition(typed) ?: return null
     val west = -abs(lon)
-    return if (lat in 41.6..46.65 && west in -83.3..-74.2) Units.spot(lat, west) else null
+    return if (lat in 41.6..56.9 && west in -95.2..-74.2) Units.spot(lat, west) else null
 }
 
 /**

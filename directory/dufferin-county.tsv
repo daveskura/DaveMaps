@@ -1,0 +1,35 @@
+﻿# Area: Dufferin County
+# Checked: 2027-01
+# Bounds: 43.87 -80.33 44.23 -80.00
+# Credit: Contains information licensed under the Open Government Licence – Ontario.
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+DF-PO1	Mono	Police stations	OPP Dufferin Detachment	506312 Highway 89, Shelburne	44.091063	-80.134387	519-925-3838	Call for front desk hours	PUBLIC HOURS	Small detachments are often empty while officers are out. Call 911 in an emergency.	OpenStreetMap (2021)	Map data or approximate GPS
+DF-PO2	Shelburne	Police stations	Shelburne Police Service	203 Main Street East	44.078241	-80.203237		Call for front desk hours	PUBLIC HOURS	Small detachments are often empty while officers are out. Call 911 in an emergency.	OpenStreetMap (2020)	Map data or approximate GPS
+DF-FS1	Grand Valley	Fire stations	Grand Valley District Fire Department	Near 21 Melody Lane	43.888185	-80.312158	519-928-3460	Not a drop-in	NOT PUBLIC		OpenStreetMap (2015)	Map data or approximate GPS
+DF-FS2	Mono	Fire stations	Rosemont District Fire Department	Near 955715 7th Line Ehs, Mansfield	44.118193	-80.011599		Not a drop-in	NOT PUBLIC		OpenStreetMap (2014)	Map data or approximate GPS
+DF-FS3	Mulmur	Fire stations	Mulmur-Melancthon Fire Department	706116 County Road 21	44.22208	-80.189318	519-925-6481	Not a drop-in	NOT PUBLIC		OpenStreetMap (2024)	Map data or approximate GPS
+DF-PM1	Grand Valley	Paramedic stations	County of Dufferin Paramedic Service	Near 57 Main St N	43.901243	-80.316066		No public access	NOT PUBLIC		OpenStreetMap (2017)	Map data or approximate GPS
+DF-F1	Grand Valley	Food banks and meals	Grand Valley Food Bank	17 King St	43.898891	-80.313972	519-415-9400	Tue 10am -2:30pm; Thu 4:30pm-6:30pm	RULES APPLY	By appointment. Serves Grand Valley and surrounding area.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+DF-F2	Mono	Food banks and meals	Faith Fellowship Church of Dufferin County - Food and Clothing Bank	713006 1st Line EHS, Orangeville	43.927048	-80.065216	519-942-4414	Third Sat of the month 9am-11am	RULES APPLY	By appointment. Serves Mono and surrounding area.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+DF-F3	Shelburne	Food banks and meals	Shelburne Foodbank (The)	167 Centre St, Entrance A, Lower Level	44.076786	-80.2012	519-925-2600	Client Hours: Wed 11:30am-12:30pm; Thu 6:30pm-7:30pm; please take a number from the basket outside of Door A when you arrive; Donation Hours: Wed 9am-1pm, Thu 5:30pm-8pm	RULES APPLY	Bring identification. Serves Amaranth (North), Melancthon, Mono (North), Mulmur, and Shelburne.	Ontario Health atHome listing (2026); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+DF-L1	Grand Valley	Libraries	Grand Valley Public Library	Near 45 Rainey Dr	43.899336	-80.314979	519-928-5622	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2021)	Map data or approximate GPS
+DF-L2	Shelburne	Libraries	Shelburne Public Library	201 Owen Sound Street	44.079556	-80.20469	519-925-2168	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+DF-C1	Mono	Community and recreation centres	Watermark Community Centre	Near 1 Hawthorne Rd	43.944661	-80.109054		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+DF-C2	Mulmur	Community and recreation centres	North Dufferin Community Centre	706114 County Road 21	44.221635	-80.189441	519-925-6616	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2024)	Map data or approximate GPS
+DF-C3	Shelburne	Community and recreation centres	Centre Dufferin Recreation Complex	Near 416 Orvis Cres	44.086708	-80.20373	519-925-2400	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2013)	Map data or approximate GPS
+DF-G1	Shelburne	Government and Red Cross offices	Grace Tippling Hall	Near 203 Main St E	44.078391	-80.203216		Weekday office hours; call	PUBLIC HOURS	Ask here about warming centres and emergency help.	OpenStreetMap (2012)	Map data or approximate GPS
+DF-W1	Mulmur	Drinking water	Drinking water tap	Near 678178 Centre Rd	44.216603	-80.164654		Season and hours not confirmed	SEASONAL	Likely off in winter if outdoors.	OpenStreetMap (2026)	Weaker source or unconfirmed detail
+DF-T1	East Garafraxa	Public washrooms	Public washroom	Near 203138 County 109 Rd, Grand Valley	43.876822	-80.277399		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+DF-T2	Mono	Public washrooms	Public washroom	Near 5 Ironwood Crt, Orangeville	43.933873	-80.078107		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+DF-T3	Mono	Public washrooms	Public washroom	Near 673183 Hurontario St	43.935044	-80.08289		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+DF-T4	Mono	Public washrooms	Public washroom	Near 673183 Hurontario St	43.938006	-80.084709		Season and hours not confirmed	SEASONAL	Pit toilet.	OpenStreetMap (2025)	Weaker source or unconfirmed detail
+DF-T5	Mono	Public washrooms	Public washroom	Near 795167 3rd Line Ehs	44.047011	-80.062315		Season and hours not confirmed	SEASONAL		OpenStreetMap (2008)	Weaker source or unconfirmed detail
+DF-T6	Mono	Public washrooms	Public washroom	Near 506269 89 Hwy, Shelburne	44.083397	-80.137684		Season and hours not confirmed	SEASONAL		OpenStreetMap (2014)	Weaker source or unconfirmed detail
+DF-T7	Mulmur	Public washrooms	Public washroom	Near 875711 5th Line Ehs, Mansfield	44.111586	-80.045162		Season and hours not confirmed	SEASONAL		OpenStreetMap (2014)	Weaker source or unconfirmed detail
+DF-P1	Grand Valley	Pharmacies	Grand Valley Drug Store	23 Main Street South	43.898323	-80.31498	519-928-3303	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+DF-P2	Shelburne	Pharmacies	Caravaggio IDA Drugs	128 Main Street East	44.078721	-80.203807	519-925-2729	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+DF-P3	Shelburne	Pharmacies	Drugstore Pharmacy #4167	101 Second Line	44.080691	-80.18699	519-925-0933	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+DF-P4	Shelburne	Pharmacies	Pharmasave Shelburne Pharmacy	303 Col Philips Drive	44.090341	-80.209066	519-306-9506	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+DF-P5	Shelburne	Pharmacies	Shelburne Town Pharmacy	712 Main Street East	44.081699	-80.189982	519-306-5500	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing

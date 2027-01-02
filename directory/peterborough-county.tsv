@@ -1,0 +1,72 @@
+﻿# Area: Peterborough County
+# Checked: 2027-01
+# Bounds: 44.12 -78.66 44.79 -77.78
+# Credit: Contains information licensed under the Open Government Licence – Ontario.
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+PT-PO1	Trent Lakes	Police stations	Buckhorn Community OPP	Near 6 George St	44.553616	-78.350808	1-888-310-1122	Call for front desk hours	PUBLIC HOURS	Small detachments are often empty while officers are out. Call 911 in an emergency.	OpenStreetMap (2018)	Map data or approximate GPS
+PT-PO2	Trent Lakes	Police stations	Police station	Near 3675 County 507 Rd	44.727635	-78.335975		Call for front desk hours	PUBLIC HOURS	Small detachments are often empty while officers are out. Call 911 in an emergency.	OpenStreetMap (2010)	Map data or approximate GPS
+PT-FS1	Asphodel-Norwood	Fire stations	Asphodel-Norwood Fire Station 1	Near 28 Alma St, Norwood	44.381081	-77.975459		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS2	Cavan Monaghan	Fire stations	Cavan Monaghan Fire Services Headquarters	50 King Street East, Millbrook	44.151316	-78.44649		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS3	Havelock-Belmont-Methuen	Fire stations	Fire station	Near 16 Union St, Havelock	44.435832	-77.886365		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS4	Havelock-Belmont-Methuen	Fire stations	Fire station	Havelock-Belmont-Methuen	44.62198	-78.005999		Not a drop-in	NOT PUBLIC		OpenStreetMap (2010)	Map data or approximate GPS
+PT-FS5	Havelock-Belmont-Methuen	Fire stations	Havelock-Belmont-Methuen Fire Station 2	Near 5 William Dr	44.539481	-77.789928		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS6	North Kawartha	Fire stations	Fire station	Near 8 Library Rd, Burleigh Falls	44.590286	-78.132397		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS7	North Kawartha	Fire stations	North Kanawha Emergency Services	Near 10109 28 Hwy, Apsley	44.754037	-78.091251		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS8	Otonabee-South Monaghan	Fire stations	Fire station	Near 30 Short St, Keene	44.243054	-78.161832	705-295-6880	Not a drop-in	NOT PUBLIC		OpenStreetMap (2010)	Map data or approximate GPS
+PT-FS9	Selwyn	Fire stations	Fire station	Near 514 Ennis Rd, Ennismore	44.408174	-78.430671		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS10	Selwyn	Fire stations	Fire station	Near 3568 28 Hwy, Young's Point	44.489003	-78.240317		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+PT-FS11	Selwyn	Fire stations	Fire station	Near 1980 Curve Lake Rd	44.517379	-78.329528		Not a drop-in	NOT PUBLIC		OpenStreetMap (2012)	Map data or approximate GPS
+PT-FS12	Trent Lakes	Fire stations	Fire station	Near 1743 Lakehurst Rd	44.551908	-78.366946		Not a drop-in	NOT PUBLIC		OpenStreetMap (2010)	Map data or approximate GPS
+PT-FS13	Trent Lakes	Fire stations	Fire station	Near 158 Northern Ave	44.578759	-78.424643		Not a drop-in	NOT PUBLIC		OpenStreetMap (2010)	Map data or approximate GPS
+PT-FS14	Trent Lakes	Fire stations	Fire station	Near 3675 County 507 Rd	44.727829	-78.336594		Not a drop-in	NOT PUBLIC		OpenStreetMap (2010)	Map data or approximate GPS
+PT-FS15	Trent Lakes	Fire stations	Fire station	Near 391 Galway Rd, Kinmount	44.747716	-78.595174		Not a drop-in	NOT PUBLIC		OpenStreetMap (2011)	Map data or approximate GPS
+PT-L1	Asphodel-Norwood	Libraries	Asphodel–Norwood Public Library - Norwood Branch	Near 38 Victoria St, Norwood	44.38203	-77.979085	705-639-2228	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L2	Asphodel-Norwood	Libraries	Asphodel–Norwood Public Library - Westwood Branch	Near 321 Centre Line	44.322874	-78.061344		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L3	Cavan Monaghan	Libraries	Cavan Monaghan Public Library - Bruce Johnston Branch	Near 2202 Davis Rd, Ida	44.26378	-78.408724	705-741-1253	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L4	Cavan Monaghan	Libraries	Cavan Monaghan Public Library - Millbrook Branch	Near 12 Dufferin St, Millbrook	44.14975	-78.44543	705-932-2919	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L5	Douro-Dummer	Libraries	Douro-Dummer Public Library	Near 426 Douro Fourth Line	44.378098	-78.192774	705-652-8599	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L6	Havelock-Belmont-Methuen	Libraries	Havelock-Belmont-Methuen Public Library - Cordova Branch	Near 55 Alfred St E	44.537024	-77.791971	705-778-2721	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L7	Havelock-Belmont-Methuen	Libraries	Havelock-Belmont-Methuen Public Library - Havelock Branch	Near 6 Union St, Havelock	44.434638	-77.887726	705-778-2621	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L8	Havelock-Belmont-Methuen	Libraries	Havelock-Belmont-Methuen Public Library - Lake Kasshabog Branch	Near 318 Peninsula Rd	44.655867	-77.92929		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L9	North Kawartha	Libraries	North Kawartha Public Library - Apsley Branch	Near 10109 28 Hwy, Apsley	44.756537	-78.086255		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+PT-L10	North Kawartha	Libraries	North Kawartha Public Library - Woodview Branch	Near 8 Library Rd, Burleigh Falls	44.590642	-78.13239	705-654-1071	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L11	Otonabee-South Monaghan	Libraries	Otonabee South Monaghan Public Library - Gayle Nelson Keene Branch	3252 Peterborough County 2, Keene	44.240403	-78.163526	705-295-6814	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L12	Otonabee-South Monaghan	Libraries	Otonabee South Monaghan Public Library - Stewart Hall Branch	Near 3482 Wallace Point Rd	44.228023	-78.321581		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L13	Otonabee-South Monaghan	Libraries	Otonabee-South Monaghan Public Library - Bailieboro Branch	Near 56 County 2 Rd, Bewdley	44.132125	-78.352763	705-939-6510	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L14	Selwyn	Libraries	Selwyn Public Library - Ennismore Branch	Near 538 Ennis Rd, Ennismore	44.410425	-78.426301	705-292-8022	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L15	Selwyn	Libraries	Selwyn Public Library - Lakefield Branch	8 Queen Street, Lakefield	44.422315	-78.272505	705-652-8623	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2024)	Map data or approximate GPS
+PT-L16	Selwyn	Libraries	Selwyn Public Library -Bridgenorth Branch	Near 832 Charles St, Bridgenorth	44.379543	-78.382375	705-292-5065	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L17	Trent Lakes	Libraries	Trent Lakes Public Library - Helen Bowen Branch	Near 3326 County 507 Rd	44.727406	-78.336125	705-657-1192	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-L18	Trent Lakes	Libraries	Trent Lakes Public Library - Main Branch	5 George Street	44.553694	-78.350957	705-657-3695	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-C1	Douro-Dummer	Community and recreation centres	Douro Community Centre	2893 Highway 28, Lakefield	44.369971	-78.224058	705-652-8392	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2024)	Map data or approximate GPS
+PT-C2	North Kawartha	Community and recreation centres	North Kawartha Community Centre	340 McFadden Road, Apsley	44.749347	-78.084275	705-656-4445	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2021)	Map data or approximate GPS
+PT-C3	North Kawartha	Community and recreation centres	Wilson Park Community Centre	Near 8 Library Rd, Burleigh Falls	44.590462	-78.132313		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-C4	Otonabee-South Monaghan	Community and recreation centres	Stewart Hall Community Centre	Near 3482 Wallace Point Rd	44.227953	-78.321533		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+PT-C5	Selwyn	Community and recreation centres	Whetung Ojibwa Centre	875 Mississauga Street, Curve Lake	44.462578	-78.371722		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+PT-C6	Trent Lakes	Community and recreation centres	Buckhorn Community Centre	1782 Lakehurst Road	44.55315	-78.361357	705-657-8833	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+PT-C7	Trent Lakes	Community and recreation centres	Community Care	Near 6 George St	44.55489	-78.347702	705-657-2171	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2019)	Map data or approximate GPS
+PT-G1	Asphodel-Norwood	Government and Red Cross offices	Asphodel-Norwood Municipal Offices	Near 4396 7 Hwy, Norwood	44.393213	-77.973975		Weekday office hours; call	PUBLIC HOURS	Ask here about warming centres and emergency help.	OpenStreetMap (2020)	Map data or approximate GPS
+PT-G2	Asphodel-Norwood	Government and Red Cross offices	Asphodel-Norwood Town Hall	Near 38 Victoria St, Norwood	44.38186	-77.97828	705-639-5343	Weekday office hours; call	PUBLIC HOURS	Ask here about warming centres and emergency help.	OpenStreetMap (2020)	Map data or approximate GPS
+PT-G3	Douro-Dummer	Government and Red Cross offices	Douro Dummer Town Hall	Near 733 County 8 Rd, Warsaw	44.428561	-78.136954	705-652-8392	Weekday office hours; call	PUBLIC HOURS	Ask here about warming centres and emergency help.	OpenStreetMap (2024)	Map data or approximate GPS
+PT-G4	Havelock-Belmont-Methuen	Government and Red Cross offices	Municipal Offices of Havelock Belmont Methuen	Near 2 Union St, Havelock	44.43342	-77.885188		Weekday office hours; call	PUBLIC HOURS	Ask here about warming centres and emergency help.	OpenStreetMap (2019)	Map data or approximate GPS
+PT-T1	North Kawartha	Public washrooms	Public washroom	Near 9 Ojibway Dr S, Burleigh Falls	44.559419	-78.207983		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+PT-T2	North Kawartha	Public washrooms	Public washroom	North Kawartha	44.641373	-78.136877		Season and hours not confirmed	SEASONAL	Pit toilet.	OpenStreetMap (2025)	Weaker source or unconfirmed detail
+PT-T3	Trent Lakes	Public washrooms	Public washroom	Near 1804 Lakehurst Rd	44.555637	-78.346507		Season and hours not confirmed	SEASONAL		OpenStreetMap (2013)	Weaker source or unconfirmed detail
+PT-T4	Trent Lakes	Public washrooms	Public washroom	Near 74 80 Frrte	44.576927	-78.358957		Season and hours not confirmed	SEASONAL	Pit toilet.	OpenStreetMap (2026)	Weaker source or unconfirmed detail
+PT-T5	Trent Lakes	Public washrooms	Public washroom	Near 39 County 507 Rd	44.614218	-78.382327		Season and hours not confirmed	SEASONAL		OpenStreetMap (2017)	Weaker source or unconfirmed detail
+PT-T6	Trent Lakes	Public washrooms	Public washroom	Near 115 367 Frrte	44.759602	-78.517822		Season and hours not confirmed	SEASONAL		OpenStreetMap (2018)	Weaker source or unconfirmed detail
+PT-P1	Asphodel-Norwood	Pharmacies	Centennial Pharmacy	2375A County Road 45, Norwood	44.38235	-77.979557	705-639-5535	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P2	Asphodel-Norwood	Pharmacies	Paul's Norwood Pharmacy	17 Spruce Street, Norwood	44.374023	-77.977655	705-837-3010	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P3	Cavan Monaghan	Pharmacies	Trustcare Pharmacy LTC Services	8 King Street East, Millbrook	44.150694	-78.448792	705-932-3131	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P4	Havelock-Belmont-Methuen	Pharmacies	Havelock Community Pharmacy	16 Ottawa Street West, Havelock	44.433545	-77.887553	705-778-3368	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P5	Havelock-Belmont-Methuen	Pharmacies	Havelock Pharmacy	44 Ottawa Street West, Havelock	44.433336	-77.891683	705-778-3851	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P6	North Kawartha	Pharmacies	Apsley Pharmacy	168 Burleigh Street, Apsley	44.755852	-78.08716	705-656-3301	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P7	Otonabee-South Monaghan	Pharmacies	Keene Drug Mart	1105 Heritage Line, Keene	44.240706	-78.161718	705-295-9800	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P8	Selwyn	Pharmacies	Bridgenorth Pharmacy	871 Ward Street, Bridgenorth	44.382509	-78.383213	705-292-7200	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P9	Selwyn	Pharmacies	Ennismore Pharmacy	Iga Plaza, Bridgenorth	44.362328	-78.355774		Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P10	Selwyn	Pharmacies	Lakefield IDA Pharmacy	32 Queen Street, Lakefield	44.42374	-78.27248	705-652-8184	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P11	Selwyn	Pharmacies	Village Pharmacy	135 Queen Street, Lakefield	44.427841	-78.267713	705-652-3300	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P12	Trent Lakes	Pharmacies	Kinmount Pharmacy	31 County Road 503, Kinmount	44.782789	-78.647137	705-488-1960	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+PT-P13	Trent Lakes	Pharmacies	Remedy's Rx Buckhorn Pharmacy	Main Street	44.553444	-78.349758	705-657-1700	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing

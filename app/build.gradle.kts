@@ -23,8 +23,8 @@ android {
         applicationId = "io.github.daveskura.davemaps"
         minSdk = 26
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.5"
+        versionCode = 7
+        versionName = "1.6"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -86,8 +86,8 @@ dependencies {
 
 // The map is kept compressed, because GitHub refuses files over 100 MB, and unpacked here.
 val unpackMap = tasks.register("unpackMap") {
-    val packed = rootProject.layout.projectDirectory.file("map/southern_ontario.map.gz").asFile
-    val map = layout.projectDirectory.file("src/main/assets/southern_ontario.map").asFile
+    val packed = rootProject.layout.projectDirectory.file("map/ontario.map.gz").asFile
+    val map = layout.projectDirectory.file("src/main/assets/ontario.map").asFile
     inputs.file(packed)
     outputs.file(map)
     doLast {

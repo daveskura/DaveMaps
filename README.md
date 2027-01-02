@@ -1,26 +1,30 @@
 # DaveMaps
 
-An old-school car GPS for Android: a road map of southern Ontario, turn-by-turn directions and
-nothing that needs a network. The whole map is inside the app, and the app has no internet
-permission, so Android itself stops it from going online.
+An old-school car GPS for Android: a road map of Ontario, turn-by-turn directions and nothing that needs a
+network. The whole map is inside the app, and the app has no internet permission, so Android itself stops it
+from going online.
 
 ## What it covers
 
-The goal is offline maps and emergency locations for all of Ontario. It is not there yet. Today it has:
+All of Ontario, from Windsor to Hawkesbury and north to Kenora, Red Lake, Moosonee and Fort Severn:
 
-- **Roads and directions**: southern Ontario, from Windsor to Ottawa and Cornwall, and north to about Sudbury and
-  North Bay. Places farther north, such as Sault Ste. Marie, Timmins and Thunder Bay, are not on the map yet.
-- **Emergency locations**: Toronto, Peel, Halton, Hamilton, Niagara Region, York Region, Durham Region, Waterloo Region, Guelph, Brantford, Windsor, Chatham-Kent, Sarnia, Stratford, Woodstock, Owen Sound, Orillia, Greater Sudbury, North Bay, Cornwall, LaSalle, Tecumseh, Point Edward, Ingersoll, Tillsonburg, St. Thomas, Collingwood, Brockville, Pembroke, Midland, Cobourg, Leamington, Huntsville, Ottawa,
-  London, Barrie, Orangeville, Peterborough, Belleville and Kingston. Elsewhere, **FIND, EMERGENCY** lists the
-  nearest places in those areas, which may be far away.
+- **Roads and directions**: the public roads of the whole province, from OpenStreetMap. Winter ice roads are left out, because
+  most of the year they are water or swamp. Communities with no road to the rest of the province show their own streets,
+  but there are no driving directions to them.
+- **Lakes**: in the south, all of them. North of Sudbury the small ones are left out to save space, and James Bay and
+  Hudson Bay are not coloured as water.
+- **Emergency locations**: more than 13,600 places in every city, county and district: hospitals, police and fire stations,
+  pharmacies, food banks, libraries, washrooms and more.
 - **Landmarks, parks and campgrounds**: 76 across Canada, at the end of the **FIND, EMERGENCY** list. Most are outside
-  the map, so they show a position and a distance but no directions. Their notes say so.
+  Ontario, so they show a position and a distance but no directions. Their notes say so.
 
-More areas are added with each version.
+The emergency list is not equally good everywhere. The larger cities and towns were built from their own open data and websites. The counties
+and northern districts added in version 1.6 were put together from provincial lists and map data and only
+spot-checked. Warming centres and shelters are listed in only a few of those places. **Call first when there is a phone number.**
 
 ## Install on Android
 
-You need an Android phone with GPS, running Android 8 or newer, and about 150 MB of space.
+You need an Android phone with GPS, running Android 8 or newer, and about 200 MB of space.
 
 1. On the phone, download the APK from the [latest release](https://github.com/daveskura/DaveMaps/releases/latest).
 2. Open it, and allow installs from your browser if Android asks. It may warn that the
@@ -50,9 +54,8 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
   Or press **SHOW ON MAP** to put a flag on it. An address that is not on the map gets the closest match.
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
-- **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton,
-  Niagara Region, Toronto, Waterloo Region, Guelph, Brantford, Windsor, Chatham-Kent, Sarnia, Stratford, Woodstock, Owen Sound, Orillia, Greater Sudbury, North Bay, Cornwall, LaSalle, Tecumseh, Point Edward, Ingersoll, Tillsonburg, St. Thomas, Collingwood, Brockville, Pembroke, Midland, Cobourg, Leamington, Huntsville, York Region, Durham Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville
-  and Kingston, nearest first, with phone, hours and who may use them.
+- **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more across Ontario, nearest first, with
+  phone, hours and who may use them. Distances are in a straight line.
   Press **SHOW** to list only the places within a distance, or in one city.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
 - **Green banner**: the next turn. Tap it for the full list of directions.
@@ -70,23 +73,26 @@ English voice stored on the phone (Android Settings, Text-to-speech); without on
 ## Updating the map
 
 Roads change, so refresh the map once or twice a year. This is the only step that needs the internet, and it
-happens on the PC. You need Python and about 3 GB of free disk space.
+happens on the PC. You need Python, about 3 GB of free disk space and at least 8 GB of memory. The last step takes
+10 to 15 minutes. GitHub refuses files over 100 MB, so check the size of the finished map.
 
 1. `pip install osmium numpy scipy shapely`
 2. Download `ontario-latest.osm.pbf` from https://download.geofabrik.de/north-america/canada/ontario.html
 3. `python tools/1_extract.py ontario-latest.osm.pbf small.osm.pbf`
-4. `python tools/2_build.py small.osm.pbf tools/great_lakes.json map/southern_ontario.map.gz 2026-12-29`
+4. `python tools/2_build.py small.osm.pbf tools/great_lakes.json map/ontario.map.gz 2026-12-29`
    (put in the date of the download)
 5. Build and install the app.
 
 The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run them after an update.
 
-`tools/great_lakes.json` holds the full Great Lakes shorelines, which the Ontario file cuts off at the border.
+`tools/great_lakes.json` holds the full shorelines of the Great Lakes, Lake of the Woods and Rainy Lake, which the
+Ontario file cuts off at the border.
 
 ## Updating the emergency directory
 
-**FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
-`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `brantford.tsv`, `brockville.tsv`, `canada-waypoints.tsv` (landmarks, parks and campgrounds), `chatham-kent.tsv`, `cobourg.tsv`, `collingwood.tsv`, `cornwall.tsv`, `durham.tsv`, `guelph.tsv`, `huntsville.tsv`, `ingersoll.tsv`, `kingston.tsv`, `lasalle.tsv`, `leamington.tsv`, `london.tsv`, `midland.tsv`, `niagara.tsv`, `north-bay.tsv`, `orangeville.tsv`, `orillia.tsv`, `ottawa.tsv`, `owen-sound.tsv`, `pembroke.tsv`, `peterborough.tsv`, `point-edward.tsv`, `sarnia.tsv`, `st-thomas.tsv`, `stratford.tsv`, `sudbury.tsv`, `tecumseh.tsv`, `tillsonburg.tsv`, `toronto.tsv`, `waterloo.tsv`, `windsor.tsv`, `woodstock.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+**FIND, EMERGENCY** comes from the text files in `directory`, one for each area: a region (`peel.tsv`), a city or town
+(`barrie.tsv`), or the rest of a county or district (`simcoe-county.tsv`). `canada-waypoints.tsv` has the landmarks, parks
+and campgrounds. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
 text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
 date in the `# Checked:` line.
 
@@ -146,7 +152,7 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
 - The map (`map` and `tools/great_lakes.json`) is made from OpenStreetMap: © OpenStreetMap contributors, under the
   [Open Database Licence](https://www.openstreetmap.org/copyright). Anything you make from it must credit them and
   stay under that licence.
-- The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap,
+- The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap, the Ontario Ministry of Health,
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
   City of Mississauga, City of Brampton, City of Burlington, City of Toronto, City of Kitchener, City of
   Waterloo, City of Cambridge, Region of Waterloo, City of Guelph, City of Brantford, City of Windsor, Municipality of Chatham-Kent, City of Sarnia, County of Lambton, City of Stratford, City of Woodstock, City of Owen Sound, City of Orillia, City of Greater Sudbury, Greater Sudbury Public Library, City of North Bay, District of Nipissing, City of Cornwall, Town of LaSalle, Town of Tecumseh, Village of Point Edward, Town of Ingersoll, Town of Tillsonburg, City of St. Thomas, Town of Collingwood, City of Brockville, Brockville Public Library, United Counties of Leeds and Grenville, City of Pembroke, County of Renfrew, The Grind Pembroke, Town of Midland, Midland Public Library, Town of Cobourg, Cobourg Police Service, Northumberland County, Municipality of Leamington, County of Essex, Town of Huntsville, Southwestern Public Health, Lambton County Library, County of Simcoe, York Region, Durham Region, Niagara Region, City of Niagara Falls, Town of Lincoln, Town of Fort Erie, City of Pickering, City of Oshawa, Town of Ajax, Town of Whitby, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
@@ -155,6 +161,8 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
   Their notices and terms:
   - Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All
     rights reserved.
+  - Contains information licensed under the
+    [Open Government Licence – Ontario](https://www.ontario.ca/page/open-government-licence-ontario).
   - Contains public sector Data made available under the City of Hamilton's Open Data Licence.
   - Contains public sector Information made available under The Regional Municipality of Peel's
     [Open Data Licence - Version 1.0](https://data.peelregion.ca/pages/license).

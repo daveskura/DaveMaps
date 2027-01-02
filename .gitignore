@@ -19,7 +19,7 @@ local.properties
 private_places.json
 
 # Unpacked from map/ by the build
-/app/src/main/assets/southern_ontario.map
+/app/src/main/assets/ontario.map
 
 # Made from the area files in directory/ by the build
 /app/src/main/assets/emergency.tsv

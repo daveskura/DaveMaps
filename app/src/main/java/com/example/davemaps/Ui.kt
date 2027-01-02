@@ -536,8 +536,11 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
     @Composable
     private fun LimitPage() {
         val km = Nav.metric.value
-        val near = listOf(5, 10, 25, 50).map { "Within $it ${if (km) "km" else "miles"}" to Only(metres = it * if (km) 1000.0 else 1609.344) }
-        val towns = Nav.emergency.towns.map { (if (it == "Toronto") "Toronto (central)" else it) to Only(town = it) }
+        val near = listOf(5, 10, 25, 50, 100, 200).map { "Within $it ${if (km) "km" else "miles"}" to Only(metres = it * if (km) 1000.0 else 1609.344) }
+        fun towns(l: List<String>) = l.map { (if (it == "Toronto") "Toronto (central)" else it) to Only(town = it) }
+        val groups = remember(km) {
+            listOf("" to near, "NEAREST TOWNS" to towns(Nav.emergency.townsNear(Nav.position, 8)), "ALL TOWNS, A TO Z" to towns(Nav.emergency.towns))
+        }
         fun choose(o: Pair<String, Only>) {
             only = o
             pages.filterIsInstance<Page.Listing>().forEach { it.list = LazyListState() }
@@ -545,10 +548,13 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         }
         LazyColumn(Modifier.fillMaxSize().padding(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             item { Button("EVERYWHERE", Modifier.fillMaxWidth().height(56.dp), 17.sp) { choose(EVERYWHERE) } }
-            for (group in listOf(near, towns)) itemsIndexed(group.chunked(2)) { _, row ->
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    for (o in row) Button(o.first, Modifier.weight(1f).height(56.dp), 16.sp) { choose(o) }
-                    if (row.size < 2) Spacer(Modifier.weight(1f))
+            for ((title, group) in groups) {
+                if (title.isNotEmpty()) item { Small(title) }
+                itemsIndexed(group.chunked(2)) { _, row ->
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        for (o in row) Button(o.first, Modifier.weight(1f).height(56.dp), 16.sp) { choose(o) }
+                        if (row.size < 2) Spacer(Modifier.weight(1f))
+                    }
                 }
             }
         }
