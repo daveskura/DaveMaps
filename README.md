@@ -10,7 +10,7 @@ The goal is offline maps and emergency locations for all of Ontario. It is not t
 
 - **Roads and directions**: southern Ontario, from Windsor to Ottawa and Cornwall, and north to about Sudbury and
   North Bay. Places farther north, such as Sault Ste. Marie, Timmins and Thunder Bay, are not on the map yet.
-- **Emergency locations**: Toronto, Peel, Halton, Hamilton, Niagara Region, York Region, Durham Region, Waterloo Region, Guelph, Brantford, Windsor, Chatham-Kent, Sarnia, Stratford, Woodstock, Ottawa,
+- **Emergency locations**: Toronto, Peel, Halton, Hamilton, Niagara Region, York Region, Durham Region, Waterloo Region, Guelph, Brantford, Windsor, Chatham-Kent, Sarnia, Stratford, Woodstock, Owen Sound, Orillia, Greater Sudbury, North Bay, Cornwall, Ottawa,
   London, Barrie, Orangeville, Peterborough, Belleville and Kingston. Elsewhere, **FIND, EMERGENCY** lists the
   nearest places in those areas, which may be far away.
 - **Landmarks, parks and campgrounds**: 76 across Canada, at the end of the **FIND, EMERGENCY** list. Most are outside
@@ -51,7 +51,7 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
 - **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton,
-  Niagara Region, Toronto, Waterloo Region, Guelph, Brantford, Windsor, Chatham-Kent, Sarnia, Stratford, Woodstock, York Region, Durham Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville
+  Niagara Region, Toronto, Waterloo Region, Guelph, Brantford, Windsor, Chatham-Kent, Sarnia, Stratford, Woodstock, Owen Sound, Orillia, Greater Sudbury, North Bay, Cornwall, York Region, Durham Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville
   and Kingston, nearest first, with phone, hours and who may use them.
   Press **SHOW** to list only the places within a distance, or in one city.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
@@ -86,7 +86,7 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 ## Updating the emergency directory
 
 **FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
-`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `brantford.tsv`, `canada-waypoints.tsv` (landmarks, parks and campgrounds), `chatham-kent.tsv`, `durham.tsv`, `guelph.tsv`, `kingston.tsv`, `london.tsv`, `niagara.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `sarnia.tsv`, `stratford.tsv`, `toronto.tsv`, `waterloo.tsv`, `windsor.tsv`, `woodstock.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `brantford.tsv`, `canada-waypoints.tsv` (landmarks, parks and campgrounds), `chatham-kent.tsv`, `cornwall.tsv`, `durham.tsv`, `guelph.tsv`, `kingston.tsv`, `london.tsv`, `niagara.tsv`, `north-bay.tsv`, `orangeville.tsv`, `orillia.tsv`, `ottawa.tsv`, `owen-sound.tsv`, `peterborough.tsv`, `sarnia.tsv`, `stratford.tsv`, `sudbury.tsv`, `toronto.tsv`, `waterloo.tsv`, `windsor.tsv`, `woodstock.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
 text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
 date in the `# Checked:` line.
 
@@ -149,7 +149,7 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
 - The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap,
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
   City of Mississauga, City of Brampton, City of Burlington, City of Toronto, City of Kitchener, City of
-  Waterloo, City of Cambridge, Region of Waterloo, City of Guelph, City of Brantford, City of Windsor, Municipality of Chatham-Kent, City of Sarnia, County of Lambton, City of Stratford, City of Woodstock, York Region, Durham Region, Niagara Region, City of Niagara Falls, Town of Lincoln, Town of Fort Erie, City of Pickering, City of Oshawa, Town of Ajax, Town of Whitby, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
+  Waterloo, City of Cambridge, Region of Waterloo, City of Guelph, City of Brantford, City of Windsor, Municipality of Chatham-Kent, City of Sarnia, County of Lambton, City of Stratford, City of Woodstock, City of Owen Sound, City of Orillia, City of Greater Sudbury, Greater Sudbury Public Library, City of North Bay, District of Nipissing, City of Cornwall, County of Simcoe, York Region, Durham Region, Niagara Region, City of Niagara Falls, Town of Lincoln, Town of Fort Erie, City of Pickering, City of Oshawa, Town of Ajax, Town of Whitby, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
   Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.
 
   Their notices and terms:

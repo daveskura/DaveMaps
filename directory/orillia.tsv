@@ -1,0 +1,38 @@
+﻿# Area: Orillia
+# Checked: 2027-01
+# Bounds: 44.58 -79.47 44.64 -79.37
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+OR-H1	Orillia	Hospitals and urgent care	Orillia Soldiers' Memorial Hospital	170 Colborne St W	44.605	-79.42579	705-325-2201	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+OR-PO1	Orillia	Police stations	OPP, Orillia detachment	1 University Ave	44.58809	-79.45297	705-326-3536	Office Mon-Fri 8am-4pm; phone 24/7	PUBLIC HOURS	Non-emergency any time: 1-888-310-1122.	Information Orillia listing; position from OpenStreetMap	Official or program listing
+OR-FS1	Orillia	Fire stations	Orillia Fire Station 1, headquarters	500 Gill St	44.59656	-79.39951	705-325-5201	Not a drop-in	NOT PUBLIC	Office Mon-Fri 8:30am-4:30pm.	City of Orillia website; position from OpenStreetMap	Official or program listing
+OR-FS2	Orillia	Fire stations	Orillia Fire Station 2	1 Commerce Rd	44.62493	-79.43258	705-325-5201	Not a drop-in	NOT PUBLIC		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+OR-E1	Orillia	Places that may open as emergency centres	Orillia Warming Centre	26 West St N	44.608818	-79.419991	705-238-2057	Open 24 hours in winter	RULES APPLY	Room for 50 by day and 30 overnight. Pets allowed.	County of Simcoe website (Jan 2027); position from Overture Maps addresses	Official or program listing
+OR-S1	Orillia	Homeless shelters	The Lighthouse, Orillia	75 Queen St E	44.60491	-79.41213	705-329-2265	Staff 24 hours; community services Mon-Fri 9am-2pm	RULES APPLY	Age 16 and over. Call first for a bed. Homeless shelter, not a disaster shelter.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+OR-F1	Orillia	Food banks and meals	The Sharing Place Food Centre	95 Dufferin St	44.602833	-79.423691	705-327-4273	Mon, Wed, Fri 10:30am-2:30pm; Tue 4:30-7:30pm	RULES APPLY		Ontario Health atHome listing (2026); position from Overture Maps places	Official or program listing
+OR-F2	Orillia	Food banks and meals	Salvation Army food bank, Orillia	157 Coldwater Rd W	44.60885	-79.42929	705-326-3284 ext 108	Tue, Wed, Fri 10am-1pm; Thu 1-4pm	RULES APPLY	Closed in December.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+OR-D1	Orillia	Community health and dialysis	Mamaway Wiidokdaadwin, Orillia	210 Memorial Ave, Unit 112	44.596767	-79.424034	705-259-9520	Mon-Fri 8am-4pm	RULES APPLY	Registered and Indigenous patients. Call first if you are not a patient.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+OR-L1	Orillia	Libraries	Orillia Public Library	Near 9 Andrew St N	44.60824	-79.42094	705-325-2338	Mon-Thu 10am-8pm; Fri 10am-6pm; Sat 9am-5pm; Sun 1-4pm to late April	PUBLIC HOURS		Orillia Public Library website (Jan 2027); position from OpenStreetMap	Official or program listing
+OR-C1	Orillia	Community and recreation centres	Orillia Recreation Centre	255 West St S	44.60176	-79.41723		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+OR-C2	Orillia	Community and recreation centres	Rotary Place Arena	Near 2975 Old Barrie Rd E	44.589	-79.45558		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+OR-C3	Orillia	Community and recreation centres	Barnfield Point Recreation Centre	Near 395 Collins Dr	44.60677	-79.38468		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+OR-G1	Orillia	Government and Red Cross offices	Orillia City Hall	50 Andrew St S	44.606533	-79.41983	705-325-1311	Weekday office hours; call	PUBLIC HOURS		City of Orillia website; position from Overture Maps addresses	Official or program listing
+OR-T1	Orillia	Public washrooms	Public washroom	Near 178 Jarvis St	44.61723	-79.413657		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+OR-T2	Orillia	Public washrooms	Public washroom	Near 3035 Orion Blvd	44.599399	-79.461792		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+OR-P1	Orillia	Pharmacies	Food Basics Pharmacy	975 West Ridge Blvd	44.611069	-79.454254	705-325-3257	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P2	Orillia	Pharmacies	I.D.A.	425 West St N	44.622765	-79.434273	705-325-2999	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P3	Orillia	Pharmacies	I.D.A.	16 O'Brien St	44.606091	-79.425781	705-325-5555	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P4	Orillia	Pharmacies	Loblaw pharmacy	289 Coldwater Rd	44.608135	-79.437897	705-325-5196	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P5	Orillia	Pharmacies	Metro Pharmacy	70 Front St N	44.611904	-79.415123	705-323-9334	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+OR-P6	Orillia	Pharmacies	Rexall	58 Mississauga St E	44.609062	-79.418327	705-326-9661	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P7	Orillia	Pharmacies	Shoppers Drug Mart	149 Westmount Dr N	44.60799	-79.439667	705-326-7373	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+OR-P8	Orillia	Pharmacies	Shoppers Drug Mart	55 Front St N	44.611649	-79.416222	705-325-2377	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+OR-P9	Orillia	Pharmacies	Memorial Pharmasave	200 Memorial Ave, Unit 1	44.597603	-79.42379	705-259-8888	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+OR-P10	Orillia	Pharmacies	Ben's Pharmacy	210 Memorial Ave	44.597198	-79.422546	705-327-7776	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+OR-P11	Orillia	Pharmacies	City Med Pharmacy	43 Colborne St W	44.606327	-79.420341	705-327-3300	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+OR-P12	Orillia	Pharmacies	Colborne Pharmacy	61 Colborne St W	44.605793	-79.421188	705-325-1115	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+OR-P13	Orillia	Pharmacies	Orillia Drug Store	1 Mississauga St E	44.608429	-79.419342	705-326-0001	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P14	Orillia	Pharmacies	Rexall Pharma Plus	100 Colborne St W	44.605232	-79.423363	705-326-4900	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P15	Orillia	Pharmacies	Medical Pharmacies Group	12 Grace Ave	44.62923	-79.423103	705-327-1299	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+OR-P16	Orillia	Pharmacies	Sunshine City Pharmacy	119 Memorial Ave	44.600838	-79.427361	705-710-0003	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
