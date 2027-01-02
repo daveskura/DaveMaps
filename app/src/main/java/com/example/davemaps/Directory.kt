@@ -78,7 +78,7 @@ class Directory(lines: Sequence<String>) {
             "Pharmacies", "Community health and dialysis", "Home oxygen suppliers", "Gas stations", "Propane",
             "Libraries", "Community and recreation centres", "Amateur radio groups", "Government and Red Cross offices",
             "Hardware, tools and general supplies", "Camping, stoves and firewood", "Bike shops and repair", "Vets",
-            "MP and MPP offices",
+            "MP and MPP offices", "Landmarks", "Parks and campgrounds",
         )
     }
 }
