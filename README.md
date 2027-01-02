@@ -10,7 +10,7 @@ The goal is offline maps and emergency locations for all of Ontario. It is not t
 
 - **Roads and directions**: southern Ontario, from Windsor to Ottawa and Cornwall, and north to about Sudbury and
   North Bay. Places farther north, such as Sault Ste. Marie, Timmins and Thunder Bay, are not on the map yet.
-- **Emergency locations**: Toronto, Peel, Halton, Hamilton, Niagara Region, York Region, Durham Region, Waterloo Region, Ottawa,
+- **Emergency locations**: Toronto, Peel, Halton, Hamilton, Niagara Region, York Region, Durham Region, Waterloo Region, Guelph, Brantford, Ottawa,
   London, Barrie, Orangeville, Peterborough, Belleville and Kingston. Elsewhere, **FIND, EMERGENCY** lists the
   nearest places in those areas, which may be far away.
 
@@ -49,7 +49,7 @@ Do this while you have the internet. Then turn on airplane mode, leave Location 
 - **FIND, COORDINATES**: `43.4516, -80.4925` or `N 43 27.096 W 80 29.550`. **SHOW ON MAP** puts a flag on
   exactly that spot, whatever is or is not there.
 - **FIND, EMERGENCY**: hospitals, pharmacies, shelters, water, food banks and more in Peel, Halton, Hamilton,
-  Niagara Region, Toronto, Waterloo Region, York Region, Durham Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville
+  Niagara Region, Toronto, Waterloo Region, Guelph, Brantford, York Region, Durham Region, Ottawa, London, Barrie, Orangeville, Peterborough, Belleville
   and Kingston, nearest first, with phone, hours and who may use them.
   Press **SHOW** to list only the places within a distance, or in one city.
 - Directions are for cars. The map has no footpaths, so on foot use **SHOW ON MAP** and choose your own safe streets.
@@ -84,7 +84,7 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 ## Updating the emergency directory
 
 **FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
-`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `durham.tsv`, `kingston.tsv`, `london.tsv`, `niagara.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `toronto.tsv`, `waterloo.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `brantford.tsv`, `durham.tsv`, `guelph.tsv`, `kingston.tsv`, `london.tsv`, `niagara.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `toronto.tsv`, `waterloo.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
 text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
 date in the `# Checked:` line.
 
@@ -147,7 +147,7 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
 - The emergency directory was compiled in December 2026 and January 2027 from OpenStreetMap,
   [Overture Maps](https://docs.overturemaps.org/attribution/), and the open data and websites of the City of Hamilton,
   City of Mississauga, City of Brampton, City of Burlington, City of Toronto, City of Kitchener, City of
-  Waterloo, City of Cambridge, Region of Waterloo, York Region, Durham Region, Niagara Region, City of Niagara Falls, Town of Lincoln, Town of Fort Erie, City of Pickering, City of Oshawa, Town of Ajax, Town of Whitby, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
+  Waterloo, City of Cambridge, Region of Waterloo, City of Guelph, City of Brantford, York Region, Durham Region, Niagara Region, City of Niagara Falls, Town of Lincoln, Town of Fort Erie, City of Pickering, City of Oshawa, Town of Ajax, Town of Whitby, City of Ottawa, City of London, City of Barrie, Town of Orangeville, City of Kingston, Region of Peel, Halton Region, and the towns of Oakville,
   Milton, Halton Hills and Caledon, among others. Each entry names its source. None of them endorses this app.
 
   Their notices and terms:
@@ -195,6 +195,10 @@ The code is under the [MIT licence](LICENSE). The data is not; it belongs to its
     [Open Government Licence – Town of Lincoln](https://niagaraopendata.ca/pages/open-government-license-2-0-town-of-lincoln).
   - Contains information licensed under the
     [Open Government Licence – Town of Fort Erie](https://niagaraopendata.ca/pages/open-government-license-2-0-town-of-fort-erie).
+  - Contains information provided by the City of Guelph under an
+    [open government license](https://www.arcgis.com/home/item.html?id=1ab18a395cdd4c7bbc79806f3948c58b).
+  - Contains information licensed under the
+    [Open Government Licence – Brantford](https://www.brantford.ca/your-government/open-data/open-data-licence/).
   - Most Toronto food bank details come from [Daily Bread Food Bank](https://www.dailybread.ca/).
   - Contains data from the City of Brampton, adapted, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
   - Contains City of Mississauga and City of Burlington open data. Anyone reusing that data is bound by the same terms:
