@@ -1,0 +1,45 @@
+﻿# Area: Cornwall
+# Checked: 2027-01
+# Bounds: 45.00 -74.84 45.06 -74.68
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+CO-H1	Cornwall	Hospitals and urgent care	Cornwall Community Hospital	840 McConnell Ave	45.03062	-74.71815	613-938-4240	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+CO-PO1	Cornwall	Police stations	Cornwall Police headquarters	340 Pitt St	45.02027	-74.7306	613-932-2110	Phone 24/7; call for front desk hours	PUBLIC HOURS	Office: 613-933-5000.	Cornwall Police website; position from OpenStreetMap	Official or program listing
+CO-FS1	Cornwall	Fire stations	Cornwall Fire headquarters	705 Tollgate Rd W	45.03935	-74.76255		Not a drop-in	NOT PUBLIC		City of Cornwall website; approximate position from nearby mapped addresses	Map data or approximate GPS
+CO-FS2	Cornwall	Fire stations	Cornwall Fire Station 2	1351 Second St E	45.02645	-74.70311		Not a drop-in	NOT PUBLIC		City of Cornwall website; position from OpenStreetMap	Official or program listing
+CO-F1	Cornwall	Food banks and meals	Agapè Centre food bank and community kitchen	40 Fifth St W	45.022297	-74.73217	613-938-9297	Meals Mon-Fri 11am-1pm, Sat 11am-12:30pm; food bank Mon-Fri 8am-4pm by appointment	RULES APPLY	Last winter this was also the overnight warming centre. Call to ask.	Ontario Health atHome listing (2026); position from Overture Maps places	Official or program listing
+CO-F2	Cornwall	Food banks and meals	St. Vincent de Paul food bank, Cornwall	434 Second St W	45.015755	-74.738968	613-932-9345	Tue, Fri 9-11am	RULES APPLY	St. Francis de Sales Church.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+CO-F3	Cornwall	Food banks and meals	Salvation Army food bank, Cornwall	500 York St	45.022072	-74.735744	613-932-7515 ext 2	Tue-Thu 10:30am-noon, 12:30-2pm	RULES APPLY		Ontario Health atHome listing (2026); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+CO-F4	Cornwall	Food banks and meals	Centre 105 breakfast	105 Second St W	45.017643	-74.731018	613-933-3991 ext 130	Tue-Fri 9am-noon	RULES APPLY	Trinity Anglican Church.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+CO-D1	Cornwall	Community health and dialysis	Seaway Valley Community Health Centre	353 Pitt St	45.020897	-74.730049	613-936-0306	Mon, Wed, Fri 8:30am-4:30pm; Tue, Thu 8:30am-7:30pm	RULES APPLY	Call first if you are not a patient.	Ontario Health atHome listing (2026); position from Overture Maps places	Official or program listing
+CO-D2	Cornwall	Community health and dialysis	Centre de santé communautaire de l'Estrie, Cornwall	841 Sydney St, Suite 6	45.029083	-74.732231	613-937-2683	Mon-Wed 9am-8pm; Thu-Fri 9am-4:30pm	RULES APPLY	Service in French. Call first if you are not a patient.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+CO-L1	Cornwall	Libraries	Cornwall Public Library	45 Second St E	45.01912	-74.72716	613-932-4796	Mon-Thu 9:30am-8:30pm; Fri-Sun 9:30am-5pm	PUBLIC HOURS	Daytime warming place last winter.	Cornwall Public Library website; position from OpenStreetMap	Official or program listing
+CO-C1	Cornwall	Community and recreation centres	Benson Centre	800 Seventh St W	45.01797	-74.75082	613-938-9898	Hours vary; call	PUBLIC HOURS	Daytime warming place last winter.	City of Cornwall website; position from OpenStreetMap	Official or program listing
+CO-C2	Cornwall	Community and recreation centres	Cornwall Civic Complex	100 Water St E	45.01445	-74.72322	613-938-9400	Hours vary; call	PUBLIC HOURS	Daytime warming place last winter.	City of Cornwall website; position from OpenStreetMap	Official or program listing
+CO-G1	Cornwall	Government and Red Cross offices	Cornwall City Hall	360 Pitt St	45.02087	-74.73053	613-930-2787	Mon-Fri 8:30am-4:30pm	PUBLIC HOURS	Ontario Works: 613-933-6282.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+CO-T1	Cornwall	Public washrooms	Public washroom	Near 55 Water St W	45.013898	-74.728723		Season and hours not confirmed	SEASONAL		OpenStreetMap (2025)	Weaker source or unconfirmed detail
+CO-W1	Cornwall	Drinking water	Drinking fountain	Near 1412 Montreal Rd	45.021777	-74.689457		Season and hours not confirmed	SEASONAL	Likely off in winter if outdoors.	OpenStreetMap (2025)	Weaker source or unconfirmed detail
+CO-W2	Cornwall	Drinking water	Drinking fountain	Near 2215 Second St W	45.008069	-74.784217		Season and hours not confirmed	SEASONAL	Likely off in winter if outdoors.	OpenStreetMap (2025)	Weaker source or unconfirmed detail
+CO-T2	Cornwall	Public washrooms	Public washroom	Near 30 Bedford St	45.011799	-74.732679		Season and hours not confirmed	SEASONAL	Portable toilet.	OpenStreetMap (2025)	Weaker source or unconfirmed detail
+CO-T3	Cornwall	Public washrooms	Public washroom	Near 2930 Mcnairn Dr	45.029359	-74.815211		Season and hours not confirmed	SEASONAL		OpenStreetMap (2021)	Weaker source or unconfirmed detail
+CO-T4	Cornwall	Public washrooms	Public washroom	Near 2690 Brookdale Ave	45.047367	-74.770424		Season and hours not confirmed	SEASONAL		OpenStreetMap (2020)	Weaker source or unconfirmed detail
+CO-T5	Cornwall	Public washrooms	Public washroom	Near 2960 Mcnairn Dr	45.03162	-74.826654		Season and hours not confirmed	SEASONAL		OpenStreetMap (2019)	Weaker source or unconfirmed detail
+CO-T6	Cornwall	Public washrooms	Public washroom	Near 111 Water St E	45.016148	-74.725073		Season and hours not confirmed	SEASONAL		OpenStreetMap (2019)	Weaker source or unconfirmed detail
+CO-P1	Cornwall	Pharmacies	I.D.A.	107 Sydney St	45.017715	-74.725739	343-885-6060	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P2	Cornwall	Pharmacies	Loblaw pharmacy	31 Ninth St E	45.030197	-74.734734	613-938-6225	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P3	Cornwall	Pharmacies	PJC Jean Coutu	5 Ninth St E	45.029762	-74.735268	613-938-7339	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P4	Cornwall	Pharmacies	Shoppers Drug Mart	1236 Brookdale Ave	45.028431	-74.753998	613-938-3010	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P5	Cornwall	Pharmacies	Shoppers Drug Mart	1 Water St E	45.016273	-74.725555	613-938-6060	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P6	Cornwall	Pharmacies	Shoppers Drug Mart	1380 Second St E	45.027523	-74.704231	613-937-0956	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P7	Cornwall	Pharmacies	Pharmasave - Time Square Pharmacy	106 Second St W	45.017242	-74.731392	613-938-0606	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P8	Cornwall	Pharmacies	Pharmasave Respect Rx	805 Sydney St	45.028156	-74.731522	613-209-7778	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P9	Cornwall	Pharmacies	Medical Arts Pharmacy	165 Montreal Rd	45.018425	-74.713554	613-932-6501	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P10	Cornwall	Pharmacies	Fullerton Drug Stores	170 Pitt St	45.018181	-74.728546	613-932-6843	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P11	Cornwall	Pharmacies	Fullerton Drug Stores	820 McConnell Ave, Unit 114	45.028152	-74.717865	613-933-7233	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P12	Cornwall	Pharmacies	Medical Arts Pharmacy	30 Thirteenth St E, Unit 1	45.034843	-74.738815	613-933-0670	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P13	Cornwall	Pharmacies	Sydney's Drug Mart	841 Sydney St	45.029324	-74.731895	613-932-1900	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CO-P14	Cornwall	Pharmacies	Pitt St Pharmacy	1327 Pitt St	45.035957	-74.741516	613-932-0096	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P15	Cornwall	Pharmacies	Cornwall Medical Pharmacy	609 Pitt St	45.02475	-74.731369	613-936-8900	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P16	Cornwall	Pharmacies	Cotton Mill Pharmacy	703 Cotton Mill St	45.015968	-74.709801	613-936-0000	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CO-P17	Cornwall	Pharmacies	I.D.A.	173 Montreal Rd	45.018433	-74.713341		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
