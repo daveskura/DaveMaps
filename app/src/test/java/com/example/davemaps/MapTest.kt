@@ -202,7 +202,12 @@ class MapTest {
         assertEquals(emptyList<String>(), d.entries.map { it.access }.distinct() - known)
         assertEquals(d.entries.size, d.categories.sumOf { d.nearest(it, HAMILTON).size })
         // The Toronto Islands have no roads for cars, and their entries say so.
-        val far = d.entries.filter { "reached by ferry" !in it.notes && (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
+        // Landmarks and parks are all over Canada. Those the map does not cover say so, and get no directions.
+        val unmapped = d.entries.filter { "Not on this app's map" in it.notes }.toSet()
+        val noRoad = d.entries.filter { it.category in setOf("Landmarks", "Parks and campgrounds") && router.snap(it.spot) == null }.toSet()
+        for (e in noRoad) println("NOROAD\t${e.name}")
+        assertEquals((noRoad - unmapped).map { it.name } to (unmapped - noRoad).map { it.name }, emptyList<String>() to emptyList<String>())
+        val far = d.entries.filter { it !in unmapped && "reached by ferry" !in it.notes && (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
         println("more than 600 m from a road: ${far.map { "${it.name}, ${it.town}" }}")
         assertTrue("${far.size}", far.size < 10)
         for (e in d.entries) {

@@ -13,6 +13,8 @@ The goal is offline maps and emergency locations for all of Ontario. It is not t
 - **Emergency locations**: Toronto, Peel, Halton, Hamilton, Niagara Region, York Region, Durham Region, Waterloo Region, Guelph, Brantford, Windsor, Chatham-Kent, Sarnia, Stratford, Woodstock, Ottawa,
   London, Barrie, Orangeville, Peterborough, Belleville and Kingston. Elsewhere, **FIND, EMERGENCY** lists the
   nearest places in those areas, which may be far away.
+- **Landmarks, parks and campgrounds**: 76 across Canada, at the end of the **FIND, EMERGENCY** list. Most are outside
+  the map, so they show a position and a distance but no directions. Their notes say so.
 
 More areas are added with each version.
 
@@ -84,7 +86,7 @@ The unit tests (`gradlew testDebugUnitTest`) run real trips on the new map; run 
 ## Updating the emergency directory
 
 **FIND, EMERGENCY** comes from the text files in `directory`, one for each area: `peel.tsv`, `halton.tsv`,
-`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `brantford.tsv`, `chatham-kent.tsv`, `durham.tsv`, `guelph.tsv`, `kingston.tsv`, `london.tsv`, `niagara.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `sarnia.tsv`, `stratford.tsv`, `toronto.tsv`, `waterloo.tsv`, `windsor.tsv`, `woodstock.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
+`hamilton.tsv`, `barrie.tsv`, `belleville.tsv`, `brantford.tsv`, `canada-waypoints.tsv` (landmarks, parks and campgrounds), `chatham-kent.tsv`, `durham.tsv`, `guelph.tsv`, `kingston.tsv`, `london.tsv`, `niagara.tsv`, `orangeville.tsv`, `ottawa.tsv`, `peterborough.tsv`, `sarnia.tsv`, `stratford.tsv`, `toronto.tsv`, `waterloo.tsv`, `windsor.tsv`, `woodstock.tsv` and `york.tsv`. These are the master copy, and each can be updated without touching the others. Edit them on GitHub, in a
 text editor or in Excel. They have a tab between columns and must be saved as UTF-8 text. After a change, put the new
 date in the `# Checked:` line.
 
