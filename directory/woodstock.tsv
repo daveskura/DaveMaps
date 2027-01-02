@@ -1,0 +1,42 @@
+﻿# Area: Woodstock
+# Checked: 2027-01
+# Bounds: 43.10 -80.78 43.18 -80.70
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+WO-H1	Woodstock	Hospitals and urgent care	Woodstock Hospital	310 Juliana Dr	43.10695	-80.7533	519-421-4211	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+WO-PO1	Woodstock	Police stations	Woodstock Police headquarters	615 Dundas St	43.13113	-80.75111	519-537-2323	Phone 24/7; call for front desk hours	PUBLIC HOURS	Office: 519-421-2800.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+WO-FS1	Woodstock	Fire stations	Woodstock Fire Station 1, headquarters	1203 Parkinson Rd	43.123902	-80.713734	519-537-3412	Not a drop-in	NOT PUBLIC		City of Woodstock website; approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+WO-FS2	Woodstock	Fire stations	Woodstock Fire Station 2	251 Vansittart Ave	43.13776	-80.76481	519-537-3412	Not a drop-in	NOT PUBLIC		City of Woodstock website; position from OpenStreetMap	Official or program listing
+WO-PM1	Woodstock	Paramedic stations	Oxford County Paramedic Services	377 Mill St	43.113113	-80.760742	519-539-9800 ext 3464	No public access	NOT PUBLIC		Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+WO-S1	Woodstock	Homeless shelters	The Inn, Woodstock	723 Dundas St	43.13176	-80.746155	519-602-3770	Daily 4pm-8am	RULES APPLY	Age 18 and over. After 11pm you must come with police. Old St. Paul's Church. Hot supper. Homeless shelter, not a disaster shelter.	Operation Sharing website (Jan 2027); position from Overture Maps addresses	Official or program listing
+WO-E1	Woodstock	Places that may open as emergency centres	Operation Sharing Day Space	22 Wilson St	43.131405	-80.747169	519-320-1372	Mon-Fri 8am-4pm	RULES APPLY	A warm place to rest in the daytime. College Avenue United Church, Peel St entrance.	Operation Sharing website (Jan 2027); position from Overture Maps addresses	Official or program listing
+WO-E2	Woodstock	Places that may open as emergency centres	Operation Sharing Weekend Space	522 Peel St	43.129414	-80.754745	519-320-1372	Sat-Sun 8am-4pm	RULES APPLY	A warm place to rest in the daytime.	Operation Sharing website (Jan 2027); position from Overture Maps addresses	Official or program listing
+WO-F1	Woodstock	Food banks and meals	Operation Sharing meals	22 Wilson St	43.131405	-80.747169	519-320-1372	Breakfast Mon-Fri 8:30-10am; lunch Tue, Thu noon-1pm	RULES APPLY	Free meals. Peel St entrance.	Southwestern Public Health website (Jan 2027); position from Overture Maps addresses	Official or program listing
+WO-F2	Woodstock	Food banks and meals	Salvation Army food bank, Woodstock	769 Juliana Dr	43.113556	-80.737823	519-539-9345	Mon-Fri 9am-noon, 1-4pm, by appointment	RULES APPLY		Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+WO-D1	Woodstock	Community health and dialysis	Oxford County Community Health Centre	35 Metcalf St	43.128765	-80.756416	519-539-1111	Mon-Fri 8:30am-4:30pm	RULES APPLY	Call first if you are not a patient.	Ontario Health atHome listing (2026); position from Overture Maps places	Official or program listing
+WO-L1	Woodstock	Libraries	Woodstock Public Library	445 Hunter St	43.131706	-80.758858		Mon-Thu 10am-8:30pm; Fri-Sat 10am-5pm; Sun 1-5pm	PUBLIC HOURS		Woodstock Public Library website (Jan 2027); position from Overture Maps addresses	Official or program listing
+WO-C1	Woodstock	Community and recreation centres	Reeves Community Complex	381 Finkle St	43.11401	-80.75061	519-539-1291 ext 4301	Hours vary; call	PUBLIC HOURS	May open as a warming place. Check with the City.	City of Woodstock website; position from OpenStreetMap	Official or program listing
+WO-C2	Woodstock	Community and recreation centres	Cowan Park Sportsplex	895 Ridgewood Dr	43.153782	-80.771942	519-539-1291 ext 2740	Hours vary; call	PUBLIC HOURS		City of Woodstock website; position from Overture Maps addresses	Official or program listing
+WO-C3	Woodstock	Community and recreation centres	Southside Aquatic Centre	315 Finkle St	43.11914	-80.75296	519-421-7665	Hours vary; call	PUBLIC HOURS	Indoor pool.	City of Woodstock website; position from OpenStreetMap	Official or program listing
+WO-G1	Woodstock	Government and Red Cross offices	Woodstock City Hall	500 Dundas St	43.12991	-80.75639	519-539-1291	Weekday office hours; call	PUBLIC HOURS		City of Woodstock website; position from OpenStreetMap	Official or program listing
+WO-T1	Woodstock	Public washrooms	Public washroom	Near 570 Walter St	43.12127	-80.751674		Season and hours not confirmed	SEASONAL		OpenStreetMap (2021)	Weaker source or unconfirmed detail
+WO-T2	Woodstock	Public washrooms	Public washroom	Near 57 Tobin Pl	43.136493	-80.750164		Season and hours not confirmed	SEASONAL		OpenStreetMap (2021)	Weaker source or unconfirmed detail
+WO-P1	Woodstock	Pharmacies	I.D.A.	600 Princess St	43.132149	-80.752304	519-421-1222	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+WO-P2	Woodstock	Pharmacies	Loblaw Pharmacy	969 Dundas St	43.13541	-80.731323	519-421-3363	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P3	Woodstock	Pharmacies	Rexall	706 Dundas St	43.130856	-80.746361	519-421-3784	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P4	Woodstock	Pharmacies	Rexall	379 Springbank Ave N	43.146221	-80.737648	519-421-2118	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+WO-P5	Woodstock	Pharmacies	Shoppers Drug Mart	333 Dundas St	43.129791	-80.762924	519-537-3491	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P6	Woodstock	Pharmacies	Shoppers Drug Mart	959 Dundas St E	43.134529	-80.732635	519-537-2042	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+WO-P7	Woodstock	Pharmacies	Pharmasave Dispensary	510 Ingersoll Ave, Unit 105	43.136684	-80.757736	519-539-8528	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P8	Woodstock	Pharmacies	Lakeview Pharmasave	805 Vansittart Ave	43.153809	-80.769653	519-539-7777	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P9	Woodstock	Pharmacies	Pharmasave Woodstock General	310 Juliana Dr	43.106598	-80.753571	519-421-4272	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P10	Woodstock	Pharmacies	All About Health Remedy's Rx	360 Norwich Ave, Unit 3	43.12043	-80.739929	519-537-8988	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+WO-P11	Woodstock	Pharmacies	Pharmasave Huron Street	95 Huron St	43.134392	-80.748169	519-539-2888	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P12	Woodstock	Pharmacies	Oxford Guardian Pharmacy	870 Queenston Blvd, Unit D	43.165089	-80.7472	519-421-4000	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P13	Woodstock	Pharmacies	Pharmasave Springbank	35 Springbank Ave	43.135292	-80.72934	519-539-4888	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P14	Woodstock	Pharmacies	Access Care Pharmacy	35 Metcalf St	43.128933	-80.7565	519-290-6100	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P15	Woodstock	Pharmacies	Woodstock Medical Pharmacy	461 Dundas St	43.130054	-80.757545	519-421-9225	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+WO-P16	Woodstock	Pharmacies	HealthFirst Pharmacy	645 Finkle St	43.105301	-80.751053	226-793-1020	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P17	Woodstock	Pharmacies	Trusty Care Pharmacy	925 Dundas St	43.133747	-80.734093	519-537-2273	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+WO-P18	Woodstock	Pharmacies	Medical Access Care Pharmacy	729 Devonshire Ave	43.14394	-80.750008	519-421-7340	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail

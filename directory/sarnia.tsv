@@ -1,0 +1,66 @@
+﻿# Area: Sarnia
+# Checked: 2027-01
+# Bounds: 42.95 -82.43 43.04 -82.24
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+SA-H1	Sarnia	Hospitals and urgent care	Bluewater Health, Sarnia	89 Norman St	42.977592	-82.389084	519-464-4400	Emergency dept 24/7	EMERGENCY 24/7	Emergency is in the Norman Building, level 1.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-PO1	Sarnia	Police stations	Sarnia Police headquarters	555 Christina St N	42.98487	-82.40088	519-344-8861	Phone 24/7; call for front desk hours	PUBLIC HOURS		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+SA-FS1	Sarnia	Fire stations	Sarnia Fire Station 1	Near 223 East St N	42.97458	-82.3861		Not a drop-in	NOT PUBLIC		OpenStreetMap (2026)	Map data or approximate GPS
+SA-FS2	Sarnia	Fire stations	Sarnia Fire Station 3	Colborne Rd at Michigan Ave	42.99698	-82.38869		Not a drop-in	NOT PUBLIC		OpenStreetMap (2026)	Map data or approximate GPS
+SA-FS3	Sarnia	Fire stations	Sarnia Fire Station 4	Near 49 Finch Dr	42.97099	-82.35511		Not a drop-in	NOT PUBLIC		OpenStreetMap (2026)	Map data or approximate GPS
+SA-FS4	Sarnia	Fire stations	Sarnia Fire Station 5	Near 5747 Telfer Rd	43.02234	-82.297		Not a drop-in	NOT PUBLIC		OpenStreetMap (2026)	Map data or approximate GPS
+SA-PM1	Sarnia	Paramedic stations	Lambton EMS, Sarnia station	373 George St	42.974213	-82.395523	519-882-2442	No public access	NOT PUBLIC		County of Lambton website; position from Overture Maps addresses	Official or program listing
+SA-PM2	Sarnia	Paramedic stations	Lambton EMS, Bright's Grove station	2106 Blackwell Rd	43.0221	-82.2975	519-882-2442	No public access	NOT PUBLIC		County of Lambton website; approximate position from nearby mapped addresses	Map data or approximate GPS
+SA-S1	Sarnia	Homeless shelters	The Good Shepherd's Lodge	950 Confederation St	42.960686	-82.373581	519-344-1679	Open 24 hours	RULES APPLY	Men, women and families. Two hot meals a day. Homeless shelter, not a disaster shelter.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-S2	Sarnia	Homeless shelters	River City Vineyard, Sanctuary shelter	260 Mitton St N	42.9759	-82.39769	519-383-8463	Daily 6pm-10am	RULES APPLY	Men. Food, clothing and showers. Homeless shelter, not a disaster shelter.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+SA-F1	Sarnia	Food banks and meals	Inn of the Good Shepherd food bank	115 John St	42.964211	-82.402962	519-344-1746	Mon-Fri 9:30-11:15am	RULES APPLY		Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-F2	Sarnia	Food banks and meals	Inn of the Good Shepherd soup kitchen	115 John St	42.964211	-82.402962	519-344-1746	Mon-Fri 1-2:15pm; Sat-Sun 4:30-5:30pm	RULES APPLY	Free hot meal.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-F3	Sarnia	Food banks and meals	St. Vincent de Paul food bank	228 Davis St	42.97073	-82.402679	519-337-1058	Wed-Fri 11:30am-2:30pm	RULES APPLY		Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-F4	Sarnia	Food banks and meals	River City Vineyard food bank	260 Mitton St N	42.9759	-82.39769	519-383-8463	Hours vary; call	RULES APPLY		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+SA-F5	Sarnia	Food banks and meals	NeighbourLink Sarnia-Lambton	707 Talfourd St	42.966515	-82.38662	519-336-5465	Tue 9am-3pm; Wed, Fri 9am-noon	RULES APPLY	Sarnia Missionary Church basement.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-F6	Sarnia	Food banks and meals	Salvation Army food help	970 Confederation St	42.960659	-82.372231	519-344-1142	Call for hours	RULES APPLY		Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-F7	Sarnia	Food banks and meals	Sarnia-Lambton Native Friendship Centre breakfast	233 Lochiel St	42.973221	-82.403061	519-344-6164	Mon-Thu 9:30-10:30am	RULES APPLY	Everyone is welcome; Indigenous people first.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-D1	Sarnia	Community health and dialysis	West Lambton Community Health Centre	429 Exmouth St	42.985226	-82.388718	519-344-3017	Mon, Thu-Fri 8am-4:30pm; Tue-Wed 8am-7:30pm	RULES APPLY	Suite 100. Call first if you are not a patient.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+SA-L1	Sarnia	Libraries	Lambton County Library, Sarnia	124 Christina St S	42.96995	-82.40767		Hours vary	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+SA-L2	Sarnia	Libraries	Lambton County Library, Mallroad	1362 Lambton Mall Rd	42.98105	-82.35584		Hours vary	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+SA-L3	Sarnia	Libraries	Lambton County Library, Bright's Grove	2618 Hamilton Rd	43.03043	-82.26138		Hours vary	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+SA-C1	Sarnia	Community and recreation centres	Strangway Community Centre	260 East St N	42.97619	-82.386354	519-332-0656	Office Mon-Fri 8:30am-4:30pm	PUBLIC HOURS		Ontario Health atHome listing (2026); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+SA-C2	Sarnia	Community and recreation centres	Lochiel Kiwanis Community Centre	180 College Ave N	42.973373	-82.401836	519-344-5543	Mon-Fri 9am-5pm	PUBLIC HOURS		Ontario Health atHome listing (2026); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+SA-C3	Sarnia	Community and recreation centres	YMCA Jerry McCaw Family Centre	1015 Finch Dr	42.97299	-82.35554	519-336-9622	Mon-Fri 5:30am-9pm; Sat-Sun 7am-5pm	RULES APPLY	Members, or pay to visit.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+SA-C4	Sarnia	Community and recreation centres	Clearwater Community Centre and Arena	1400 Wellington St	42.97123	-82.3563	519-344-5355	Hours vary; call	PUBLIC HOURS		City of Sarnia website; position from OpenStreetMap	Official or program listing
+SA-G1	Sarnia	Government and Red Cross offices	Sarnia City Hall	255 Christina St N	42.97497	-82.40685	519-332-0330	Weekday office hours; call	PUBLIC HOURS		City of Sarnia website; position from OpenStreetMap	Official or program listing
+SA-T1	Sarnia	Public washrooms	Public washroom	Near 8 Louisa St	43.004717	-82.405724		"Seasonal"	PUBLIC HOURS		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+SA-T2	Sarnia	Public washrooms	Public washroom	Near 8 Louisa St	43.004062	-82.404594		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+SA-T3	Sarnia	Public washrooms	Public washroom	Near 8 Louisa St	43.002556	-82.407082		Daily 08:00-21:00	PUBLIC HOURS		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+SA-T4	Sarnia	Public washrooms	Public washroom	Near 1401 Andover Lane	43.006141	-82.401093		08:00-18:00	PUBLIC HOURS		OpenStreetMap (2025)	Weaker source or unconfirmed detail
+SA-T5	Sarnia	Public washrooms	Public washroom	Near 8 Fort St	43.001302	-82.419173		Season and hours not confirmed	SEASONAL		OpenStreetMap (2025)	Weaker source or unconfirmed detail
+SA-T6	Sarnia	Public washrooms	Public washroom	Near 711 Ernest St	43.001968	-82.401857		Season and hours not confirmed	SEASONAL		OpenStreetMap (2025)	Weaker source or unconfirmed detail
+SA-T7	Sarnia	Public washrooms	Public washroom	Near 1436 Exmouth St	42.98354	-82.353026		Season and hours not confirmed	SEASONAL		OpenStreetMap (2019)	Weaker source or unconfirmed detail
+SA-T8	Sarnia	Public washrooms	Public washroom	Near 1454 Exmouth St	42.982579	-82.352406		Season and hours not confirmed	SEASONAL		OpenStreetMap (2019)	Weaker source or unconfirmed detail
+SA-P1	Sarnia	Pharmacies	Food Basics Pharmacy	191 Indian Rd S	42.963295	-82.378151	519-337-1500	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P2	Sarnia	Pharmacies	I.D.A.	889 Exmouth St, Unit 3	42.984947	-82.37722	519-339-0909	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P3	Sarnia	Pharmacies	Loblaw Pharmacy	600 Murphy Rd	42.977398	-82.365883	519-383-8133	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P4	Sarnia	Pharmacies	Metro Pharmacy	1375 London Rd	42.979328	-82.354012	519-542-1551	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P5	Sarnia	Pharmacies	Rexall	697 Cathcart Blvd	43.004177	-82.386772	519-332-5575	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P6	Sarnia	Pharmacies	Shoppers Drug Mart	123 Mitton St S	42.969734	-82.398788	519-336-1234	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P7	Sarnia	Pharmacies	Shoppers Drug Mart	260 Indian Rd	42.965202	-82.375366	519-337-3727	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P8	Sarnia	Pharmacies	Shoppers Drug Mart	510 Exmouth St	42.986122	-82.386803	519-344-2409	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P9	Sarnia	Pharmacies	Shoppers Drug Mart	1208 Michigan Ave	43.000225	-82.364563	519-541-9064	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P10	Sarnia	Pharmacies	Shoppers Drug Mart	2600 New Lakeshore Rd	43.028194	-82.255699	519-869-4224	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P11	Sarnia	Pharmacies	London Road Pharmacy	1249 London Rd, Unit W-1A	42.979404	-82.362915	519-491-6778	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P12	Sarnia	Pharmacies	Northgate Pharmacy	560 Exmouth St	42.985897	-82.384583	519-344-8222	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P13	Sarnia	Pharmacies	Sarnia Pharmacy Inc	206 Maxwell St	42.981236	-82.401207	519-337-3215	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P14	Sarnia	Pharmacies	BMC Pharmacy Sarnia	118 Victoria St N	42.971268	-82.405785	519-337-9900	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P15	Sarnia	Pharmacies	Exmouth Pharmacy	500 Exmouth St, Unit 3	42.986103	-82.387627	519-491-6861	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P16	Sarnia	Pharmacies	SMG Pharmacy	494 Christina St N, Unit 7	42.982674	-82.401512	519-491-3434	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P17	Sarnia	Pharmacies	Vidal Pharmacy	373 Vidal St S	42.96133	-82.406586	519-344-2222	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P18	Sarnia	Pharmacies	Front St Pharmacy	265 Front St N, Unit 111	42.97543	-82.407639		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P19	Sarnia	Pharmacies	PharmaChoice	110 Ontario St	42.968189	-82.397614		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P20	Sarnia	Pharmacies	Bright's Grove Family Pharmacy	2670 New Lakeshore Rd	43.027569	-82.254951	519-869-6900	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P21	Sarnia	Pharmacies	Medicine Shoppe	429 Exmouth St	42.985153	-82.388687	519-337-1119	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+SA-P22	Sarnia	Pharmacies	Hogan Pharmacy	120 Vidal St	42.969444	-82.405319		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P23	Sarnia	Pharmacies	Hogan Pharmacy-Bluewater	481 London Rd	42.977741	-82.388542		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P24	Sarnia	Pharmacies	Remedys Wellness Pharmacy	1030 Confederation St	42.96096	-82.369698		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P25	Sarnia	Pharmacies	Walmart Pharmacy	1444 Quinn Dr	42.986195	-82.349373	519-542-5509	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+SA-P26	Sarnia	Pharmacies	Wellington Pharmacy	145 Wellington St	42.969196	-82.407196	519-336-6104	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
