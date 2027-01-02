@@ -1,0 +1,35 @@
+﻿# Area: Brockville
+# Checked: 2027-01
+# Bounds: 44.58 -75.71 44.63 -75.66
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+BK-H1	Brockville	Hospitals and urgent care	Brockville General Hospital	75 Charles St	44.5979	-75.68133	613-345-5649	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+BK-PO1	Brockville	Police stations	Brockville Police headquarters	2269 Parkedale Ave	44.60709	-75.69423	613-342-0127	Phone 24/7; call for front desk hours	PUBLIC HOURS		City of Brockville website (Jan 2027); position from OpenStreetMap	Official or program listing
+BK-FS1	Brockville	Fire stations	Brockville Fire Station 1	61 Perth St	44.58922	-75.69079	613-498-1261	Not a drop-in	NOT PUBLIC		City of Brockville website (Jan 2027); position from OpenStreetMap	Official or program listing
+BK-FS2	Brockville	Fire stations	Brockville Fire Station 2	360 Laurier Blvd	44.61785	-75.70075	613-498-1261	Not a drop-in	NOT PUBLIC		City of Brockville website (Jan 2027); position from OpenStreetMap	Official or program listing
+BK-E1	Brockville	Places that may open as emergency centres	Brockville overnight warming centre	10 Church St	44.59046	-75.68662		Nightly 8pm-8am until Mar 31; last entry 10pm	RULES APPLY	Enter from the rear parking lot behind First Presbyterian Church. You sign an intake form. No substance use.	United Counties of Leeds and Grenville website (Oct 2026); position from OpenStreetMap	Official or program listing
+BK-E2	Brockville	Places that may open as emergency centres	Brockville daytime support centre	189 King St W	44.58742	-75.68796		Daily 8am-8pm until Mar 31	RULES APPLY	Peer Support South East Ontario. Snacks and laundry.	United Counties of Leeds and Grenville website (Oct 2026); position from OpenStreetMap	Official or program listing
+BK-F1	Brockville	Food banks and meals	Brockville and Area Food Bank	58 Buell St	44.59037	-75.68808	613-342-0605	Mon-Fri 10am-2:45pm	RULES APPLY	Based on income.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+BK-F2	Brockville	Food banks and meals	Loaves and Fishes	25 Front Ave W	44.5978	-75.68847	613-345-6498	Lunch Mon-Fri 11:30am-1pm	RULES APPLY	Low-cost meals, open to anyone. Suite 1A.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+BK-F3	Brockville	Food banks and meals	Salvation Army emergency food bank, Brockville	175 First Ave	44.60496	-75.67501	613-342-5211	Tue, Thu 9am-4pm	RULES APPLY		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+BK-F4	Brockville	Food banks and meals	Wesleyan Church community supper	33 Central Ave W	44.600632	-75.692719	613-342-4566	Third Sat of the month 2:30-4:30pm	RULES APPLY		Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+BK-D1	Brockville	Community health and dialysis	Rideau Community Health Services, Brockville	100 Strowger Blvd, Unit 107	44.592335	-75.700829	613-498-1555	Mon-Thu 8:30am-4:30pm; Fri 8:30am-4pm	RULES APPLY	Call first if you are not a patient.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+BK-L1	Brockville	Libraries	Brockville Public Library	23 Buell St	44.58936	-75.68623	613-342-3936	Mon 1-5pm; Tue, Thu 10am-7pm; Wed, Fri 10am-5pm; Sat 10am-3pm; Sun noon-3pm	PUBLIC HOURS		Brockville Public Library website (Jan 2027); position from OpenStreetMap	Official or program listing
+BK-C1	Brockville	Community and recreation centres	Brockville Memorial Centre	100 Magedoma Blvd	44.60986	-75.69978		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+BK-C2	Brockville	Community and recreation centres	Davidson Centennial Youth Arena	138 Broadway Ave	44.60575	-75.67416		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+BK-G1	Brockville	Government and Red Cross offices	Brockville City Hall	1 King St W	44.59023	-75.68259	613-342-8772	Mon-Fri 8am-4pm	PUBLIC HOURS		City of Brockville website (Jan 2027); position from OpenStreetMap	Official or program listing
+BK-G2	Brockville	Government and Red Cross offices	Public health unit, Brockville	458 Laurier Blvd	44.61585	-75.70292	613-345-5685	Weekday office hours	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+BK-T1	Brockville	Public washrooms	Public washroom	Near 2 Orchard St	44.591616	-75.678274		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+BK-T2	Brockville	Public washrooms	Public washroom	Near 9 Broad St	44.587613	-75.681161		Season and hours not confirmed	SEASONAL		OpenStreetMap (2020)	Weaker source or unconfirmed detail
+BK-T3	Brockville	Public washrooms	Public washroom	Near 3 Kincaid St	44.58615	-75.685469		Season and hours not confirmed	SEASONAL		OpenStreetMap (2018)	Weaker source or unconfirmed detail
+BK-W1	Brockville	Drinking water	Drinking fountain	Near 9 Broad St	44.587597	-75.68117		Season and hours not confirmed	SEASONAL	Likely off in winter if outdoors.	OpenStreetMap (2016)	Weaker source or unconfirmed detail
+BK-P1	Brockville	Pharmacies	Loblaw pharmacy	1972 Parkedale Ave	44.614017	-75.688766	613-342-3723	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+BK-P2	Brockville	Pharmacies	Rexall	30 Pearl St W	44.592686	-75.687782	613-342-2672	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+BK-P3	Brockville	Pharmacies	Shoppers Drug Mart	126 King St W	44.588718	-75.686417	613-345-1486	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+BK-P4	Brockville	Pharmacies	Shoppers Drug Mart	2399 Parkedale Ave	44.60297	-75.698166	613-342-6701	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+BK-P5	Brockville	Pharmacies	Pharmasave Brockville	173 King St W	44.587688	-75.687515	613-345-3030	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+BK-P6	Brockville	Pharmacies	Leeds Pharmacy	163 Ormond St	44.598412	-75.684181	613-865-8885	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+BK-P7	Brockville	Pharmacies	Parkedale Pharmacy	2235 Parkedale Ave	44.607693	-75.693779	613-342-7444	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+BK-P8	Brockville	Pharmacies	Brockville Medical Pharmacy	100 Strowger Blvd	44.59177	-75.700432	613-498-1100	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+BK-P9	Brockville	Pharmacies	PharmaChoice	100 Strowger Blvd, Unit 108	44.591736	-75.702293		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail

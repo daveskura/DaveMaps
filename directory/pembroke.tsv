@@ -1,0 +1,22 @@
+﻿# Area: Pembroke
+# Checked: 2027-01
+# Bounds: 45.79 -77.16 45.84 -77.07
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+PK-H1	Pembroke	Hospitals and urgent care	Pembroke Regional Hospital	705 Mackay St	45.81471	-77.10699	613-732-2811	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+PK-PO1	Pembroke	Police stations	OPP, Upper Ottawa Valley detachment	77 International Dr	45.80063	-77.1209	1-888-310-1122	Call for front desk hours	PUBLIC HOURS	Some listings give 1913 Petawawa Blvd. Call before you go.	Township of Laurentian Valley website; position from OpenStreetMap	Map data or approximate GPS
+PK-E1	Pembroke	Places that may open as emergency centres	Mesa warming centre, Pembroke	156 John St	45.827882	-77.109776	613-281-4421	Call for hours	RULES APPLY	Call before you go. This was the address in winter 2024-25, and it may have moved.	County of Renfrew and The Grind Pembroke websites; approximate position from nearby Overture Maps addresses	Weaker source or unconfirmed detail
+PK-F1	Pembroke	Food banks and meals	The Grind coffee house and client services	273 Victoria St	45.82531	-77.113022	613-732-9423	Coffee house Tue-Fri 8am-1pm; client services 10am-1pm	RULES APPLY	Breakfast and lunch. Help with food and homelessness.	The Grind Pembroke website (Jan 2027); position from Overture Maps addresses	Official or program listing
+PK-F2	Pembroke	Food banks and meals	St. Joseph's Community Food Bank	295 First Ave N	45.824116	-77.131847	613-732-3807	Mon 9am-noon (Tue after a holiday); Thu 4-6pm	RULES APPLY	For Pembroke and nearby.	Ontario Health atHome listing (2026); approximate position from nearby Overture Maps addresses	Map data or approximate GPS
+PK-L1	Pembroke	Libraries	Pembroke Public Library	Near 247 Victoria St	45.82564	-77.11277		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+PK-C1	Pembroke	Community and recreation centres	Pembroke Memorial Centre	393 Pembroke St W	45.82458	-77.12159	613-735-6821 ext 1501	Hours vary; call	PUBLIC HOURS		City of Pembroke website; position from OpenStreetMap	Official or program listing
+PK-C2	Pembroke	Community and recreation centres	Pembroke and Area Community Centre	Near 407 Boundary Rd E	45.80705	-77.11821		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+PK-G1	Pembroke	Government and Red Cross offices	Pembroke City Hall	1 Pembroke St E	45.82676	-77.11179	613-735-6821	Mon-Fri 8am-4pm	PUBLIC HOURS		Health directory listing; position from OpenStreetMap	Official or program listing
+PK-T1	Pembroke	Public washrooms	Public Washroom	Near 961 Pembroke St W	45.830749	-77.133949		Season and hours not confirmed	SEASONAL		OpenStreetMap (2024)	Weaker source or unconfirmed detail
+PK-P1	Pembroke	Pharmacies	Rexall	1100 Pembroke St E	45.820759	-77.084412	613-732-7611	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+PK-P2	Pembroke	Pharmacies	Rexall	215 Pembroke St E	45.827454	-77.109467	613-732-3112	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+PK-P3	Pembroke	Pharmacies	Shoppers Drug Mart	811 Pembroke St E	45.826916	-77.091728	613-735-8682	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+PK-P4	Pembroke	Pharmacies	Pharmasave Rowans	115 Pembroke St W	45.825573	-77.115593	613-732-2522	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+PK-P5	Pembroke	Pharmacies	Mulvihill Drug Mart	1231 Pembroke St W	45.833233	-77.147491	613-735-1079	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+PK-P6	Pembroke	Pharmacies	Mulvihill Drug Mart	315 Pembroke St E	45.827415	-77.105843	613-735-6559	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail

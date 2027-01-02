@@ -1,0 +1,25 @@
+﻿# Area: Collingwood
+# Checked: 2027-01
+# Bounds: 44.49 -80.25 44.52 -80.19
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+CL-H1	Collingwood	Hospitals and urgent care	Collingwood General and Marine Hospital	459 Hume St	44.49977	-80.20302	705-445-2550	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+CL-PO1	Collingwood	Police stations	OPP, Collingwood detachment	201 Ontario St	44.50096	-80.21164	705-445-4321	Call for front desk hours	PUBLIC HOURS	Non-emergency any time: 1-888-310-1122.	Collingwood directory listing; position from OpenStreetMap	Official or program listing
+CL-FS1	Collingwood	Fire stations	Collingwood Fire Station	45 High St	44.49776	-80.23302	705-445-3920	Not a drop-in	NOT PUBLIC	Office Mon-Fri 8:30am-4:30pm.	Town of Collingwood website (Jan 2027); position from OpenStreetMap	Official or program listing
+CL-F1	Collingwood	Food banks and meals	Salvation Army food bank, Collingwood	162 Ste. Marie St	44.4992	-80.21495	705-445-9222	Mon 9am-noon; Tue, Thu 9am-noon, 1-3pm	RULES APPLY	January to November.	Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+CL-L1	Collingwood	Libraries	Collingwood Public Library	55 Ste. Marie St	44.50094	-80.21488		Hours vary	PUBLIC HOURS		Collingwood news report; position from OpenStreetMap	Map data or approximate GPS
+CL-C1	Collingwood	Community and recreation centres	Eddie Bush Memorial Arena	97 Hurontario St	44.50037	-80.21597		Hours vary	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+CL-G1	Collingwood	Government and Red Cross offices	Collingwood Town Hall	97 Hurontario St	44.50028	-80.21657	705-445-1030	Mon-Fri 8:30am-4:30pm	PUBLIC HOURS		Town of Collingwood website (Jan 2027); position from OpenStreetMap	Official or program listing
+CL-G2	Collingwood	Government and Red Cross offices	County of Simcoe social services, Collingwood	485 Second St	44.499298	-80.23333	705-722-3132	Mon-Fri 8:30am-4:30pm	PUBLIC HOURS	Ontario Works and housing help. Call 211 for shelter.	County of Simcoe website (Jan 2027); position from Overture Maps addresses	Official or program listing
+CL-T1	Collingwood	Public washrooms	Public washroom	Near 3 Cedar St	44.503324	-80.227055		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+CL-W1	Collingwood	Drinking water	Drinking fountain	Near 97 Huron St	44.507375	-80.204125		Season and hours not confirmed	SEASONAL	Likely off in winter if outdoors.	OpenStreetMap (2024)	Weaker source or unconfirmed detail
+CL-T2	Collingwood	Public washrooms	Public washroom	Near 75 North Albert Lane	44.508656	-80.207804		Season and hours not confirmed	SEASONAL		OpenStreetMap (2008)	Weaker source or unconfirmed detail
+CL-P1	Collingwood	Pharmacies	Guardian	186 Erie St	44.501064	-80.204819	705-444-2268	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CL-P2	Collingwood	Pharmacies	Metro Pharmacy	640 First St	44.501034	-80.23481	705-446-2002	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CL-P3	Collingwood	Pharmacies	Rexall	1 Huron St	44.503189	-80.217003	705-444-2922	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CL-P4	Collingwood	Pharmacies	Shoppers Drug Mart	175 First St	44.502899	-80.222466	705-444-6055	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CL-P5	Collingwood	Pharmacies	Stuart Ellis Pharmacy	169 Hurontario St	44.498558	-80.216385	705-445-4711	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+CL-P6	Collingwood	Pharmacies	Pharmasave Mary's Pharmacy	460 Hume St, Unit 6	44.497925	-80.202095	705-444-7997	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CL-P7	Collingwood	Pharmacies	Cranberry Compounding Pharmacy	10 Keith Ave, Unit 101	44.509392	-80.24015	705-444-0666	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+CL-P8	Collingwood	Pharmacies	Drugstore Pharmacy	12 Hurontario St	44.502338	-80.21814	705-445-0461	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
