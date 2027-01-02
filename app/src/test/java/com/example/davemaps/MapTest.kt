@@ -16,7 +16,7 @@ import kotlin.math.abs
 class MapTest {
     companion object {
         val map by lazy {
-            val f = File("src/main/assets/southern_ontario.map")
+            val f = File("src/main/assets/ontario.map")
             RandomAccessFile(f, "r").use { MapFile(it.channel.map(FileChannel.MapMode.READ_ONLY, 0, it.length())) }
         }
         val router by lazy { Router(map) }
@@ -29,6 +29,10 @@ class MapTest {
         val HAMILTON = Units.spot(43.2557, -79.8711)     // King and James
         val BURLINGTON = Units.spot(43.3255, -79.7990)
         val MARKHAM = Units.spot(43.8561, -79.3370)
+        val THUNDER_BAY = Units.spot(48.3822, -89.2461)  // downtown Fort William
+        val KENORA = Units.spot(49.7670, -94.4894)
+        val SAULT = Units.spot(46.5136, -84.3358)
+        val TIMMINS = Units.spot(48.4758, -81.3305)
     }
 
     private fun drive(from: Spot, to: Spot, avoid: Avoid = Avoid()): Route {
@@ -65,6 +69,18 @@ class MapTest {
         drive(KITCHENER, HAMILTON).let { assertTrue("${km(it)}", km(it) in 55.0..75.0); assertTrue(it.duration / 60 in 40.0..75.0) }
         drive(TORONTO, OTTAWA).let { assertTrue("${km(it)}", km(it) in 395.0..470.0); assertTrue(it.duration / 3600 in 3.7..5.5) }
         drive(WINDSOR, OTTAWA).let { assertTrue("${km(it)}", km(it) in 740.0..830.0); assertTrue(it.duration / 3600 in 7.0..9.5) }
+    }
+
+    @Test fun northernTripsHaveSensibleLengths() {
+        drive(SAULT, THUNDER_BAY).let { assertTrue("${km(it)}", km(it) in 670.0..740.0); assertTrue(it.duration / 3600 in 7.0..9.5) }
+        drive(THUNDER_BAY, KENORA).let { assertTrue("${km(it)}", km(it) in 460.0..520.0); assertTrue(it.duration / 3600 in 4.7..7.0) }
+        drive(TORONTO, TIMMINS).let { assertTrue("${km(it)}", km(it) in 650.0..740.0); assertTrue(it.duration / 3600 in 6.5..9.5) }
+        drive(WINDSOR, KENORA).let { assertTrue("${km(it)}", km(it) in 2050.0..2400.0) } // the longest drive in the province
+        assertEquals("Moosonee", finder.towns("moosonee", TORONTO).first().name)
+        for ((q, town) in listOf("arthur st w thunder bay" to "Thunder Bay", "queen st e sault ste marie" to "Sault Ste. Marie", "algonquin blvd e timmins" to "Timmins")) {
+            val f = finder.streets(q, TORONTO).first()
+            assertTrue("$q: ${f.name}, ${f.detail}", town in f.detail)
+        }
     }
 
     @Test fun routesObeyTheRules() {
@@ -207,7 +223,7 @@ class MapTest {
         val noRoad = d.entries.filter { it.category in setOf("Landmarks", "Parks and campgrounds") && router.snap(it.spot) == null }.toSet()
         for (e in noRoad) println("NOROAD\t${e.name}")
         assertEquals((noRoad - unmapped).map { it.name } to (unmapped - noRoad).map { it.name }, emptyList<String>() to emptyList<String>())
-        val far = d.entries.filter { it !in unmapped && "reached by ferry" !in it.notes && (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
+        val far = d.entries.filter { it !in unmapped && "reached by ferry" !in it.notes && "Directions stop at the nearest mapped road" !in it.notes && (router.snap(it.spot)?.metres ?: 9999.0) > 600 }
         println("more than 600 m from a road: ${far.map { "${it.name}, ${it.town}" }}")
         assertTrue("${far.size}", far.size < 10)
         for (e in d.entries) {
@@ -227,6 +243,10 @@ class MapTest {
         assertEquals(all.take(close.size).map { it.spot }, close.map { it.spot }) // the near end of the whole list
         assertTrue(Units.metres(KITCHENER, close.last().spot) <= 5000 && Units.metres(KITCHENER, all[close.size].spot) > 5000)
         for (c in d.categories) assertEquals(c, d.nearest(c, KITCHENER).size, d.towns.sumOf { d.nearest(c, KITCHENER, Only(town = it)).size })
+        assertEquals("Hamilton", d.townsNear(HAMILTON, 8).first())
+        assertEquals(8, d.townsNear(KENORA, 8).distinct().size)
+        // Every part of the province has a hospital listed within a few hours' drive.
+        for (c in listOf(THUNDER_BAY, KENORA, SAULT, TIMMINS)) assertTrue(Units.metres(c, d.nearest("Hospitals and urgent care", c).first().spot) < 12_000)
         assertTrue(d.nearest("Pharmacies", HAMILTON, Only(town = "Cambridge")).all { it.info!!.town == "Cambridge" })
     }
 
@@ -258,8 +278,8 @@ class MapTest {
         fun wrong(json: String) = try { PrivatePlaces.read(json); "" } catch (e: IllegalArgumentException) { e.message!! }
         assertTrue(wrong("hello").startsWith("Not a private places file"))
         assertTrue("name" in wrong("""{"places":[{"address":"1 A St"}]}"""))
-        assertTrue("southern Ontario" in wrong("""{"places":[{"name":"X","lat":-79.8,"lon":43.2}]}"""))
-        assertTrue("southern Ontario" in wrong("""{"places":[{"name":"X","lat":43.2}]}"""))
+        assertTrue("not in Ontario" in wrong("""{"places":[{"name":"X","lat":-79.8,"lon":43.2}]}"""))
+        assertTrue("not in Ontario" in wrong("""{"places":[{"name":"X","lat":43.2}]}"""))
         assertTrue("address" in wrong("""{"places":[{"name":"X"}]}"""))
     }
 
@@ -295,7 +315,7 @@ class MapTest {
             val lat = random.nextInt(1_600_000) / 10_000.0 - 80
             val lon = random.nextInt(3_600_000) / 10_000.0 - 180
             // A plus sign or E is how to say east where west would be on this map.
-            if (lat !in 41.6..46.65 || lon !in 74.2..83.3) check("%.4f, %.4f".format(java.util.Locale.US, lat, lon), lat, lon)
+            if (lat !in 41.6..56.9 || lon !in 74.2..95.2) check("%.4f, %.4f".format(java.util.Locale.US, lat, lon), lat, lon)
         }
         check("-33.8568, 151.2153", -33.8568, 151.2153)
         for (s in listOf("", "43.4516", "100 king st", "95, 10")) assertNull(s, anySpotFrom(s))

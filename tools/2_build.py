@@ -1,6 +1,6 @@
 """Step 2: turn the small OpenStreetMap file into the one map file the app reads.
 
-    python 2_build.py small.osm.pbf great_lakes.json ../map/southern_ontario.map.gz 2026-12-29
+    python 2_build.py small.osm.pbf great_lakes.json ../map/ontario.map.gz 2026-12-29
 
 The file is a header, a table of sections, then the sections: plain little-endian arrays that the
 app maps straight into memory. MapFile.kt is the other half; change both together.
@@ -31,7 +31,11 @@ from shapely.ops import polygonize, unary_union
 
 VERSION = 1
 WORLD = 1 << 27
-WEST, SOUTH, EAST, NORTH = -83.3, 41.6, -74.2, 46.65
+WEST, SOUTH, EAST, NORTH = -95.2, 41.6, -74.2, 56.9
+
+# The north has more lakes than the app or a small PC has room for, so small ones are left out there:
+# north of each latitude, the smallest lake kept, in square degrees (0.00001 is about 8 hectares).
+SMALLEST_LAKE = [(50.5, 0.0001), (46.65, 0.000008)]
 
 # Road classes, most important first. The app uses the same numbers.
 CLASSES = {"motorway": 0, "trunk": 1, "primary": 2, "secondary": 3, "tertiary": 4,
@@ -45,6 +49,9 @@ FORWARD, BACKWARD, ROUNDABOUT, LINK, UNPAVED, POSTED, MAIN, TOLL = 1, 2, 4, 8, 1
 # Drawing levels: tile size as a power of two, least important road shown, smoothing in units,
 # and the smallest lake worth drawing in square units.
 LEVELS = [(13, 10, 8, 3_000), (16, 4, 45, 600_000), (19, 2, 350, 40_000_000)]
+# Lakes wholly north of SMALLEST_LAKE's last latitude are smoothed more and must be larger, to keep the file
+# under GitHub's 100 MB. For each level: smoothing in units, smallest lake in square units.
+NORTH_LAKES = [(100, 3_000), (220, 12_000_000), (500, 80_000_000)]
 
 PLACE_RANK = {"city": 0, "town": 1, "village": 2, "suburb": 3, "hamlet": 4, "neighbourhood": 5, "locality": 6}
 POI_KIND = {"fuel": 0, "restaurant": 1, "fast_food": 1, "cafe": 1, "hotel": 2, "motel": 2, "camp_site": 2,
@@ -96,6 +103,9 @@ CLOSED = {"no", "private", "agricultural", "forestry", "delivery", "customers", 
 
 
 def closed_to_cars(t):
+    # Winter roads cross frozen lakes and rivers, and only exist for a few weeks a year.
+    if t.get("winter_road") == "yes" or t.get("ice_road") == "yes" or t.get("surface") == "ice" or t.get("seasonal") == "winter":
+        return True
     for key in ("motorcar", "motor_vehicle", "vehicle", "access"):
         v = t.get(key)
         if v is not None:
@@ -106,6 +116,10 @@ def closed_to_cars(t):
 def duration_minutes(s):
     m = re.fullmatch(r"(?:(\d+):)?(\d+)(?::\d+)?", s or "")
     return int(m[1] or 0) * 60 + int(m[2]) if m else None
+
+
+def big_enough(area, lat):
+    return area >= next((least for north, least in SMALLEST_LAKE if lat > north), 0)
 
 
 class Source:
@@ -170,11 +184,11 @@ class Source:
         first = next((n.lat for n in nodes if n.location.valid()), None)
         if first is None:
             return
-        near = SOUTH - 1 < first < NORTH + 1  # the north has more lakes than a small PC has memory
-        if o.id in self.town_parts or (near and o.id in self.lake_parts):
-            self.parts[o.id] = np.array([(n.lon, n.lat) for n in nodes if n.location.valid()])
-        if not near:
-            return
+        if o.id in self.town_parts or o.id in self.lake_parts:
+            part = np.array([(n.lon, n.lat) for n in nodes if n.location.valid()])
+            if first > SMALLEST_LAKE[-1][0] and len(part) > 2:  # fewer points, but the same ends, so they still join
+                part = shapely.get_coordinates(shapely.simplify(LineString(part), 0.0001))
+            self.parts[o.id] = part
         kind, highway = None, t.get("highway")
         link = False
         if highway:
@@ -199,7 +213,7 @@ class Source:
             return
         if t.get("natural") == "water" or t.get("waterway") == "riverbank":
             c = [(n.lon, n.lat) for n in nodes if n.location.valid()]
-            if len(c) >= 4 and c[0] == c[-1]:
+            if len(c) >= 4 and c[0] == c[-1] and big_enough(shapely.Polygon(c).area, first):
                 self.water.append((t.get("name", ""), np.array(c)))
         elif "addr:housenumber" in t or "amenity" in t or "tourism" in t:
             c = [(n.lon, n.lat) for n in nodes if n.location.valid()]
@@ -628,14 +642,16 @@ def build_tiles(src, lakes):
     refs = np.array([0 if w[2] & LINK else text(w[5]) for w in src.ways] + [0] * len(extra))
     water = shapely.make_valid(np.array([l[1] for l in lakes], dtype=object))
     area = shapely.area(water)
+    north = shapely.bounds(water)[:, 3] < project(0, SMALLEST_LAKE[-1][0])[1]
 
     for level, (shift, least, smooth, smallest) in enumerate(LEVELS):
         size = 1 << shift
         cols, rows = ((X1 - X0) >> shift) + 1, ((Y1 - Y0) >> shift) + 1
         tiles = [[bytearray(), 0, bytearray(), 0] for _ in range(cols * rows)]
 
-        pick = np.flatnonzero(area >= smallest)
-        shapes = shapely.make_valid(shapely.simplify(water[pick], smooth))
+        north_smooth, north_smallest = NORTH_LAKES[level]
+        pick = np.flatnonzero(area >= np.where(north, north_smallest, smallest))
+        shapes = shapely.make_valid(shapely.simplify(water[pick], np.where(north[pick], north_smooth, smooth)))
         for shape in shapes:
             bx0, by0, bx1, by1 = shape.bounds
             c0, c1 = max(0, int(bx0 - X0) >> shift), min(cols - 1, int(bx1 - X0) >> shift)
@@ -734,7 +750,7 @@ def main(source, lakes_file, target, date):
         a = src.assemble(members)
         if a is None:
             broken.append(name)
-        else:
+        elif big_enough(a.area, a.bounds[1]):
             lakes.append((name, to_units(a)))
     lakes += [(n, to_units(shapely.Polygon(c))) for n, c in src.water]
     view = box(X0, Y0, X1, Y1)

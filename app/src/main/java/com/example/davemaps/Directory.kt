@@ -63,6 +63,11 @@ class Directory(lines: Sequence<String>) {
 
     val towns: List<String> = entries.map { it.town }.distinct().sorted()
 
+    /** The towns with something listed closest to [from], nearest first. */
+    fun townsNear(from: Spot, count: Int): List<String> =
+        entries.groupBy { it.town }.mapValues { (_, l) -> l.minOf { Units.metres(from, it.spot) } }.entries
+            .sortedBy { it.value }.take(count).map { it.key }
+
     fun nearest(category: String, from: Spot, only: Only = Only()): List<Found> =
         entries.filter { it.category == category && only.has(it, from) }.sortedBy { Units.metres(from, it.spot) }.map { it.found() }
 

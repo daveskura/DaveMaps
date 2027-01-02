@@ -25,7 +25,7 @@ object PrivatePlaces {
             val spot = if (p.has("lat") || p.has("lon")) {
                 val lat = p.optDouble("lat")
                 val lon = p.optDouble("lon")
-                require(lat in 41.6..46.65 && lon in -83.3..-74.2) { "$name: lat and lon are not in southern Ontario" }
+                require(lat in 41.6..56.9 && lon in -95.2..-74.2) { "$name: lat and lon are not in Ontario" }
                 at = exactly(lat, lon)
                 Units.spot(lat, lon)
             } else null

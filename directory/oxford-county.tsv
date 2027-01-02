@@ -1,0 +1,49 @@
+﻿# Area: Oxford County
+# Checked: 2027-01
+# Bounds: 42.85 -81.02 43.33 -80.52
+# Credit: Contains information licensed under the Open Government Licence – Ontario.
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+OX-FS1	Blandford-Blenheim	Fire stations	Blandford-Blenheim Township Fire Station 4	886277 Oxford Road 8, Plattsville	43.270686	-80.664679		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+OX-FS2	Blandford-Blenheim	Fire stations	Fire station	Near 92 Oxford St W, Drumbo	43.235517	-80.557544		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+OX-FS3	Blandford-Blenheim	Fire stations	Plattsville Fire Station	Near 99 Mill St E, Plattsville	43.304853	-80.613499		Not a drop-in	NOT PUBLIC		OpenStreetMap (2016)	Map data or approximate GPS
+OX-FS4	Blandford-Blenheim	Fire stations	Princeton Fire Station	67 Main Street South, Princeton	43.167796	-80.526211	519-463-5347	Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+OX-FS5	Norwich	Fire stations	Fire station	Near 33 Otter View Dr, Otterville	42.925508	-80.602896		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+OX-FS6	Norwich	Fire stations	Fire station	Near 136 Main St W	42.986488	-80.602875		Not a drop-in	NOT PUBLIC		OpenStreetMap (2013)	Map data or approximate GPS
+OX-FS7	Norwich	Fire stations	Township of Norwich Fire Station #1	309 Main Street East, Otterville	42.927502	-80.593355		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+OX-FS8	South-West Oxford	Fire stations	Fire station	Near 333275 Plank Line	42.961089	-80.795023		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+OX-FS9	South-West Oxford	Fire stations	Fire station	Near 11 Loweville Rd, Beachville	43.081986	-80.830861		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+OX-FS10	Zorra	Fire stations	Fire station	Near 84 James St, Embro	43.156037	-80.901975	519-475-4002	Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+OX-FS11	Zorra	Fire stations	Township of Zorra Fire Hall	682820 Road 68, Thamesford	43.055087	-81.007006	519-485-2490	Not a drop-in	NOT PUBLIC		OpenStreetMap (2022)	Map data or approximate GPS
+OX-F1	Norwich	Food banks and meals	Salvation Army (The) - Woodstock	18 Main St	42.987583	-80.598129	519-863-6375	food bank by appointment	RULES APPLY	By appointment. Serves Norwich and area.	Ontario Health atHome listing (2026); position from Overture Maps places	Official or program listing
+OX-L1	Blandford-Blenheim	Libraries	Oxford County Library - Plattsville	112 Mill Street East, Plattsville	43.305939	-80.614812	519-684-7390	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L2	Blandford-Blenheim	Libraries	Oxford County Library - Princeton	25 Main Street, Princeton	43.169581	-80.527233	519-458-4416	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L3	East Zorra-Tavistock	Libraries	Oxford County Library - Innerkip	695566 17th Line, Innerkip	43.202652	-80.705104	519-469-3824	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L4	East Zorra-Tavistock	Libraries	Oxford County Library - Tavistock	40 Woodstock Street South, Tavistock	43.320158	-80.837223	519-655-3013	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2023)	Map data or approximate GPS
+OX-L5	Norwich	Libraries	Oxford County Library - Burgessville	604 Main Street South, Burgessville	43.023421	-80.65356	519-424-2404	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L6	Norwich	Libraries	Oxford County Library - Norwich	10 Tidey Street	42.986491	-80.598778	519-863-3307	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L7	Norwich	Libraries	Oxford County Library - Otterville	207 Main Street West, Otterville	42.926268	-80.604947	519-879-6984	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L8	South-West Oxford	Libraries	Oxford County Library - Brownsville	292240 Culloden Road	42.860084	-80.838364	519-877-2938	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L9	South-West Oxford	Libraries	Oxford County Library - Mount Elgin	333204 Plank Line	42.95679	-80.790354	519-485-0134	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L10	Zorra	Libraries	Oxford County Library - Embro	135 Huron Street, Embro	43.155708	-80.901326	519-475-4172	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L11	Zorra	Libraries	Oxford County Library - Harrington	539 Victoria Street	43.240463	-80.990053	519-475-6909	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-L12	Zorra	Libraries	Oxford County Library - Thamesford	165 Dundas Street, Thamesford	43.05751	-80.999822	519-285-3219	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+OX-C1	Blandford-Blenheim	Community and recreation centres	Bright Community Centre	Near 886241 Oxford 8 Rd, Plattsville	43.270736	-80.664601		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2019)	Map data or approximate GPS
+OX-C2	Blandford-Blenheim	Community and recreation centres	Princeton Centennial Hall	Near 1036 Governors Rd, Princeton	43.169064	-80.526799	519-458-8202	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+OX-C3	South-West Oxford	Community and recreation centres	Mount Elgin District Community Centre	Near 333215 Plank Line	42.956866	-80.790495		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+OX-T1	Blandford-Blenheim	Public washrooms	Public washroom	Near 715503 Oxford 4 Rd, Innerkip	43.178672	-80.695219		Season and hours not confirmed	SEASONAL		OpenStreetMap (2022)	Weaker source or unconfirmed detail
+OX-T2	South-West Oxford	Public washrooms	Public washroom	Near 363702 McBeth Rd, Ingersoll	42.979211	-80.852768		Season and hours not confirmed	SEASONAL		OpenStreetMap (2023)	Weaker source or unconfirmed detail
+OX-T3	South-West Oxford	Public washrooms	Public washroom	Near 544358 Clarke Rd, Beachville	43.05794	-80.814373		Season and hours not confirmed	SEASONAL		OpenStreetMap (2023)	Weaker source or unconfirmed detail
+OX-T4	South-West Oxford	Public washrooms	Public washroom	Near 524528 Curry Rd, Sweaburg	43.06682	-80.79728		Season and hours not confirmed	SEASONAL		OpenStreetMap (2023)	Weaker source or unconfirmed detail
+OX-T5	Zorra	Public washrooms	Public washroom	Near 194933 19th Line, Thamesford	43.055903	-80.99167		Season and hours not confirmed	SEASONAL		OpenStreetMap (2022)	Weaker source or unconfirmed detail
+OX-T6	Zorra	Public washrooms	Public washroom	Near 205 Allen St, Thamesford	43.0614	-80.9972		Season and hours not confirmed	SEASONAL		OpenStreetMap (2023)	Weaker source or unconfirmed detail
+OX-T7	Zorra	Public washrooms	Public washroom	Near 923569 92 Rd	43.21129	-80.988048		Season and hours not confirmed	SEASONAL		OpenStreetMap (2023)	Weaker source or unconfirmed detail
+OX-P1	Blandford-Blenheim	Pharmacies	Drumbo Pharmacy	4 Wilmot Street North, Drumbo	43.236935	-80.552599	519-463-5151	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+OX-P2	Blandford-Blenheim	Pharmacies	Plattsville Guardian Pharmacy	47 Albert Street West, Plattsville	43.303226	-80.623096	226-656-0111	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+OX-P3	East Zorra-Tavistock	Pharmacies	Innerkip Family Pharmacy	95 Blandford Street, Innerkip	43.203022	-80.69995	519-469-8611	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+OX-P4	East Zorra-Tavistock	Pharmacies	Tavistock Pharmacy	17 Woodstock Street South, Tavistock	43.320506	-80.836326	519-655-2111	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+OX-P5	Norwich	Pharmacies	Norwich Pharmacy Pharmasave	24 Main Street West	42.987607	-80.59838	519-863-2288	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+OX-P6	Norwich	Pharmacies	Shoppers Drug Mart #1175	19 Stover Street North	42.988529	-80.598037	519-863-2401	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+OX-P7	Zorra	Pharmacies	Embro Family Pharmacy	104 Commissioner Street, Embro	43.154829	-80.900181		Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+OX-P8	Zorra	Pharmacies	Pharmasave Thamesford	141 Dundas Street, Thamesford	43.057783	-80.998542	519-285-2425	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing

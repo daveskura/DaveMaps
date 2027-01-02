@@ -1,0 +1,53 @@
+﻿# Area: Brant County
+# Checked: 2027-01
+# Bounds: 42.99 -80.44 43.29 -80.01
+# Credit: Contains information licensed under the Open Government Licence – Ontario.
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+BN-PO1	Brant County	Police stations	OPP	Near 66 Bethel Rd, Paris	43.152735	-80.372246	1-888-310-1122	Call for front desk hours	PUBLIC HOURS	Small detachments are often empty while officers are out. Call 911 in an emergency.	OpenStreetMap (2023)	Map data or approximate GPS
+BN-PO2	Brant County	Police stations	Six Nations Police	2112 4th Line, Ohsweken	43.06219	-80.102345	519-445-2811	Call for front desk hours	PUBLIC HOURS	Small detachments are often empty while officers are out. Call 911 in an emergency.	OpenStreetMap (2024)	Map data or approximate GPS
+BN-FS1	Brant County	Fire stations	County of Brant Fire Department Station #7	72 Main Street North, St George	43.25089	-80.254859	1-866-847-5416	Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS2	Brant County	Fire stations	County of Brant Fire Station 2	2 Airport Road, Mount Pleasant	43.126049	-80.337794		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS3	Brant County	Fire stations	County of Brant Fire Station 3	13 Potter Drive, Burford	43.098826	-80.434872		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS4	Brant County	Fire stations	County of Brant Fire Station 4	17 Ewart Avenue, Brantford	43.145466	-80.189252		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS5	Brant County	Fire stations	County of Brant Fire Station 5	709 Mount Pleasant Road	43.076261	-80.314081		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS6	Brant County	Fire stations	County of Brant Fire Station 6	734 Highway 54, Ohsweken	43.116073	-80.125275		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS7	Brant County	Fire stations	County of Brant Fire Station 8	85 Simcoe Street, Scotland	43.03066	-80.377996		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS8	Brant County	Fire stations	Fire station	Near 939 Onondaga Rd, Ohsweken	43.030373	-80.071212		Not a drop-in	NOT PUBLIC		OpenStreetMap (2015)	Map data or approximate GPS
+BN-FS9	Brant County	Fire stations	Fire station	Near 1400 4th Line, Ohsweken	43.070095	-80.118568		Not a drop-in	NOT PUBLIC		OpenStreetMap (2025)	Map data or approximate GPS
+BN-FS10	Brant County	Fire stations	Paris Fire Station Number 1	Near 65 Dundas St E, Paris	43.190753	-80.37001	519-442-4500	Not a drop-in	NOT PUBLIC		OpenStreetMap (2014)	Map data or approximate GPS
+BN-FS11	Brant County	Fire stations	Six Nations Fire Station 2	3267 2nd Line, Hagersville	43.00523	-80.057123		Not a drop-in	NOT PUBLIC		OpenStreetMap (2019)	Map data or approximate GPS
+BN-FS12	Brant County	Fire stations	Six Nations Fire Station 3	2134 Cayuga Road, Caledonia	43.058961	-80.022984		Not a drop-in	NOT PUBLIC		OpenStreetMap (2020)	Map data or approximate GPS
+BN-FS13	Brant County	Fire stations	Six Nations Volunteer Fire Department Sation #2	Near 892 Mohawk Rd, Ohsweken	43.059099	-80.20291		Not a drop-in	NOT PUBLIC		OpenStreetMap (2015)	Map data or approximate GPS
+BN-F1	Brant County	Food banks and meals	Burford Community Food Bank - Fellowship Baptist Church	67 King St, Burford	43.104301	-80.420738	519-720-8886	Every Mon 4pm-5pm	RULES APPLY	Serves Burford and area.	Ontario Health atHome listing (2026); position from Overture Maps places	Official or program listing
+BN-L1	Brant County	Libraries	County Of Brant Public Library - St. George Branch	78 Main Street North, St George	43.25154	-80.255325	519-448-1300	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2024)	Map data or approximate GPS
+BN-L2	Brant County	Libraries	County of Brant Public Library - Burford Branch	24 Park Avenue, Burford	43.102138	-80.426086	519-449-5371	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+BN-L3	Brant County	Libraries	County of Brant Public Library - Glen Morris Branch	474 East River Road, Glen Morris	43.275542	-80.343651	519-740-2122	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+BN-L4	Brant County	Libraries	County of Brant Public Library - Paris Branch	12 William Street, Paris	43.193732	-80.386068	519-442-2433	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+BN-L5	Brant County	Libraries	County of Brant Public Library - Scotland-Oakland Branch	281 Oakland Road, Scotland	43.025163	-80.374137	519-446-0181	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2020)	Map data or approximate GPS
+BN-L6	Brant County	Libraries	Rumpus Hall	Near 754 New Credit Rd, Hagersville	43.000316	-80.094577		Hours vary; call	PUBLIC HOURS		OpenStreetMap (2016)	Map data or approximate GPS
+BN-C1	Brant County	Community and recreation centres	Gaukel Memorial Community Center	Near 44 Main St N, St George	43.246898	-80.259267	519-448-1831	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2024)	Map data or approximate GPS
+BN-C2	Brant County	Community and recreation centres	Langford Schoolhouse	1694 Colborne Street East	43.168768	-80.131087	226-802-2801	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2014)	Map data or approximate GPS
+BN-C3	Brant County	Community and recreation centres	Mount Pleasant Community Center	Near 783 Mount Pleasant Rd	43.076114	-80.314016	226-208-2225	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2025)	Map data or approximate GPS
+BN-C4	Brant County	Community and recreation centres	St. George Memorial Community Hall	34 Main Street South, St George	43.244383	-80.252684	519-414-8800	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2026)	Map data or approximate GPS
+BN-C5	Brant County	Community and recreation centres	nimaawanji - idimin kiinwi maanjiwegamik	659 New Credit Road, Hagersville	43.010802	-80.092336	905-768-2717	Hours vary; call	PUBLIC HOURS		OpenStreetMap (2015)	Map data or approximate GPS
+BN-G1	Brant County	Government and Red Cross offices	County of Brant Administration Office	26 Park Avenue, Burford	43.102272	-80.425577		Weekday office hours; call	PUBLIC HOURS	Ask here about warming centres and emergency help.	OpenStreetMap (2020)	Map data or approximate GPS
+BN-T1	Brant County	Public washrooms	Public washroom	Near 230 Oakland Rd, Scotland	43.030623	-80.362037		Season and hours not confirmed	SEASONAL		OpenStreetMap (2020)	Weaker source or unconfirmed detail
+BN-T2	Brant County	Public washrooms	Public washroom	Near 230 Oakland Rd, Scotland	43.032786	-80.360612		Season and hours not confirmed	SEASONAL		OpenStreetMap (2021)	Weaker source or unconfirmed detail
+BN-T3	Brant County	Public washrooms	Public washroom	Near 177 Elliott Rd, Scotland	43.036914	-80.362646		Season and hours not confirmed	SEASONAL		OpenStreetMap (2020)	Weaker source or unconfirmed detail
+BN-T4	Brant County	Public washrooms	Public washroom	Near 15 Potter Dr, Burford	43.100667	-80.432637		Season and hours not confirmed	SEASONAL		OpenStreetMap (2017)	Weaker source or unconfirmed detail
+BN-T5	Brant County	Public washrooms	Public washroom	Near 7 McGregor Ave, Mount Pleasant	43.128039	-80.341819		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+BN-T6	Brant County	Public washrooms	Public washroom	Near 77 Langford Church Rd	43.15596	-80.131467		Season and hours not confirmed	SEASONAL		OpenStreetMap (2026)	Weaker source or unconfirmed detail
+BN-P1	Brant County	Pharmacies	Community Hub Pharmacy	25 Curtis Avenue North, Paris	43.190817	-80.370471	519-750-1264	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P2	Brant County	Pharmacies	Mobilrx	1721 Chiefswood Road, Ohsweken	43.071464	-80.117192		Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P3	Brant County	Pharmacies	Northville Pharmacy	300 Grand River Street North, Paris	43.2111	-80.389846	519-442-4283	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P4	Brant County	Pharmacies	Ohsweken Best Care	753 Sour Spings Road, Ohsweken	43.055352	-80.192507		Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P5	Brant County	Pharmacies	Paris Hartley Pharmacy	1 Hartley Avenue, Paris	43.217233	-80.392971		Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P6	Brant County	Pharmacies	Paris Pharmacy	1070 Rest Acres Road, Paris	43.178258	-80.384298		Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P7	Brant County	Pharmacies	Pharmasave Burford Pharmacy	128 King Street, Burford	43.10328	-80.430289	519-449-2446	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P8	Brant County	Pharmacies	Pharmasave Ohsweken	1769 Chiefswood Road, Ohsweken	43.073362	-80.115671	519-445-4471	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P9	Brant County	Pharmacies	Rest Acres Pharmacy	1084 Rest Acres Road, Paris	43.179068	-80.384746	519-442-7474	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P10	Brant County	Pharmacies	Rexall	72 Grand River Street North, Paris	43.193538	-80.384557	519-442-2203	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P11	Brant County	Pharmacies	Sobeys Pharmacy #7220	307 Grand River Street North, Paris	43.212288	-80.388949		Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
+BN-P12	Brant County	Pharmacies	The Medicine Shoppe Pharmacy #214	69 Main Street South, St George	43.24185	-80.252193	519-448-1368	Store hours vary	BUSINESS		Ontario Ministry of Health service locations (2026)	Official or program listing
