@@ -527,7 +527,7 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
             Box(Modifier.padding(6.dp)) { LimitKey() }
             if (found.isEmpty()) {
                 val next = remember { Nav.emergency.nearest(p.category, Nav.position).first() }
-                Note("None listed here. The nearest is ${next.name}, ${Guide.distance(Units.metres(Nav.position, next.spot), Nav.metric.value)} away.")
+                Note("None listed here. The nearest is ${next.name}, ${Guide.distance(Units.metres(Nav.position, next.spot), Nav.metric.value)} away in a straight line.")
                 Button("SHOW EVERYWHERE", Modifier.fillMaxWidth().padding(6.dp).height(56.dp)) { only = EVERYWHERE }
             } else Results(found, p.list)
         }
@@ -649,6 +649,12 @@ class Ui(private val fixTrouble: () -> Unit, private val choosePrivate: () -> Un
         val near = remember(found) { Nav.position }
         val km = Nav.metric.value
         LazyColumn(Modifier.fillMaxSize(), list) {
+            if (found.isNotEmpty()) item {
+                Text(
+                    "Distances are in a straight line. The drive is longer.",
+                    Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 8.dp), color = Dim, fontSize = 14.sp,
+                )
+            }
             itemsIndexed(found) { i, f ->
                 Row(
                     Modifier.fillMaxWidth().background(if (i % 2 == 0) Color(0xFF2C3036) else Case)
