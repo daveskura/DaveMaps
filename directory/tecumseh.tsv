@@ -1,0 +1,20 @@
+﻿# Area: Tecumseh
+# Checked: 2027-01
+# Bounds: 42.19 -82.97 42.33 -82.85
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+TE-PO1	Tecumseh	Police stations	OPP, Tecumseh	Near 946 Lesperance Rd	42.31525	-82.88786	1-888-310-1122	Call for front desk hours	PUBLIC HOURS		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+TE-FS1	Tecumseh	Fire stations	Tecumseh Fire Station 1	985 Lesperance Rd	42.31456	-82.88773	519-979-4041	Not a drop-in	NOT PUBLIC		Town of Tecumseh website (Jan 2027); position from OpenStreetMap	Official or program listing
+TE-FS2	Tecumseh	Fire stations	Tecumseh Fire Station 2	5520 Walker Rd	42.23041	-82.964026	519-979-4041	Not a drop-in	NOT PUBLIC		Business listing; approximate position from nearby Overture Maps addresses	Weaker source or unconfirmed detail
+TE-PM1	Tecumseh	Paramedic stations	Essex-Windsor EMS, Tecumseh station	Near 963 Lesperance Rd	42.31485	-82.88793		No public access	NOT PUBLIC		OpenStreetMap (2026); position from OpenStreetMap	Map data or approximate GPS
+TE-D1	Tecumseh	Community health and dialysis	TMC Clinic walk-in, Tecumseh	13278 Tecumseh Rd E, Suite 101	42.312263	-82.87101	519-979-5260	Mon-Thu 7:30am-8pm; Fri 7:30am-6pm; Sat-Sun 8:30am-3pm	RULES APPLY	Minor illness and injury only.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+TE-D2	Tecumseh	Community health and dialysis	Tecumseh Walk-In Clinic	11811 Tecumseh Rd E, Unit 104	42.311962	-82.897377	519-979-3355	Mon-Thu 8am-6pm; Fri 8am-5pm; Sat-Sun 9am-3pm	RULES APPLY	Minor illness and injury only.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+TE-L1	Tecumseh	Libraries	Essex County Library, Tecumseh	13675 St. Gregory's Rd	42.31519	-82.86216	226-946-1529 ext 480	Mon-Thu 9am-8pm; Fri-Sat 9am-5pm	PUBLIC HOURS	Hours may change; call first.	Ontario Health atHome listing (2026); approximate position from nearby mapped addresses	Map data or approximate GPS
+TE-C1	Tecumseh	Community and recreation centres	Tecumseh Arena	12021 McNorton St	42.31446	-82.8904	519-735-4756	Hours vary; call	PUBLIC HOURS		Town of Tecumseh website (Jan 2027); position from OpenStreetMap	Official or program listing
+TE-G1	Tecumseh	Government and Red Cross offices	Tecumseh Town Hall	917 Lesperance Rd	42.3159	-82.88819	519-735-2184	Mon-Fri 8:30am-4:30pm	PUBLIC HOURS		Town of Tecumseh website (Jan 2027); position from OpenStreetMap	Official or program listing
+TE-P1	Tecumseh	Pharmacies	Guardian	13390 Lanoue St	42.312283	-82.869408	519-979-7587	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+TE-P2	Tecumseh	Pharmacies	Loblaw pharmacy	400 Manning Rd	42.314529	-82.868828	519-735-8266	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+TE-P3	Tecumseh	Pharmacies	Shoppers Drug Mart	500 Manning Rd	42.311531	-82.868446	519-979-0009	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+TE-P4	Tecumseh	Pharmacies	Pharmasave Tecumseh Medical Pharmacy	13126 Tecumseh Rd E, Unit 1	42.312294	-82.872818	519-979-6222	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
+TE-P5	Tecumseh	Pharmacies	I.D.A.	13072 Talbot Rd	42.204472	-82.876305		Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail

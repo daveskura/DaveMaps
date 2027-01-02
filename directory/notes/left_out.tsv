@@ -111,7 +111,6 @@ HH-O1	Halton Hills	Home oxygen suppliers	C.AIR Home Oxygen, Georgetown Hospital	
 	Windsor	Police stations	Collision Reporting Centre	Not a police station. Sources disagree on the address
 	Windsor	Food banks and meals	Street Help, 964 Wyandotte St E	Could not find current hours
 	Windsor	Public washrooms	Malden Yard	City works yard, not a public washroom
-	Windsor	All	LaSalle and Tecumseh	Only the City of Windsor is covered so far
 	Chatham-Kent	Homeless shelters	Chatham-Kent Women's Centre	Shelter for women leaving abuse. Do not publish the address
 	Chatham-Kent	Fire stations	Stations 11, 12, 14, 15 and 17	Addresses found, but no reliable position
 	Chatham-Kent	Libraries	Thamesville branch, 3 London Rd	No reliable position
@@ -124,7 +123,6 @@ HH-O1	Halton Hills	Home oxygen suppliers	C.AIR Home Oxygen, Georgetown Hospital	
 	Sarnia	Community health and dialysis	Sarnia satellite dialysis unit	Could not confirm the address
 	Sarnia	Food banks and meals	Aamjiwnaang food bank	For band members living on the reserve only
 	Sarnia	Places that may open as emergency centres	Daytime warming places	Could not find a current list
-	Sarnia	All	Point Edward	A separate village. Only the City of Sarnia is covered so far
 	Stratford	Homeless shelters	Optimism Place and Emily Murphy Centre	For women leaving abuse. Do not publish the addresses
 	Stratford	Food banks and meals	Christian Reformed Church and Knox Presbyterian Church	Could not find current hours
 	Stratford	Public washrooms	Stratford Municipal Airport	Outside the city boundary
@@ -133,7 +131,6 @@ HH-O1	Halton Hills	Home oxygen suppliers	C.AIR Home Oxygen, Georgetown Hospital	
 	Woodstock	Homeless shelters	Ingamo Homes	For women leaving abuse. Do not publish the address
 	Woodstock	Community health and dialysis	Woodstock satellite dialysis unit	Could not confirm the address
 	Woodstock	Government and Red Cross offices	Ontario Works and Southwestern Public Health offices	Could not confirm the addresses
-	Woodstock	All	Ingersoll and Tillsonburg	Only the City of Woodstock is covered so far
 	Owen Sound	Government and Red Cross offices	Ontario Works, Grey County	Could not confirm the address
 	Owen Sound	Community health and dialysis	Owen Sound satellite dialysis unit	Could not confirm the address
 	Orillia	Paramedic stations	Orillia paramedic station	Could not confirm the address
@@ -150,3 +147,10 @@ HH-O1	Halton Hills	Home oxygen suppliers	C.AIR Home Oxygen, Georgetown Hospital	
 	Cornwall	Paramedic stations	Cornwall paramedic station	Could not confirm the address
 	Cornwall	Fire stations	Former headquarters, 10 Fourth St W	Could not confirm whether it is still in use
 	Greater Sudbury	Community and recreation centres	Centennial Arena, Hanmer	More than 600 m from any road on the app's map, at its northern edge
+	LaSalle	Places that may open as emergency centres	Winter warming places	No current list found
+	Tecumseh	Places that may open as emergency centres	Winter warming places	No current list found
+	Tecumseh	Food banks and meals	Tecumseh food bank	None could be confirmed
+	Point Edward	Police stations	Point Edward police office	On the map, but could not confirm it is still in use
+	Ingersoll	Paramedic stations	Ingersoll paramedic station	Could not confirm the address
+	Tillsonburg	Paramedic stations	Tillsonburg paramedic station	Could not confirm the address
+	Ingersoll	Homeless shelters	Domestic Abuse Services Oxford	For women leaving abuse. Do not publish the address

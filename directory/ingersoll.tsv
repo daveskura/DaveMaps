@@ -1,0 +1,18 @@
+﻿# Area: Ingersoll
+# Checked: 2027-01
+# Bounds: 43.02 -80.90 43.05 -80.86
+# Credit: Overture Maps Foundation, overturemaps.org. Includes data from Foursquare: Copyright 2024 Foursquare Labs, Inc. All rights reserved.
+# Credit: © OpenStreetMap contributors, Open Database Licence
+ID	Municipality	Category	Name	Address	Latitude	Longitude	Phone	Usual hours	Access	What to know	Source	Confidence
+IN-H1	Ingersoll	Hospitals and urgent care	Alexandra Hospital, Ingersoll	29 Noxon St	43.0322	-80.87575	519-485-1700	Emergency dept 24/7	EMERGENCY 24/7		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+IN-PO1	Ingersoll	Police stations	OPP, Ingersoll office	110 Mutual St N	43.042801	-80.883163	519-485-6554	No regular hours; call first	PUBLIC HOURS	Non-emergency any time: 1-888-310-1122.	Ontario Health atHome listing (2026); position from Overture Maps addresses	Official or program listing
+IN-FS1	Ingersoll	Fire stations	Ingersoll Fire Station	110 Mutual St N	43.042801	-80.883163	519-485-3910	Not a drop-in	NOT PUBLIC	Office Mon-Fri 8am-4pm.	Town of Ingersoll website (Jan 2027); position from Overture Maps addresses	Official or program listing
+IN-F1	Ingersoll	Food banks and meals	Salvation Army food bank, Ingersoll	48 Charles St W, Unit 2	43.03858	-80.88538	519-485-4961	Tue, Thu noon-4pm, by appointment	RULES APPLY		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+IN-L1	Ingersoll	Libraries	Oxford County Library, Ingersoll	130 Oxford St	43.03772	-80.88379	519-485-2505	Mon-Wed 9:30am-7:30pm; Thu-Fri 9:30am-5pm; Sat 9:30am-4pm	PUBLIC HOURS		Ontario Health atHome listing (2026); position from OpenStreetMap	Official or program listing
+IN-C1	Ingersoll	Community and recreation centres	Ingersoll Memorial Arena	97 Mutual St	43.0409	-80.88236		Daily 8:30am-8:30pm	PUBLIC HOURS	Warming place in extreme cold. Call 211 to check.	Southwestern Public Health cold weather page (Jan 2027); position from OpenStreetMap	Official or program listing
+IN-C2	Ingersoll	Community and recreation centres	Victoria Park Community Centre	355 Wellington St	43.03324	-80.87303		Mon-Fri 7am-9pm; Sat-Sun 7am-3pm	PUBLIC HOURS	Warming place in extreme cold. Call 211 to check.	Southwestern Public Health cold weather page (Jan 2027); position from OpenStreetMap	Official or program listing
+IN-G1	Ingersoll	Government and Red Cross offices	Ingersoll Town Hall	130 Oxford St	43.03772	-80.88379	519-485-0120	Mon-Fri 8am-5pm	PUBLIC HOURS	Second floor.	Town of Ingersoll website (Jan 2027); position from OpenStreetMap	Official or program listing
+IN-P1	Ingersoll	Pharmacies	RemedysRx	273 King St W	43.033283	-80.891876	519-425-2118	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+IN-P2	Ingersoll	Pharmacies	Shoppers Drug Mart	120 Thames St N	43.042683	-80.886734	519-485-2230	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+IN-P3	Ingersoll	Pharmacies	Pharmasave Ingersoll	19 King St E	43.038212	-80.881569	519-485-2300	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Map data or approximate GPS
+IN-P4	Ingersoll	Pharmacies	Ingersol Medical Pharmacy	17 Thames St S	43.040993	-80.885323	519-303-0255	Store hours vary	BUSINESS		Overture Maps (Dec 2026)	Weaker source or unconfirmed detail
